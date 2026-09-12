@@ -1,0 +1,88 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: rm_lang_mg\n"
+"Language-Team: Malagasy\n"
+"Language: mg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generated-By: rm_lang_mg/tools/build_po.py\n"
+"X-Generated-From: Odoo 18.0 base.pot (code terms)\n"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_users.py:0
+msgid "Access Rights"
+msgstr "Zo fidirana"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_qweb_fields.py:0
+msgid "Address"
+msgstr "Adiresy"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_qweb_fields.py:0
+msgid "Company"
+msgstr "Orinasa"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_qweb_fields.py:0
+msgid "Date"
+msgstr "Daty"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_qweb_fields.py:0
+msgid "Email"
+msgstr "Mailaka"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_users.py:0
+msgid "Groups"
+msgstr "Vondrona"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_qweb_fields.py:0
+msgid "Mobile"
+msgstr "Finday"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_qweb_fields.py:0
+msgid "Name"
+msgstr "Anarana"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_qweb_fields.py:0
+msgid "Phone"
+msgstr "Finday"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_users.py:0
+msgid "Security Control"
+msgstr "Fanaraha-maso ny fiarovana"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/res_users.py:0
+msgid "Users"
+msgstr "Mpampiasa"
+
+#. module: base
+#. odoo-python
+#: code:addons/base/models/ir_mail_server.py:0
+#: code:addons/base/models/ir_model.py:0
+#: code:addons/base/models/res_partner.py:0 code:addons/models.py:0
+msgid "Warning"
+msgstr "Fampitandremana"

@@ -1,0 +1,4 @@
+# build_po.py and the tests
+polib>=1.1.1
+# build_po.py --installed only; already an Odoo dependency
+psycopg2-binary>=2.9

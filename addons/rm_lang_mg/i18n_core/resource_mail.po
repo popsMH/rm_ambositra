@@ -1,0 +1,32 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: rm_lang_mg\n"
+"Language-Team: Malagasy\n"
+"Language: mg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generated-By: rm_lang_mg/tools/build_po.py\n"
+"X-Generated-From: Odoo 18.0 resource_mail.pot (code terms)\n"
+
+#. module: resource_mail
+#. odoo-javascript
+#: code:addons/resource_mail/static/src/components/avatar_card_resource/avatar_card_resource_popover.xml:0
+msgid "Idle"
+msgstr "Tsy miasa"
+
+#. module: resource_mail
+#. odoo-javascript
+#: code:addons/resource_mail/static/src/components/avatar_card_resource/avatar_card_resource_popover.xml:0
+msgid "Offline"
+msgstr "Tsy eo an-tserasera"
+
+#. module: resource_mail
+#. odoo-javascript
+#: code:addons/resource_mail/static/src/components/avatar_card_resource/avatar_card_resource_popover.xml:0
+msgid "Online"
+msgstr "Eo an-tserasera"

@@ -1,0 +1,967 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: rm_lang_mg\n"
+"Language-Team: Malagasy\n"
+"Language: mg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generated-By: rm_lang_mg/tools/build_po.py\n"
+"X-Generated-From: Odoo 18.0 mail.pot (code terms)\n"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/discuss/call/common/call_invitation.xml:0
+msgid "Accept"
+msgstr "Ekena"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/attachment_list.xml:0
+msgid "Actions"
+msgstr "Hetsika"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/chatter.xml:0
+#: code:addons/mail/static/src/core/web/activity_menu.xml:0
+msgid "Activities"
+msgstr "Asa"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/activity_menu.xml:0
+msgid "Activity"
+msgstr "Asa"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/follower_list.xml:0
+msgid "Add Followers"
+msgstr "Hanampy mpanaraka"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/message_reactions.xml:0
+msgid "Add Reaction"
+msgstr "Hanampy fihetseham-po"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/message_actions.js:0
+msgid "Add a Reaction"
+msgstr "Hanampy fihetseham-po"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/messaging_menu_patch.js:0
+#: code:addons/mail/static/src/core/web/messaging_menu_patch.xml:0
+msgid "All"
+msgstr "Rehetra"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/follower_subtype_dialog.xml:0
+msgid "Apply"
+msgstr "Ampiharo"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/activity.xml:0
+msgid "Assigned to"
+msgstr "Nankinina amin'i"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/chatter.xml:0
+#: code:addons/mail/static/src/core/common/composer.xml:0
+msgid "Attach files"
+msgstr "Hanampy rakitra"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/discuss/core/common/attachment_panel.xml:0
+#: code:addons/mail/static/src/discuss/core/common/thread_actions.js:0
+msgid "Attachments"
+msgstr "Rakitra miraikitra"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/chat_window.xml:0
+#: code:addons/mail/static/src/core/common/message_in_reply.xml:0
+#: code:addons/mail/static/src/core/public_web/discuss.xml:0
+#: code:addons/mail/static/src/discuss/call/common/call_invitation.xml:0
+#: code:addons/mail/static/src/discuss/call/common/call_participant_card.xml:0
+msgid "Avatar"
+msgstr "Sarin'olona"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/thread_icon.xml:0
+msgid "Away"
+msgstr "Lasa"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/notification_model.js:0
+msgid "Bounced"
+msgstr "Niverina"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/scheduled_message.xml:0
+#: code:addons/mail/static/src/core/common/link_preview_confirm_delete.xml:0
+#: code:addons/mail/static/src/core/common/message_confirm_dialog.xml:0
+#: code:addons/mail/static/src/core/web/activity.xml:0
+#: code:addons/mail/static/src/core/web/activity_list_popover_item.xml:0
+#: code:addons/mail/static/src/core/web/follower_subtype_dialog.xml:0
+#: code:addons/mail/static/src/discuss/call/common/call_settings.xml:0
+msgid "Cancel"
+msgstr "Aoka ihany"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/scheduled_message.js:0
+msgid "Cancel Message"
+msgstr "Foano ny hafatra"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/notification_model.js:0
+msgid "Cancelled"
+msgstr "Nofoanana"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/public_web/messaging_menu.js:0
+msgid "Channel"
+msgstr "Fantsona"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/public_web/discuss_app_model.js:0
+#: code:addons/mail/static/src/core/web/messaging_menu_patch.xml:0
+msgid "Channels"
+msgstr "Fantsona"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/public_web/messaging_menu.js:0
+msgid "Chat"
+msgstr "Resaka"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/messaging_menu_patch.xml:0
+msgid "Chats"
+msgstr "Resaka"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/chatter.xml:0
+#: code:addons/mail/static/src/chatter/web/mail_composer_schedule_dialog.xml:0
+#: code:addons/mail/static/src/chatter/web/scheduled_message.js:0
+#: code:addons/mail/static/src/core/common/search_message_input.xml:0
+msgid "Close"
+msgstr "Hidiana"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/public_web/discuss_sidebar.xml:0
+msgid "Collapse panel"
+msgstr "Hoafenina ny takelaka"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/message_confirm_dialog.js:0
+msgid "Confirm"
+msgstr "Hamafiso"
+
+#. module: mail
+#. odoo-javascript
+#. odoo-python
+#: code:addons/mail/models/mail_template.py:0
+#: code:addons/mail/static/src/core/common/link_preview_confirm_delete.xml:0
+#: code:addons/mail/static/src/core/common/message_confirm_dialog.js:0
+msgid "Confirmation"
+msgstr "Fanamafisana"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/message_actions.js:0
+msgid "Copy Link"
+msgstr "Adikao ny rohy"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/discuss/core/public_web/sub_channel_list.xml:0
+#: code:addons/mail/static/src/views/web/activity/activity_renderer.xml:0
+msgid "Create"
+msgstr "Hamorona"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web_portal/chatter.js:0
+msgid "Creating a new record..."
+msgstr "Mamorona rakitra vaovao..."
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/link_preview_confirm_delete.xml:0
+#: code:addons/mail/static/src/core/common/message_actions.js:0
+#: code:addons/mail/static/src/views/web/fields/many2many_tags_email/many2many_tags_email.xml:0
+msgid "Delete"
+msgstr "Fafao"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/notification_model.js:0
+msgid "Delivered"
+msgstr "Tonga"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/activity_markasdone_popover.xml:0
+msgid "Discard"
+msgstr "Ario"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/activity_list_popover.xml:0
+#: code:addons/mail/static/src/core/web/activity_markasdone_popover.xml:0
+msgid "Done"
+msgstr "Vita"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/attachment_list.js:0
+#: code:addons/mail/static/src/core/common/attachment_list.xml:0
+msgid "Download"
+msgstr "Hampidina"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/message_actions.js:0
+msgid "Download Files"
+msgstr "Hampidina rakitra"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/activity.xml:0
+msgid "Due in"
+msgstr "Hifarana ao anatin'ny"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/activity.xml:0
+msgid "Due on"
+msgstr "Hifarana ny"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/scheduled_message.xml:0
+#: code:addons/mail/static/src/core/common/message_actions.js:0
+#: code:addons/mail/static/src/core/web/activity.xml:0
+#: code:addons/mail/static/src/core/web/activity_list_popover_item.xml:0
+msgid "Edit"
+msgstr "Hanova"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/notification_model.js:0
+msgid "Error"
+msgstr "Hadisoana"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/message.js:0
+msgid "Expand"
+msgstr "Hovelarina"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/public_web/discuss_sidebar.xml:0
+msgid "Expand panel"
+msgstr "Hovelarina ny takelaka"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/thread_icon.xml:0
+#: code:addons/mail/static/src/discuss/gif_picker/common/gif_picker.xml:0
+msgid "Favorites"
+msgstr "Ankafiziana"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/chatter.xml:0
+msgid "Files"
+msgstr "Rakitra"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/chatter.xml:0
+msgid "Follow"
+msgstr "Hanaraka"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/chatter_patch.js:0
+msgid "Following"
+msgstr "Manaraka"
+
+#. module: mail
+#. odoo-javascript
+#. odoo-python
+#: code:addons/mail/controllers/discuss/public_page.py:0
+#: code:addons/mail/static/src/discuss/core/public/welcome_page.js:0
+msgid "Guest"
+msgstr "Vahiny"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/thread_icon.xml:0
+#: code:addons/mail/static/src/core/web/store_service_patch.js:0
+#: code:addons/mail/static/src/core/web/thread_patch.xml:0
+msgid "History"
+msgstr "Tantara"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/im_status.xml:0
+#: code:addons/mail/static/src/discuss/web/avatar_card/avatar_card_popover.xml:0
+msgid "Idle"
+msgstr "Tsy miasa"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/thread_icon.xml:0
+#: code:addons/mail/static/src/core/web/store_service_patch.js:0
+msgid "Inbox"
+msgstr "Boaty fandraisana"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/activity.xml:0
+msgid "Info"
+msgstr "Fanazavana"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/discuss/core/common/channel_invitation.js:0
+msgid "Invite"
+msgstr "Hanasa"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/activity_menu.xml:0
+msgid "Late"
+msgstr "Tara"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/thread.xml:0
+msgid "Load More"
+msgstr "Hampiditra fanampiny"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/follower_list.xml:0
+#: code:addons/mail/static/src/core/web/recipient_list.xml:0
+#: code:addons/mail/static/src/discuss/core/common/channel_member_list.xml:0
+msgid "Load more"
+msgstr "Hampiditra fanampiny"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/navigable_list.xml:0
+#: code:addons/mail/static/src/core/public_web/messaging_menu.xml:0
+msgid "Loading…"
+msgstr "Mampiditra…"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/mail_composer_send_dropdown.xml:0
+#: code:addons/mail/static/src/core/common/composer.js:0
+msgid "Log"
+msgstr "Hanoratra"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/mail_composer_send_dropdown.xml:0
+msgid "Log Later"
+msgstr "Hanoratra aoriana"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web_portal/composer_patch.js:0
+msgid "Log an internal note…"
+msgstr "Hanoratra fanamarihana anatiny…"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/chatter.xml:0
+#: code:addons/mail/static/src/core/common/composer.js:0
+msgid "Log note"
+msgstr "Fanamarihana"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/public_web/notification_item.xml:0
+msgid "Mark As Read"
+msgstr "Mariho fa voavaky"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/activity.xml:0
+#: code:addons/mail/static/src/core/web/activity_markasdone_popover.xml:0
+msgid "Mark Done"
+msgstr "Mariho fa vita"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/thread_actions.js:0
+msgid "Mark all read"
+msgstr "Mariho fa voavaky daholo"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/message_actions.js:0
+#: code:addons/mail/static/src/core/common/thread.xml:0
+msgid "Mark as Read"
+msgstr "Mariho fa voavaky"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/message_actions.js:0
+msgid "Mark as Todo"
+msgstr "Mariho ho atao"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/message_actions.js:0
+msgid "Mark as Unread"
+msgstr "Mariho fa tsy voavaky"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/activity_list_popover_item.xml:0
+msgid "Mark as done"
+msgstr "Mariho fa vita"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/discuss/core/common/channel_member_list.xml:0
+#: code:addons/mail/static/src/discuss/core/common/thread_actions.js:0
+msgid "Members"
+msgstr "Mpikambana"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/command_category.js:0
+msgid "Mentions"
+msgstr "Voatonona"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/message.js:0
+msgid "Message"
+msgstr "Hafatra"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/messaging_menu_patch.xml:0
+#: code:addons/mail/static/src/js/tools/debug_manager.js:0
+msgid "Messages"
+msgstr "Hafatra"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/discuss/call/common/call_action_list.js:0
+msgid "More"
+msgstr "Fanampiny"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/thread.xml:0
+msgid "New"
+msgstr "Vaovao"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/discuss/core/web/messaging_menu_patch.xml:0
+msgid "New Message"
+msgstr "Hafatra vaovao"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/chat_window_model.js:0
+#: code:addons/mail/static/src/core/common/out_of_focus_service.js:0
+msgid "New message"
+msgstr "Hafatra vaovao"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/mail_composer_schedule_dialog.xml:0
+msgid "Next Monday Morning"
+msgstr "Alatsinainy maraina manaraka"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/message_patch.js:0
+msgid "No"
+msgstr "Tsia"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/follower_list.xml:0
+msgid "No Followers"
+msgstr "Tsy misy mpanaraka"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/message_card_list.js:0
+msgid "No messages found"
+msgstr "Tsy misy hafatra hita"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/chatter.xml:0
+msgid "No recipient"
+msgstr "Tsy misy mpandray"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/discuss/core/web/channel_selector.js:0
+msgid "No results found"
+msgstr "Tsy misy valiny hita"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/message_patch.js:0
+msgid "None"
+msgstr "Tsy misy"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/message.js:0
+msgid "Note"
+msgstr "Fanamarihana"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/discuss/core/common/notification_settings.xml:0
+#: code:addons/mail/static/src/discuss/core/common/thread_actions.js:0
+msgid "Notification Settings"
+msgstr "Fandrindrana ny fampandrenesana"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/im_status.xml:0
+#: code:addons/mail/static/src/core/common/thread_icon.xml:0
+#: code:addons/mail/static/src/discuss/web/avatar_card/avatar_card_popover.xml:0
+msgid "Offline"
+msgstr "Tsy eo an-tserasera"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/im_status.xml:0
+#: code:addons/mail/static/src/core/common/thread_icon.xml:0
+#: code:addons/mail/static/src/discuss/web/avatar_card/avatar_card_popover.xml:0
+msgid "Online"
+msgstr "Eo an-tserasera"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/thread_actions.js:0
+msgid "Open"
+msgstr "Sokafy"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/public_web/discuss_sidebar.xml:0
+msgid "Options"
+msgstr "Safidy"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/activity_list_popover.xml:0
+msgid "Overdue"
+msgstr "Tara"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/mail_composer_schedule_dialog.xml:0
+msgid "Pick a specific time"
+msgstr "Fidio ora manokana"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/discuss/message_pin/common/message_actions.js:0
+msgid "Pin"
+msgstr "Hotokanana"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/activity_list_popover.xml:0
+msgid "Planned"
+msgstr "Voalahatra"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/chatter.xml:0
+msgid "Planned Activities"
+msgstr "Asa voalahatra"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/chatter.xml:0
+msgid "Pop out Attachments"
+msgstr "Asehoy mitokana ny rakitra"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/attachment_list.xml:0
+#: code:addons/mail/static/src/core/web/activity_mail_template.xml:0
+msgid "Preview"
+msgstr "Topi-maso"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/messaging_menu_patch.xml:0
+#: code:addons/mail/static/src/discuss/core/public_web/discuss_sidebar_categories.xml:0
+msgid "Quick search"
+msgstr "Fikarohana haingana"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/scheduled_message.xml:0
+#: code:addons/mail/static/src/core/web_portal/message_patch.js:0
+msgid "Read Less"
+msgstr "Hamaky vitsy"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/scheduled_message.xml:0
+#: code:addons/mail/static/src/core/web_portal/message_patch.js:0
+msgid "Read More"
+msgstr "Hamaky fanampiny"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/command_category.js:0
+msgid "Recent"
+msgstr "Farany"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/discuss/call/common/call_action_list.xml:0
+msgid "Reject"
+msgstr "Lavina"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/attachment_list.js:0
+#: code:addons/mail/static/src/core/common/attachment_list.xml:0
+#: code:addons/mail/static/src/core/common/link_preview.xml:0
+#: code:addons/mail/static/src/core/common/message_reaction_menu.xml:0
+msgid "Remove"
+msgstr "Esory"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/follower_list.xml:0
+msgid "Remove this follower"
+msgstr "Esory ity mpanaraka ity"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/message_actions.js:0
+msgid "Reply"
+msgstr "Hamaly"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/mail_template.py:0
+msgid "Report"
+msgstr "Tatitra"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/message_actions.js:0
+msgid "Revert"
+msgstr "Avereno"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/mail_composer_schedule_dialog.xml:0
+msgid "Schedule"
+msgstr "Handahatra"
+
+#. module: mail
+#. odoo-javascript
+#. odoo-python
+#: code:addons/mail/static/src/core/web/activity_model.js:0
+#: code:addons/mail/static/src/core/web/store_service_patch.js:0
+#: code:addons/mail/wizard/mail_activity_schedule.py:0
+msgid "Schedule Activity"
+msgstr "Handahatra asa"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/mail_composer_schedule_dialog.xml:0
+msgid "Schedule Message"
+msgstr "Handahatra hafatra"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/mail_composer_schedule_dialog.xml:0
+msgid "Schedule Note"
+msgstr "Handahatra fanamarihana"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/views/web/activity/activity_renderer.xml:0
+msgid "Schedule activity"
+msgstr "Handahatra asa"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/activity_list_popover.xml:0
+msgid "Schedule an activity"
+msgstr "Handahatra asa"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/chatter.xml:0
+msgid "Scheduled Messages"
+msgstr "Hafatra voalahatra"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/search_message_input.xml:0
+msgid "Search"
+msgstr "Fikarohana"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/chatter.xml:0
+#: code:addons/mail/static/src/core/common/search_message_input.xml:0
+#: code:addons/mail/static/src/core/common/thread_actions.js:0
+msgid "Search Messages"
+msgstr "Hikaroka hafatra"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/mention_list.js:0
+#: code:addons/mail/static/src/core/web/mention_list.xml:0
+#: code:addons/mail/static/src/discuss/gif_picker/common/gif_picker.xml:0
+msgid "Search..."
+msgstr "Mitadiava..."
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/mail_composer_send_dropdown.xml:0
+#: code:addons/mail/static/src/core/common/composer.js:0
+msgid "Send"
+msgstr "Alefaso"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/mail_composer_send_dropdown.xml:0
+msgid "Send Later"
+msgstr "Alefaso aoriana"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/scheduled_message.xml:0
+#: code:addons/mail/static/src/core/web/activity_mail_template.xml:0
+msgid "Send Now"
+msgstr "Alefaso izao"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web_portal/composer_patch.js:0
+msgid "Send a message to followers…"
+msgstr "Handefa hafatra ho an'ny mpanaraka…"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/chatter.xml:0
+#: code:addons/mail/static/src/discuss/web/avatar_card/avatar_card_popover.xml:0
+msgid "Send message"
+msgstr "Handefa hafatra"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/message_seen_indicator.js:0
+#: code:addons/mail/static/src/core/common/notification_model.js:0
+msgid "Sent"
+msgstr "Nalefa"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/attachment_upload_service.js:0
+msgid "Server error"
+msgstr "Hadisoana avy amin'ny lohamilina"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/chatter_patch.js:0
+msgid "Show Followers"
+msgstr "Asehoy ny mpanaraka"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/activity_button.js:0
+msgid "Show activities"
+msgstr "Asehoy ny asa"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/suggested_recipient_list.xml:0
+msgid "Show less"
+msgstr "Asehoy vitsy"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/suggested_recipient_list.xml:0
+msgid "Show more"
+msgstr "Asehoy fanampiny"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/store_service_patch.js:0
+msgid "Starred"
+msgstr "Misy kintana"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/public_web/discuss_app_model.js:0
+#: code:addons/mail/static/src/discuss/core/web/messaging_menu_patch.xml:0
+msgid "Start a conversation"
+msgstr "Hanomboka resaka"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/scheduled_message.xml:0
+#: code:addons/mail/static/src/core/common/message.xml:0
+msgid "Subject:"
+msgstr "Lohahevitra:"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/chatter.xml:0
+msgid "To:"
+msgstr "Ho an'i:"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/message_model.js:0
+#: code:addons/mail/static/src/core/web/activity_list_popover.xml:0
+#: code:addons/mail/static/src/core/web/activity_list_popover_item.js:0
+#: code:addons/mail/static/src/core/web/activity_menu.xml:0
+msgid "Today"
+msgstr "Androany"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/activity_list_popover_item.js:0
+msgid "Tomorrow"
+msgstr "Rahampitso"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/mail_composer_schedule_dialog.xml:0
+msgid "Tomorrow Afternoon"
+msgstr "Rahampitso hariva"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/mail_composer_schedule_dialog.xml:0
+msgid "Tomorrow Morning"
+msgstr "Rahampitso maraina"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/message_actions.js:0
+msgid "Translate"
+msgstr "Hadika"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/chatter/web/chatter_patch.js:0
+#: code:addons/mail/static/src/core/common/message_actions.js:0
+msgid "Unfollow"
+msgstr "Hijanona tsy hanaraka"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/common/message_card_list.xml:0
+#: code:addons/mail/static/src/discuss/message_pin/common/message_actions.js:0
+msgid "Unpin"
+msgstr "Esory amin'ny voatokana"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/mail_composer_template_selector.xml:0
+msgid "Untitled"
+msgstr "Tsy misy lohateny"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/activity_list_popover_item.xml:0
+msgid "Upload File"
+msgstr "Hampiakatra rakitra"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/activity_list_popover_item.xml:0
+msgid "Upload file"
+msgstr "Hampiakatra rakitra"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/discuss/core/public_web/message_actions.js:0
+msgid "View Thread"
+msgstr "Jereo ny resaka"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/activity_button.js:0
+#: code:addons/mail/static/src/views/web/fields/list_activity/list_activity.js:0
+msgid "Warning"
+msgstr "Fampitandremana"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/message_patch.js:0
+msgid "Yes"
+msgstr "Eny"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/activity_list_popover_item.js:0
+msgid "Yesterday"
+msgstr "Omaly"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/core/web/thread_patch.xml:0
+msgid "Your inbox is empty"
+msgstr "Foana ny boaty fandraisanao"
+
+#. module: mail
+#. odoo-javascript
+#: code:addons/mail/static/src/discuss/core/public/welcome_page.xml:0
+msgid "Your name"
+msgstr "Ny anaranao"
+
+#. module: mail
+#. odoo-python
+#: code:addons/mail/models/discuss/discuss_channel.py:0
+msgid "more"
+msgstr "fanampiny"

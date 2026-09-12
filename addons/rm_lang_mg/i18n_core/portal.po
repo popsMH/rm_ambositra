@@ -1,0 +1,116 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: rm_lang_mg\n"
+"Language-Team: Malagasy\n"
+"Language: mg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generated-By: rm_lang_mg/tools/build_po.py\n"
+"X-Generated-From: Odoo 18.0 portal.pot (code terms)\n"
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/xml/portal_chatter.xml:0
+msgid "Add attachment"
+msgstr "Hanampy rakitra"
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/xml/portal_chatter.xml:0
+msgid "Avatar"
+msgstr "Sarin'olona"
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/js/portal_security.js:0
+msgid "Close"
+msgstr "Hidiana"
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/js/portal_security.js:0
+msgid "Confirm"
+msgstr "Hamafiso"
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/js/portal_security.js:0
+msgid "Confirm Password"
+msgstr "Hamafiso ny teny miafina"
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/xml/portal_chatter.xml:0
+msgid "Delete"
+msgstr "Fafao"
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/js/portal_sidebar.js:0
+msgid "Due today"
+msgstr "Hifarana androany"
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/xml/portal_security.xml:0
+msgid "Forgot password?"
+msgstr "Hadino ny teny miafina?"
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/xml/portal_chatter.xml:0
+msgid "Leave a comment"
+msgstr "Manoratra hevitra"
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/xml/portal_chatter.xml:0
+msgid "Next"
+msgstr "Manaraka"
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/xml/portal_chatter.xml:0
+msgid "Previous"
+msgstr "Teo aloha"
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/js/portal_security.js:0
+msgid "Security Control"
+msgstr "Fanaraha-maso ny fiarovana"
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/js/portal_composer.js:0
+msgid "Send"
+msgstr "Alefaso"
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/signature_form/signature_form.xml:0
+msgid "Thank You!"
+msgstr "Misaotra!"
+
+#. module: portal
+#. odoo-python
+#: code:addons/portal/controllers/portal.py:0
+msgid "This document does not exist."
+msgstr "Tsy misy ity antontan-taratasy ity."
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/xml/portal_chatter.xml:0
+msgid "Write a message..."
+msgstr "Soraty hafatra..."
+
+#. module: portal
+#. odoo-javascript
+#: code:addons/portal/static/src/chatter/core/composer_patch.js:0
+msgid "Write a message…"
+msgstr "Soraty hafatra…"

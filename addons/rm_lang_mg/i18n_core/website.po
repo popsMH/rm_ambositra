@@ -1,0 +1,342 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"Last-Translator: rm_lang_mg\n"
+"Language-Team: Malagasy\n"
+"Language: mg\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generated-By: rm_lang_mg/tools/build_po.py\n"
+"X-Generated-From: Odoo 18.0 website.pot (code terms)\n"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.xml:0
+#: code:addons/website/static/src/components/dialog/seo.xml:0
+msgid "Add"
+msgstr "Hanampy"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/js/editor/snippets.editor.js:0
+msgid "Button"
+msgstr "Bokotra"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/dialog/dialog.js:0
+#: code:addons/website/static/src/components/dialog/page_properties.xml:0
+#: code:addons/website/static/src/js/utils.js:0
+#: code:addons/website/static/src/xml/website.editor.xml:0
+#: code:addons/website/static/src/xml/website.xml:0
+msgid "Cancel"
+msgstr "Aoka ihany"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/resource_editor/resource_editor.xml:0
+#: code:addons/website/static/src/components/views/theme_preview.xml:0
+#: code:addons/website/static/src/snippets/s_image_gallery/001.xml:0
+#: code:addons/website/static/src/xml/website.xml:0
+msgid "Close"
+msgstr "Hidiana"
+
+#. module: website
+#. odoo-python
+#: code:addons/website/models/website.py:0
+msgid "Company"
+msgstr "Orinasa"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/dialog/dialog.js:0
+msgid "Confirmation"
+msgstr "Fanamafisana"
+
+#. module: website
+#. odoo-python
+#: code:addons/website/models/website.py:0
+msgid "Contact Us"
+msgstr "Hifandray aminay"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/dialog/add_page_dialog.js:0
+#: code:addons/website/static/src/components/dialog/add_page_dialog.xml:0
+#: code:addons/website/static/src/js/utils.js:0
+msgid "Create"
+msgstr "Hamorona"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/services/website_service.js:0
+msgid "Data"
+msgstr "Angona"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/snippets/s_countdown/000.js:0
+msgid "Days"
+msgstr "Andro"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/dialog/seo.xml:0
+msgid "Description"
+msgstr "Famaritana"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/edit_head_body_dialog/edit_head_body_dialog.xml:0
+#: code:addons/website/static/src/xml/website.editor.xml:0
+msgid "Discard"
+msgstr "Ario"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/website_preview/website_preview.xml:0
+#: code:addons/website/static/src/js/editor/snippets.options.js:0
+#: code:addons/website/static/src/systray_items/edit_website.js:0
+msgid "Edit"
+msgstr "Hanova"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/xml/website_form.xml:0
+msgid "Error"
+msgstr "Hadisoana"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/systray_items/new_content.js:0
+msgid "Event"
+msgstr "Hetsika"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/resource_editor/resource_editor.xml:0
+msgid "Filter"
+msgstr "Sivana"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/dialog/edit_menu.xml:0
+msgid "Home"
+msgstr "Fandraisana"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/snippets/s_countdown/000.js:0
+msgid "Hours"
+msgstr "Ora"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/snippets/s_image_gallery/options.js:0
+msgid "Image"
+msgstr "Sary"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/systray_items/new_content.js:0
+msgid "Job Position"
+msgstr "Asa"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/js/editor/snippets.editor.js:0
+msgid "Link"
+msgstr "Rohy"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/website_preview/website_preview.xml:0
+#: code:addons/website/static/src/components/dialog/add_page_dialog.js:0
+#: code:addons/website/static/src/components/dialog/seo.xml:0
+#: code:addons/website/static/src/js/editor/html_editor.js:0
+#: code:addons/website/static/src/xml/web_editor.xml:0
+#: code:addons/website/static/src/xml/website.background.video.xml:0
+msgid "Loading..."
+msgstr "Mampiditra..."
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/js/utils.js:0
+msgid "Map"
+msgstr "Sarintany"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/snippets/s_countdown/000.js:0
+msgid "Minutes"
+msgstr "Minitra"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/views/theme_preview.xml:0
+msgid "Mobile"
+msgstr "Finday"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/dialog/edit_menu.xml:0
+msgid "Name"
+msgstr "Anarana"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/systray_items/new_content.xml:0
+msgid "New"
+msgstr "Vaovao"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/snippets/s_dynamic_snippet_carousel/000.xml:0
+#: code:addons/website/static/src/snippets/s_image_gallery/001.xml:0
+msgid "Next"
+msgstr "Manaraka"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/systray_items/new_content.xml:0
+msgid "Page"
+msgstr "Pejy"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.xml:0
+msgid "Pages"
+msgstr "Pejy"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/dialog/seo.xml:0
+#: code:addons/website/static/src/xml/website.editor.xml:0
+msgid "Preview"
+msgstr "Topi-maso"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/snippets/s_dynamic_snippet_carousel/000.xml:0
+#: code:addons/website/static/src/snippets/s_image_gallery/001.xml:0
+msgid "Previous"
+msgstr "Teo aloha"
+
+#. module: website
+#. odoo-python
+#: code:addons/website/models/website.py:0
+msgid "Privacy Policy"
+msgstr "Politikan'ny fiainana manokana"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/fields/publish_button.xml:0
+#: code:addons/website/static/src/components/fields/redirect_field.js:0
+#: code:addons/website/static/src/systray_items/publish.js:0
+msgid "Published"
+msgstr "Navoaka"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/xml/website.editor.xml:0
+msgid "Remove"
+msgstr "Esory"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/resource_editor/resource_editor.xml:0
+msgid "Reset"
+msgstr "Avereno"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/dialog/edit_menu.xml:0
+#: code:addons/website/static/src/components/dialog/seo.js:0
+#: code:addons/website/static/src/components/edit_head_body_dialog/edit_head_body_dialog.xml:0
+#: code:addons/website/static/src/components/resource_editor/resource_editor.xml:0
+#: code:addons/website/static/src/snippets/s_website_form/options.js:0
+#: code:addons/website/static/src/xml/website.editor.xml:0
+msgid "Save"
+msgstr "Tehirizo"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/js/backend/view_hierarchy/hierarchy_navbar.xml:0
+msgid "Search"
+msgstr "Fikarohana"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/snippets/s_countdown/000.js:0
+msgid "Seconds"
+msgstr "Segondra"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/wysiwyg_adapter/wysiwyg_adapter.js:0
+msgid "Share"
+msgstr "Zarao"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/js/send_mail_form.js:0
+msgid "Subject"
+msgstr "Lohahevitra"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/xml/website_form.xml:0
+#: code:addons/website/static/src/xml/website_form_editor.xml:0
+msgid "Success"
+msgstr "Nahomby"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/dialog/seo.xml:0
+msgid "Title"
+msgstr "Lohateny"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/fields/publish_button.xml:0
+#: code:addons/website/static/src/components/fields/redirect_field.js:0
+#: code:addons/website/static/src/systray_items/publish.js:0
+msgid "Unpublished"
+msgstr "Tsy navoaka"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/client_actions/configurator/configurator.xml:0
+msgid "Upload"
+msgstr "Hampiakatra"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/fields/redirect_field.xml:0
+#: code:addons/website/static/src/components/views/page_list.xml:0
+#: code:addons/website/static/src/components/wysiwyg_adapter/wysiwyg_adapter.js:0
+#: code:addons/website/static/src/js/editor/snippets.editor.js:0
+msgid "Website"
+msgstr "Tranonkala"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/js/send_mail_form.js:0
+msgid "Your Email"
+msgstr "Ny mailakao"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/js/send_mail_form.js:0
+msgid "Your Name"
+msgstr "Ny anaranao"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/js/send_mail_form.js:0
+msgid "Your Question"
+msgstr "Ny fanontanianao"

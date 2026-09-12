@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<templates xml:space="preserve">
+
+  <!--
+    Turn the navbar apps toggler into a button that opens the home menu action.
+
+    The target is web.NavBar.AppsMenu, NOT web.NavBar: the apps dropdown lives
+    in that t-call'ed sub-template, so an xpath against web.NavBar finds nothing.
+    Only the <Dropdown> node is replaced - the o_navbar_apps_menu wrapper and its
+    t-if="!isScopedApp" guard are left untouched, as is the env.isSmall branch
+    above it, so core's mobile burger sidebar keeps working.
+  -->
+  <t t-name="rm_theme.NavBar.AppsMenu" t-inherit="web.NavBar.AppsMenu" t-inherit-mode="extension">
+    <xpath expr="//Dropdown" position="replace">
+      <button
+        class="rm_apps_toggle"
+        data-hotkey="h"
+        title="Home Menu"
+        aria-label="Home Menu"
+        t-on-click="openHomeMenu"
+      >
+        <i class="oi oi-apps" aria-hidden="true"/>
+      </button>
+    </xpath>
+  </t>
+
+  <t t-name="rm_theme.HomeMenu">
+    <div class="rm_home_menu" t-att-class="props.className">
+      <!-- Evaluated once per render. -->
+      <t t-set="entries" t-value="displayedApps"/>
+      <t t-set="activeApp" t-value="menuService.getCurrentApp()"/>
+
+      <div class="rm_home_menu_inner">
+        <div class="rm_home_menu_search">
+          <i class="oi oi-search rm_home_menu_search_icon" aria-hidden="true"/>
+          <input
+            type="text"
+            t-ref="search"
+            class="rm_home_menu_input"
+            t-att-placeholder="searchPlaceholder"
+            t-att-aria-label="searchPlaceholder"
+            autocomplete="off"
+            t-model="state.query"
+          />
+        </div>
+
+        <div t-if="entries.length" class="rm_home_menu_grid" t-ref="grid" role="menu">
+          <a
+            t-foreach="entries"
+            t-as="entry"
+            t-key="entry.app.id"
+            class="rm_home_menu_app o_app"
+            t-att-class="{ rm_home_menu_app_active: activeApp === entry.app }"
+            t-att-href="getAppHref(entry.app)"
+            t-att-title="entry.app.name"
+            t-att-data-menu-xmlid="entry.app.xmlid"
+            t-att-data-section="entry.app.id"
+            role="menuitem"
+            tabindex="0"
+            t-on-click.prevent="() => this.onAppSelected(entry.app)"
+          >
+            <span class="rm_home_menu_icon">
+              <img
+                t-if="entry.icon.type === 'image'"
+                t-att-src="entry.icon.src"
+                t-att-alt="entry.app.name"
+                loading="lazy"
+              />
+              <i
+                t-elif="entry.icon.type === 'font'"
+                t-att-class="entry.icon.iconClass"
+                t-attf-style="color: {{entry.icon.color}}; background-color: {{entry.icon.backgroundColor}};"
+                aria-hidden="true"
+              />
+              <span t-else="" class="rm_home_menu_letter" t-esc="entry.icon.letter"/>
+            </span>
+            <span class="rm_home_menu_name" t-esc="entry.app.name"/>
+          </a>
+        </div>
+
+        <div t-else="" class="rm_home_menu_empty" t-esc="emptyMessage"/>
+      </div>
+    </div>
+  </t>
+
+</templates>

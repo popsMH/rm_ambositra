@@ -1,0 +1,177 @@
+// Home menu styles.
+//
+// Everything is scoped under .rm_home_menu (the client action root) or the
+// .rm_apps_toggle navbar button, so nothing leaks into the rest of the backend.
+
+$rm-home-icon-size: 4rem;
+$rm-home-tile-size: 5.5rem;
+$rm-home-columns: 6;
+$rm-home-columns-tablet: 4;
+$rm-home-columns-mobile: 3;
+
+// Mirror the styling core applies to the apps button it ships: navbar.scss's
+// `.o_nav_entry, .dropdown-toggle:not(.o-dropdown-toggle-custo)` rule plus
+// `.o_navbar_apps_menu .dropdown-toggle`. Replacing the Dropdown stripped the
+// `dropdown-toggle` class those rules key on, which is what left the icon
+// small, dark and jammed into the corner.
+//
+// Extending the same placeholders is preferred over just adding the
+// `dropdown-toggle` class: that class alone would also bring back Bootstrap's
+// caret, which core only suppresses through `.o-dropdown.dropdown-toggle::after`
+// - and `o-dropdown` carries dropdown semantics this button no longer has.
+.o_main_navbar .rm_apps_toggle {
+    --NavBar-entry-padding-left: #{$o-horizontal-padding};
+
+    @extend %-main-navbar-entry-base;      // height, vertical centring, entry colour
+    @extend %-main-navbar-entry-spacing;   // margins, padding, line-height
+
+    border: 0;
+    font-size: $o-navbar-brand-font-size;
+}
+
+.rm_home_menu {
+    height: 100%;
+    overflow-y: auto;
+    // Page background gradient from .claude/CLAUDE.md. Swap these three stops
+    // for a lavender ramp if you want the stock Enterprise look instead.
+    background: linear-gradient(135deg, #FFF7ED 0%, #FFFBEB 50%, #FEFCE8 100%);
+
+    .rm_home_menu_inner {
+        max-width: 60rem;
+        margin: 0 auto;
+        padding: map-get($spacers, 5) map-get($spacers, 3);
+    }
+
+    .rm_home_menu_search {
+        position: relative;
+        max-width: 24rem;
+        margin: 0 auto map-get($spacers, 5);
+    }
+
+    .rm_home_menu_search_icon {
+        position: absolute;
+        top: 50%;
+        left: .75rem;
+        transform: translateY(-50%);
+        pointer-events: none;
+        opacity: .6;
+    }
+
+    .rm_home_menu_input {
+        width: 100%;
+        padding: .5rem .75rem .5rem 2.25rem;
+        color: $body-color;
+        background-color: $white;
+        border: 1px solid $border-color;
+        border-radius: $border-radius-pill;
+
+        &:focus {
+            outline: 0;
+            border-color: $o-brand-primary;
+            box-shadow: 0 0 0 .2rem rgba($o-brand-primary, .18);
+        }
+    }
+
+    .rm_home_menu_grid {
+        display: grid;
+        grid-template-columns: repeat($rm-home-columns, minmax(0, 1fr));
+        gap: map-get($spacers, 4) map-get($spacers, 2);
+
+        @include media-breakpoint-down(lg) {
+            grid-template-columns: repeat($rm-home-columns-tablet, minmax(0, 1fr));
+        }
+
+        @include media-breakpoint-down(md) {
+            grid-template-columns: repeat($rm-home-columns-mobile, minmax(0, 1fr));
+        }
+    }
+
+    .rm_home_menu_app {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: map-get($spacers, 2);
+        padding: map-get($spacers, 2);
+        color: inherit;
+        text-align: center;
+        text-decoration: none;
+        border-radius: $border-radius;
+
+        &:hover,
+        &:focus,
+        &.focus {
+            color: inherit;
+            outline: 0;
+        }
+
+        // .focus is applied by the navigation hook for the highlighted item.
+        &:hover .rm_home_menu_icon,
+        &:focus .rm_home_menu_icon,
+        &.focus .rm_home_menu_icon {
+            transform: translateY(-2px);
+            box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .12);
+        }
+
+        &.focus .rm_home_menu_icon {
+            box-shadow: 0 0 0 2px $o-brand-primary, 0 .5rem 1rem rgba(0, 0, 0, .12);
+        }
+    }
+
+    .rm_home_menu_app_active .rm_home_menu_name {
+        font-weight: $font-weight-bold;
+    }
+
+    .rm_home_menu_icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: $rm-home-tile-size;
+        height: $rm-home-tile-size;
+        padding: ($rm-home-tile-size - $rm-home-icon-size) * .5;
+        background-color: $white;
+        border-radius: $border-radius-lg;
+        box-shadow: 0 .125rem .5rem rgba(0, 0, 0, .08);
+        transition: transform .12s ease-in-out, box-shadow .12s ease-in-out;
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        > i {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+            height: 100%;
+            font-size: $rm-home-icon-size * .5;
+            border-radius: $border-radius;
+        }
+    }
+
+    .rm_home_menu_letter {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        height: 100%;
+        font-size: $rm-home-icon-size * .45;
+        font-weight: $font-weight-bold;
+        color: color-contrast($o-brand-primary);
+        background-color: $o-brand-primary;
+        border-radius: $border-radius;
+    }
+
+    .rm_home_menu_name {
+        font-size: $font-size-sm;
+        line-height: 1.25;
+        overflow-wrap: anywhere;
+    }
+
+    .rm_home_menu_empty {
+        padding: map-get($spacers, 4);
+        text-align: center;
+        color: $text-muted;
+    }
+}

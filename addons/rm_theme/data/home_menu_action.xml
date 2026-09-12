@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <!--
+        Gives the home menu a stable server-side identity.
+
+        doAction() resolves the tag straight from the client action registry and
+        never needs this record, but the URL does: HomeMenu declares
+        path = "home-menu", so reloading /odoo/home-menu sends "home-menu" to
+        /web/action/load, which resolves it with search([('path', '=', ...)]).
+        Without this record that reload 404s.
+
+        It also makes the home menu selectable as a user's Home Action
+        (res.users.action_id).
+    -->
+    <record id="action_home_menu" model="ir.actions.client">
+        <field name="name">Apps</field>
+        <field name="tag">rm_theme.home_menu</field>
+        <field name="path">home-menu</field>
+        <field name="target">current</field>
+    </record>
+</odoo>

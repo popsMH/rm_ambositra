@@ -1,0 +1,25 @@
+// Brand colour overrides for the backend.
+//
+// This file is PREPENDED to web._assets_primary_variables (see __manifest__.py).
+// That ordering is mandatory, not cosmetic: web's own primary_variables.scss is
+// the first entry of that bundle and assigns every variable with `!default`, so
+// an appended override would be silently discarded.
+//
+// Assignments here deliberately omit `!default` - they must win, and they run
+// before core's, which makes core's `!default` a no-op. Variables derived from
+// these (e.g. $o-main-link-color: darken($o-brand-primary, 5%)) pick the new
+// values up automatically.
+//
+// Palette per .claude/CLAUDE.md.
+
+$o-community-color: #F39C12;  // Primary/brand orange
+$o-brand-primary: #F39C12;
+$o-brand-odoo: #F39C12;
+$o-action: #F39C12;
+
+// The rest of the project palette, with the core variable that controls each.
+// Left commented out on purpose: these repaint backend text globally, well
+// beyond the app drawer, so opt in deliberately.
+//
+// $o-main-headings-color: #1A1A2E;  // Dark text / dark surfaces
+// $o-main-text-color: #6B6B7B;      // Secondary/muted text

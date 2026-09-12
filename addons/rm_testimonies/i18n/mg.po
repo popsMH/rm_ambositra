@@ -393,7 +393,7 @@ msgstr "Lazao aminay ny tantaranao momba ny finoana sy ny fomba niasan'Andriaman
 
 #. module: rm_testimonies
 #: model:ir.actions.act_window,name:rm_testimonies.action_rm_testimony
-#: model:ir.ui.menu,name:rm_testimonies.menu_rm_testimony
+#: model:ir.ui.menu,name:rm_testimonies.menu_rm_testimonies_root
 #: model:website.page,name:rm_testimonies.testimonies_page
 #: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_list
 #: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_search

@@ -1,6 +1,6 @@
 {
     'name': 'Rhema Madagascar Testimonies',
-    'version': '18.0.1.4.0',
+    'version': '18.0.1.4.1',
     'summary': 'Testimonies app: moderation workflow and the public audio page',
     'description': """
 Adds the Testimonies app and the /fijoroana-vavolombelona page it feeds.

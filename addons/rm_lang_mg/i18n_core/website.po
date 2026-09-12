@@ -106,6 +106,13 @@ msgstr "Hanova"
 
 #. module: website
 #. odoo-javascript
+#: code:addons/website/static/src/components/dialog/edit_menu.xml:0
+#: code:addons/website/static/src/js/widgets/link_popover_widget.js:0
+msgid "Edit Menu"
+msgstr "Hanova ny menio"
+
+#. module: website
+#. odoo-javascript
 #: code:addons/website/static/src/xml/website_form.xml:0
 msgid "Error"
 msgstr "Hadisoana"
@@ -127,6 +134,14 @@ msgstr "Sivana"
 #: code:addons/website/static/src/components/dialog/edit_menu.xml:0
 msgid "Home"
 msgstr "Fandraisana"
+
+#. module: website
+#. odoo-javascript
+#. odoo-python
+#: code:addons/website/models/website.py:0
+#: code:addons/website/static/src/client_actions/website_preview/website_preview.xml:0
+msgid "Homepage"
+msgstr "Pejy fandraisana"
 
 #. module: website
 #. odoo-javascript
@@ -199,6 +214,13 @@ msgstr "Vaovao"
 #: code:addons/website/static/src/snippets/s_image_gallery/001.xml:0
 msgid "Next"
 msgstr "Manaraka"
+
+#. module: website
+#. odoo-javascript
+#: code:addons/website/static/src/components/dialog/seo.js:0
+#: code:addons/website/static/src/js/utils.js:0
+msgid "Optimize SEO"
+msgstr "Hanatsara ny SEO"
 
 #. module: website
 #. odoo-javascript

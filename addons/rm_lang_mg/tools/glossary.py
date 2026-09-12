@@ -525,3 +525,47 @@ GLOSSARY.update({
     "Write a message…": "Soraty hafatra…",
     "Password reset": "Fanovana ny teny miafina",
 })
+
+# ----------------------------------------------------------------------
+# Backend navigation. These are ir.ui.menu names, so they resolve from
+# this module with no deployment step. Sourced from the menus that were
+# still untranslated on this instance after the first install.
+#
+# "Site" is deliberately not "Tranonkala": that is already the Website
+# app's own label, and repeating it twice in one navbar reads badly. The
+# menu groups Homepage / Pages / Menus, so it is labelled by content.
+# ----------------------------------------------------------------------
+GLOSSARY.update({
+    "Site": "Votoaty",
+    "Reporting": "Tatitra",
+    "Reports": "Tatitra",
+    "Homepage": "Pejy fandraisana",
+    "Menus": "Menio",
+    "Menu Editor": "Mpanova menio",
+    "Edit Menu": "Hanova ny menio",
+    "Menu Items": "Zavatra ao amin'ny menio",
+    "Optimize SEO": "Hanatsara ny SEO",
+    "Redirects": "Fanodinana",
+    "Visitors": "Mpitsidika",
+    "Analytics": "Fanadihadiana",
+    "Websites": "Tranonkala",
+    "This page": "Ity pejy ity",
+    "Users & Companies": "Mpampiasa sy Orinasa",
+    "Security": "Fiarovana",
+    "User Interface": "Endrika fampiasa",
+    "Emails": "Mailaka",
+    "Email Templates": "Modely mailaka",
+    "Activity Types": "Karazana asa",
+    "Activity Plans": "Drafitrasa",
+    "Activity Overview": "Topi-maso ny asa",
+    "Guests": "Vahiny",
+    "Privacy": "Fiainana manokana",
+    "Resource": "Loharano",
+    "Resources": "Loharano",
+    "Working Schedules": "Fandaharam-potoana fiasana",
+    "Theme Store": "Fivarotana lohahevitra",
+    "Main Apps": "Rindranasa fototra",
+    "Tours": "Fitsangantsanganana",
+    "eCommerce": "Varotra an-tserasera",
+    "Canned Responses": "Valiny voaomana",
+})

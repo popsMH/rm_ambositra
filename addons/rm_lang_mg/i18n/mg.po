@@ -162,6 +162,25 @@ msgstr "Asa"
 msgid "Activity"
 msgstr "Asa"
 
+#. module: mail
+#: model:ir.actions.act_window,name:mail.mail_activity_action
+#: model:ir.ui.menu,name:mail.menu_mail_activities
+msgid "Activity Overview"
+msgstr "Topi-maso ny asa"
+
+#. module: mail
+#: model:ir.actions.act_window,name:mail.mail_activity_plan_action
+#: model:ir.ui.menu,name:mail.menu_mail_activity_plan
+msgid "Activity Plans"
+msgstr "Drafitrasa"
+
+#. module: mail
+#: model:ir.actions.act_window,name:mail.mail_activity_type_action
+#: model:ir.ui.menu,name:mail.menu_mail_activity_type
+#: model_terms:ir.ui.view,arch_db:mail.res_config_settings_view_form
+msgid "Activity Types"
+msgstr "Karazana asa"
+
 #. module: base
 #: model_terms:ir.ui.view,arch_db:website.s_card_options
 #: model_terms:ir.ui.view,arch_db:website.s_image_gallery_options
@@ -193,6 +212,12 @@ msgstr "Adiresy"
 #: model_terms:ir.ui.view,arch_db:base.ir_cron_view_search
 msgid "All"
 msgstr "Rehetra"
+
+#. module: website
+#: model:ir.actions.client,name:website.backend_dashboard
+#: model:ir.ui.menu,name:website.menu_website_analytics
+msgid "Analytics"
+msgstr "Fanadihadiana"
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.res_config_view_base
@@ -403,6 +428,13 @@ msgstr "Aoka ihany"
 #: model:ir.model.fields.selection,name:snailmail.selection__snailmail_letter__state__canceled
 msgid "Cancelled"
 msgstr "Nofoanana"
+
+#. module: mail
+#: model:ir.actions.act_window,name:mail.mail_canned_response_action
+#: model:ir.module.category,name:mail.module_category_canned_response
+#: model:ir.ui.menu,name:mail.menu_canned_responses
+msgid "Canned Responses"
+msgstr "Valiny voaomana"
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:website.snippets
@@ -1496,6 +1528,12 @@ msgstr "Faharetana"
 msgid "Edit"
 msgstr "Hanova"
 
+#. module: website
+#: model:ir.ui.menu,name:website.custom_menu_edit_menu
+#: model_terms:ir.ui.view,arch_db:website.website_page_properties_base_view_form
+msgid "Edit Menu"
+msgstr "Hanova ny menio"
+
 #. module: base
 #: model:ir.model.fields,field_description:mail.field_mail_blacklist_remove__email
 #: model:ir.model.fields,field_description:mail.field_mail_followers__email
@@ -1536,6 +1574,23 @@ msgstr "Mailaka"
 #: model_terms:ir.ui.view,arch_db:base.view_users_simple_form
 msgid "Email Address"
 msgstr "Adiresy mailaka"
+
+#. module: mail
+#: model:ir.actions.act_window,name:mail.action_email_template_tree_all
+#: model:ir.model,name:mail.model_mail_template
+#: model:ir.ui.menu,name:mail.menu_email_templates
+#: model_terms:ir.ui.view,arch_db:mail.res_config_settings_view_form
+msgid "Email Templates"
+msgstr "Modely mailaka"
+
+#. module: mail
+#: model:ir.actions.act_window,name:mail.action_view_mail_mail
+#: model:ir.ui.menu,name:mail.menu_mail_mail
+#: model_terms:ir.ui.view,arch_db:mail.mail_message_schedule_view_tree
+#: model_terms:ir.ui.view,arch_db:mail.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:mail.view_mail_tree
+msgid "Emails"
+msgstr "Mailaka"
 
 #. module: resource
 #: model:ir.model.fields,field_description:resource.field_resource_calendar_attendance__date_to
@@ -1810,6 +1865,13 @@ msgstr "Vondrona"
 msgid "Guest"
 msgstr "Vahiny"
 
+#. module: mail
+#: model:ir.actions.act_window,name:mail.mail_guest_action
+#: model:ir.ui.menu,name:mail.mail_guest_menu
+#: model_terms:ir.ui.view,arch_db:mail.mail_guest_view_tree
+msgid "Guests"
+msgstr "Vahiny"
+
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_client_action_form
 #: model_terms:ir.ui.view,arch_db:base.view_server_action_form
@@ -1850,6 +1912,14 @@ msgstr "Fandraisana"
 #: model:ir.actions.act_url,name:base.action_open_website
 msgid "Home Menu"
 msgstr "Menio fandraisana"
+
+#. module: website
+#: model:ir.model.fields,field_description:website.field_website_page__is_homepage
+#: model:ir.model.fields,field_description:website.field_website_page_properties__is_homepage
+#: model:ir.model.fields,field_description:website.field_website_page_properties_base__is_homepage
+#: model:ir.ui.menu,name:website.menu_website_preview
+msgid "Homepage"
+msgstr "Pejy fandraisana"
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_attendance_form
@@ -2376,6 +2446,11 @@ msgstr "Hiditra"
 msgid "Log out"
 msgstr "Hivoaka"
 
+#. module: base
+#: model:ir.ui.menu,name:base.menu_module_tree
+msgid "Main Apps"
+msgstr "Rindranasa fototra"
+
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_map
 #: model_terms:ir.ui.view,arch_db:website.snippets
@@ -2403,6 +2478,25 @@ msgstr "Mpikambana"
 #: model_terms:ir.ui.view,arch_db:base.edit_menu_access
 #: model_terms:ir.ui.view,arch_db:base.edit_menu_access_search
 msgid "Menu"
+msgstr "Menio"
+
+#. module: website
+#: model:ir.ui.menu,name:website.menu_edit_menu
+msgid "Menu Editor"
+msgstr "Mpanova menio"
+
+#. module: base
+#: model:ir.actions.act_window,name:base.grant_menu_access
+#: model:ir.ui.menu,name:base.menu_grant_menu_access
+msgid "Menu Items"
+msgstr "Zavatra ao amin'ny menio"
+
+#. module: base
+#: model:ir.ui.menu,name:website.menu_website_menu_list
+#: model_terms:ir.ui.view,arch_db:website.website_controller_pages_form_view
+#: model:ir.model.fields,field_description:base.field_ir_module_module__menus_by_module
+#: model_terms:ir.ui.view,arch_db:base.view_groups_form
+msgid "Menus"
 msgstr "Menio"
 
 #. module: base
@@ -2667,6 +2761,11 @@ msgid "Open"
 msgstr "Sokafy"
 
 #. module: website
+#: model:ir.ui.menu,name:website.menu_optimize_seo
+msgid "Optimize SEO"
+msgstr "Hanatsara ny SEO"
+
+#. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_website_form_options
 msgid "Optional"
 msgstr "Tsy voatery"
@@ -2885,6 +2984,14 @@ msgstr "Teo aloha"
 msgid "Priority"
 msgstr "Laharam-pahamehana"
 
+#. module: base
+#: model_terms:ir.ui.view,arch_db:mail.discuss_channel_view_form
+#: model:ir.ui.menu,name:privacy_lookup.privacy_menu
+#: model_terms:ir.ui.view,arch_db:website.res_config_settings_view_form
+#: model:ir.module.module,shortdesc:base.module_privacy_lookup
+msgid "Privacy"
+msgstr "Fiainana manokana"
+
 #. module: website
 #: model:website.configurator.feature,name:website.feature_page_privacy_policy
 #: model_terms:ir.ui.view,arch_db:website.privacy_policy
@@ -2929,6 +3036,11 @@ msgstr "Mpandray"
 msgid "Record"
 msgstr "Rakitra"
 
+#. module: website
+#: model:ir.ui.menu,name:website.menu_website_rewrite
+msgid "Redirects"
+msgstr "Fanodinana"
+
 #. module: sms
 #: model:ir.model.fields.selection,name:sms.selection__mail_notification__failure_type__sms_rejected
 msgid "Rejected"
@@ -2959,6 +3071,24 @@ msgid "Report"
 msgstr "Tatitra"
 
 #. module: base
+#: model:ir.ui.menu,name:website.menu_reporting
+#: model:ir.module.category,name:base.module_category_accounting_localizations_reporting
+#: model:ir.ui.menu,name:base.reporting_menuitem
+#: model_terms:res.partner,website_description:base.res_partner_2
+#: model_terms:res.partner,website_description:base.res_partner_4
+msgid "Reporting"
+msgstr "Tatitra"
+
+#. module: base
+#: model:ir.actions.act_window,name:base.ir_action_report
+#: model:ir.actions.act_window,name:base.reports_action
+#: model:ir.model.fields,field_description:base.field_ir_module_module__reports_by_module
+#: model:ir.ui.menu,name:base.menu_ir_action_report
+#: model:ir.ui.menu,name:base.reports_menuitem
+msgid "Reports"
+msgstr "Tatitra"
+
+#. module: base
 #: model_terms:ir.ui.view,arch_db:website.s_website_form_options
 #: model:ir.model.fields,field_description:base.field_ir_model_fields__required
 #: model_terms:ir.ui.view,arch_db:base.view_model_fields_search
@@ -2976,6 +3106,31 @@ msgstr "Avereno"
 #: model_terms:ir.ui.view,arch_db:auth_signup.reset_password
 msgid "Reset Password"
 msgstr "Hanova ny teny miafina"
+
+#. module: base
+#: model:ir.model.fields,field_description:resource.field_resource_calendar_attendance__resource_id
+#: model:ir.model.fields,field_description:resource.field_resource_calendar_leaves__resource_id
+#: model:ir.model.fields,field_description:resource.field_resource_mixin__resource_id
+#: model:ir.ui.menu,name:resource.menu_resource_config
+#: model_terms:ir.ui.view,arch_db:resource.resource_resource_form
+#: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar
+#: model_terms:ir.ui.view,arch_db:resource.view_resource_calendar_leaves_search
+#: model:ir.model.fields,field_description:base.field_ir_exports__resource
+#: model:ir.module.module,shortdesc:base.module_resource
+msgid "Resource"
+msgstr "Loharano"
+
+#. module: resource
+#: model:ir.actions.act_window,name:resource.action_resource_resource_tree
+#: model:ir.actions.act_window,name:resource.resource_resource_action_from_calendar
+#: model:ir.model,name:resource.model_resource_resource
+#: model:ir.model.fields,field_description:resource.field_res_users__resource_ids
+#: model:ir.ui.menu,name:resource.menu_resource_resource
+#: model_terms:ir.ui.view,arch_db:resource.resource_resource_tree
+#: model:ir.model,name:resource_mail.model_resource_resource
+#: model_terms:ir.ui.view,arch_db:website.template_footer_links
+msgid "Resources"
+msgstr "Loharano"
 
 #. module: base
 #: model:ir.model.fields.selection,name:resource.selection__resource_calendar_attendance__dayofweek__5
@@ -3035,6 +3190,12 @@ msgstr "Segondra"
 #: model_terms:ir.ui.view,arch_db:website.s_countdown
 msgid "Seconds"
 msgstr "Segondra"
+
+#. module: base
+#: model_terms:ir.ui.view,arch_db:portal.portal_my_security
+#: model:ir.ui.menu,name:base.menu_security
+msgid "Security"
+msgstr "Fiarovana"
 
 #. module: mail
 #: model_terms:ir.ui.view,arch_db:mail.email_compose_message_wizard_form
@@ -3146,6 +3307,12 @@ msgstr "Hiditra"
 #: model_terms:ir.ui.view,arch_db:auth_signup.signup
 msgid "Sign up"
 msgstr "Hisoratra anarana"
+
+#. module: website
+#: model:ir.ui.menu,name:website.menu_site
+#: model_terms:ir.ui.view,arch_db:website.res_config_settings_view_form
+msgid "Site"
+msgstr "Votoaty"
 
 #. module: base
 #: model:ir.model.fields,field_description:base.field_ir_filters__sort
@@ -3261,6 +3428,19 @@ msgid "Thank You!"
 msgstr "Misaotra!"
 
 #. module: base
+#: model:ir.actions.act_url,name:base.action_theme_store
+#: model:ir.ui.menu,name:base.menu_theme_store
+#: model:ir.ui.menu,name:base.theme_store
+msgid "Theme Store"
+msgstr "Fivarotana lohahevitra"
+
+#. module: website
+#: model:ir.ui.menu,name:website.menu_current_page
+#: model_terms:ir.ui.view,arch_db:website.s_popup_options
+msgid "This page"
+msgstr "Ity pejy ity"
+
+#. module: base
 #: model:ir.model.fields.selection,name:resource.selection__resource_calendar_attendance__dayofweek__3
 #: model:ir.model.fields.selection,name:base.selection__res_lang__week_start__4
 msgid "Thursday"
@@ -3357,6 +3537,14 @@ msgstr "Hatao"
 #: model_terms:ir.ui.view,arch_db:mail.mail_activity_view_search
 msgid "Today"
 msgstr "Androany"
+
+#. module: base
+#: model:ir.actions.act_window,name:web_tour.tour_action
+#: model:ir.model,name:web_tour.model_web_tour_tour
+#: model:ir.ui.menu,name:web_tour.menu_tour_action
+#: model:ir.module.module,shortdesc:base.module_web_tour
+msgid "Tours"
+msgstr "Fitsangantsanganana"
 
 #. module: base
 #: model_terms:ir.ui.view,arch_db:base.view_model_fields_search
@@ -3469,6 +3657,11 @@ msgid "User"
 msgstr "Mpampiasa"
 
 #. module: base
+#: model:ir.ui.menu,name:base.next_id_2
+msgid "User Interface"
+msgstr "Endrika fampiasa"
+
+#. module: base
 #: model_terms:ir.ui.view,arch_db:base_setup.res_config_settings_view_form
 #: model:ir.model.fields,field_description:bus.field_bus_presence__user_id
 #: model:ir.model.fields,field_description:portal.field_portal_wizard__user_ids
@@ -3489,6 +3682,11 @@ msgstr "Mpampiasa"
 msgid "Users"
 msgstr "Mpampiasa"
 
+#. module: base
+#: model:ir.ui.menu,name:base.menu_users
+msgid "Users & Companies"
+msgstr "Mpampiasa sy Orinasa"
+
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_video
 #: model_terms:ir.ui.view,arch_db:website.snippet_options_background_options
@@ -3500,6 +3698,15 @@ msgstr "Horonan-tsary"
 #: model:ir.model.fields,field_description:base.field_ir_module_category__visible
 msgid "Visible"
 msgstr "Hita"
+
+#. module: website
+#: model:ir.actions.act_window,name:website.website_visitors_action
+#: model:ir.model.fields,field_description:website.field_res_partner__visitor_ids
+#: model:ir.model.fields,field_description:website.field_res_users__visitor_ids
+#: model:ir.ui.menu,name:website.website_visitor_menu
+#: model_terms:ir.ui.view,arch_db:website.website_visitor_view_graph
+msgid "Visitors"
+msgstr "Mpitsidika"
 
 #. module: website
 #: model_terms:ir.ui.view,arch_db:website.s_alert_options
@@ -3547,6 +3754,14 @@ msgstr "Fampitandremana"
 msgid "Website"
 msgstr "Tranonkala"
 
+#. module: website
+#: model:ir.actions.act_window,name:website.action_website_list
+#: model:ir.ui.menu,name:website.menu_website_websites_list
+#: model_terms:ir.ui.view,arch_db:website.new_page_template_about_personal_s_numbers
+#: model_terms:ir.ui.view,arch_db:website.view_website_tree
+msgid "Websites"
+msgstr "Tranonkala"
+
 #. module: base
 #: model:ir.model.fields.selection,name:resource.selection__resource_calendar_attendance__dayofweek__2
 #: model:ir.model.fields.selection,name:base.selection__res_lang__week_start__3
@@ -3558,6 +3773,12 @@ msgstr "Alarobia"
 #: model:ir.model.fields.selection,name:base.selection__ir_cron__interval_type__weeks
 msgid "Weeks"
 msgstr "Herinandro"
+
+#. module: resource
+#: model:ir.actions.act_window,name:resource.action_resource_calendar_form
+#: model:ir.ui.menu,name:resource.menu_resource_calendar
+msgid "Working Schedules"
+msgstr "Fandaharam-potoana fiasana"
 
 #. module: auth_signup
 #: model_terms:ir.ui.view,arch_db:auth_signup.fields
@@ -3579,3 +3800,9 @@ msgstr "Ny anaranao"
 #: model:ir.model.fields,field_description:base.field_res_users__zip
 msgid "Zip"
 msgstr "Kaody paositra"
+
+#. module: base
+#: model:ir.ui.menu,name:website.menu_website_dashboard
+#: model:ir.module.module,shortdesc:base.module_website_sale
+msgid "eCommerce"
+msgstr "Varotra an-tserasera"

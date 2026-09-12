@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_rm_radio_program_reviewer,rm.radio.program reviewer,model_rm_radio_program,group_rm_radio_reviewer,1,1,1,0
+access_rm_radio_program_manager,rm.radio.program manager,model_rm_radio_program,group_rm_radio_manager,1,1,1,1
+access_rm_radio_song_request_reviewer,rm.radio.song.request reviewer,model_rm_radio_song_request,group_rm_radio_reviewer,1,1,1,0
+access_rm_radio_song_request_manager,rm.radio.song.request manager,model_rm_radio_song_request,group_rm_radio_manager,1,1,1,1

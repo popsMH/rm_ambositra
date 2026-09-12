@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<!--
+    Home page sections, each defined as a standalone snippet so the client can
+    reorder or drop them on any page from the builder. The home page itself
+    t-calls them so the markup lives in exactly one place; once the page is
+    edited in the builder Odoo flattens the calls into the saved page arch.
+-->
+
+<template id="s_rhema_hero" name="Rhema Hero">
+    <section class="s_rhema_hero pt32 pb24" data-snippet="s_rhema_hero" data-name="Rhema Hero">
+        <div class="container">
+            <div class="o_rhema_hero position-relative overflow-hidden">
+                <img src="/rm_website/static/src/img/hero_worship.jpg" alt=""
+                     class="o_rhema_hero_bg position-absolute top-0 start-0 w-100 h-100"/>
+                <div class="o_rhema_hero_overlay position-absolute top-0 start-0 w-100 h-100"/>
+                <div class="o_rhema_hero_body position-relative d-flex flex-column align-items-center text-center mx-auto">
+                    <h1 class="o_rhema_hero_title">Welcome to Rhema Madagascar Church</h1>
+                    <p class="o_rhema_hero_subtitle">A digital home where people can read the Bible, listen to inspiring testimonies, and tune in to live radio. Join us in worship and community.</p>
+                    <img src="/rm_website/static/src/img/hero_praise.jpg" alt="Praise"
+                         class="o_rhema_hero_photo" loading="lazy"/>
+                </div>
+            </div>
+        </div>
+    </section>
+</template>
+
+<!--
+    The card icons are inline SVG rather than the PNGs used by the header: the
+    header needs two colour variants per icon, these are tinted with
+    currentColor and cost no extra request.
+-->
+<template id="s_rhema_features" name="Rhema Feature Cards">
+    <section class="s_rhema_features pt24 pb24" data-snippet="s_rhema_features" data-name="Rhema Feature Cards">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <a href="/baiboly" class="o_rhema_fcard h-100 d-flex flex-column">
+                        <span class="o_rhema_fcard_icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+                        </span>
+                        <h3 class="o_rhema_fcard_title">Read the Bible</h3>
+                        <p class="o_rhema_fcard_desc flex-grow-1">Access the full Bible with an easy-to-use reader. Search by book, chapter, and verse.</p>
+                        <span class="o_rhema_fcard_cta">
+                            <span>Start reading</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                        </span>
+                    </a>
+                </div>
+                <div class="col-lg-4">
+                    <a href="/fijoroana-vavolombelona" class="o_rhema_fcard h-100 d-flex flex-column">
+                        <span class="o_rhema_fcard_icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg>
+                        </span>
+                        <h3 class="o_rhema_fcard_title">Testimonies (Audio)</h3>
+                        <p class="o_rhema_fcard_desc flex-grow-1">Listen to inspiring testimonies from members of our community sharing their faith journeys.</p>
+                        <span class="o_rhema_fcard_cta">
+                            <span>Listen now</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                        </span>
+                    </a>
+                </div>
+                <div class="col-lg-4">
+                    <a href="/radio" class="o_rhema_fcard h-100 d-flex flex-column">
+                        <span class="o_rhema_fcard_icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></svg>
+                        </span>
+                        <h3 class="o_rhema_fcard_title">Live Radio</h3>
+                        <p class="o_rhema_fcard_desc flex-grow-1">24/7 online radio with sermons, worship music, and spiritual teaching.</p>
+                        <span class="o_rhema_fcard_cta">
+                            <span>Listen</span>
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+</template>
+
+<!--
+    The quote and its reference are replaced every day by
+    rm_website/static/src/js/verse_of_the_day.js from /baiboly/verse-of-the-day,
+    so the markup the builder saves never contains a frozen copy of one day's
+    verse. They ship with a verse of their own, which stays on screen whenever
+    the route cannot answer. The label above them stays editable so the client
+    can reword it.
+-->
+<template id="s_rhema_verse" name="Rhema Verse of the Day">
+    <section class="s_rhema_verse pt24 pb32" data-snippet="s_rhema_verse" data-name="Rhema Verse of the Day">
+        <div class="container">
+            <div class="o_rhema_verse position-relative overflow-hidden text-center">
+                <span class="o_rhema_verse_blob o_rhema_verse_blob_top"/>
+                <span class="o_rhema_verse_blob o_rhema_verse_blob_bottom"/>
+                <div class="o_rhema_verse_body position-relative d-flex flex-column align-items-center">
+                    <p class="o_rhema_verse_label">Today's Verse</p>
+                    <blockquote class="o_rhema_verse_quote o_not_editable" data-oe-readonly="true">"For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life."</blockquote>
+                    <p class="o_rhema_verse_ref o_not_editable" data-oe-readonly="true">John 3:16</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</template>
+
+<template id="homepage" inherit_id="website.homepage" name="Rhema Home Page">
+    <xpath expr="//div[@id='wrap']" position="attributes">
+        <attribute name="class" remove="oe_empty" separator=" "/>
+        <attribute name="class" add="o_rhema_home" separator=" "/>
+    </xpath>
+    <xpath expr="//div[@id='wrap']" position="inside">
+        <t t-call="rm_website.s_rhema_hero"/>
+        <t t-call="rm_website.s_rhema_features"/>
+        <t t-call="rm_website.s_rhema_verse"/>
+    </xpath>
+</template>
+
+</odoo>

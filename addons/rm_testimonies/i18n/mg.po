@@ -1,0 +1,582 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* rm_testimonies
+#
+msgid ""
+msgstr ""
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "034 XX XXX XX"
+msgstr "034 XX XXX XX"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_form
+msgid "Address of an audio file hosted elsewhere. Left aside when a file is uploaded below, which takes precedence."
+msgstr "Adiresin'ny rakitra feo apetraka any an-kafa. Tsy raharahaina raha misy rakitra alefa etsy ambany, izay manan-tombo."
+
+#. module: rm_testimonies
+#: model:ir.actions.act_window,name:rm_testimonies.action_rm_testimony
+#: model:ir.ui.menu,name:rm_testimonies.menu_rm_testimony_all
+msgid "All Testimonies"
+msgstr "Ny fijoroana vavolombelona rehetra"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Ambositra"
+msgstr "Ambositra"
+
+#. module: rm_testimonies
+#. odoo-javascript
+#: code:addons/rm_testimonies/static/src/js/testimonies.js:0
+msgid "Audio coming soon"
+msgstr "Ho avy tsy ho ela ny feo"
+
+#. module: rm_testimonies
+#: model:ir.model.fields,field_description:rm_testimonies.field_rm_testimony__audio_file
+msgid "Audio File"
+msgstr "Rakitra feo"
+
+#. module: rm_testimonies
+#: model:ir.model.fields,field_description:rm_testimonies.field_rm_testimony__audio_filename
+msgid "Audio Filename"
+msgstr "Anaran'ny rakitra feo"
+
+#. module: rm_testimonies
+#: model:ir.model.fields,field_description:rm_testimonies.field_rm_testimony__audio_url
+msgid "Audio Link"
+msgstr "Rohy feo"
+
+#. module: rm_testimonies
+#: model:ir.model.fields,field_description:rm_testimonies.field_rm_testimony__audio_src
+msgid "Audio Src"
+msgstr "Adiresin'ny feo"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_form
+msgid "Brother Nehemia"
+msgstr "Rahalahy Nehemia"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Cancel"
+msgstr "Aoka ihany"
+
+#. module: rm_testimonies
+#: model:ir.model.fields.selection,name:rm_testimonies.selection__rm_testimony__source__church
+msgid "Church"
+msgstr "Fiangonana"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_form
+msgid "Church testimonies are recorded by the team. Visitor testimonies come from the form on the page and reach it only once published."
+msgstr "Ny fijoroana vavolombelon'ny fiangonana dia raketin'ny ekipa. Ny an'ny mpitsidika kosa avy amin'ny fomba eo amin'ny pejy ary tsy tafiditra raha tsy efa navoaka."
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Close"
+msgstr "Hidiana"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_form
+msgid "Contact number left by a visitor with their submission. Never shown on the page."
+msgstr "Laharana finday navelan'ny mpitsidika niaraka tamin'ny nalefany. Tsy aseho eo amin'ny pejy mihitsy."
+
+#. module: rm_testimonies
+#: model:ir.model.fields,field_description:rm_testimonies.field_rm_testimony__date
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_search
+msgid "Date"
+msgstr "Daty"
+
+#. module: rm_testimonies
+#: model:ir.model.fields,field_description:rm_testimonies.field_rm_testimony__description
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_form
+msgid "Description"
+msgstr "Famaritana"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Do you have a testimony to share? We would love to hear your story of faith and how God has worked in your life."
+msgstr "Manana fijoroana vavolombelona holazaina ve ianao? Te-hihaino ny tantaranao momba ny finoana sy ny fomba niasan'Andriamanitra teo amin'ny fiainanao izahay."
+
+#. module: rm_testimonies
+#: model:ir.model.fields.selection,name:rm_testimonies.selection__rm_testimony__state__draft
+msgid "Draft"
+msgstr "Volavola"
+
+#. module: rm_testimonies
+#: model:ir.model.fields,field_description:rm_testimonies.field_rm_testimony__duration_display
+msgid "Duration"
+msgstr "Faharetana"
+
+#. module: rm_testimonies
+#: model:ir.model.fields,field_description:rm_testimonies.field_rm_testimony__duration
+msgid "Duration (seconds)"
+msgstr "Faharetana (segondra)"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Enter your name"
+msgstr "Ampidiro ny anaranao"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Example: A miraculous healing"
+msgstr "Ohatra: Fanasitranana mahagaga"
+
+#. module: rm_testimonies
+#. odoo-javascript
+#: code:addons/rm_testimonies/static/src/js/audio_field.js:0
+msgid "Field filled with the recording's length in seconds"
+msgstr "Saha fenoina ny faharetan'ny feo voarakitra amin'ny segondra"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Fill in the form below to share your story of faith. Our team will read it and get back to you."
+msgstr "Fenoy ny fomba etsy ambany mba hizarana ny tantaranao momba ny finoana. Hovakian'ny ekipanay izany ary hifandray aminao izahay."
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_form
+msgid "From Darkness to Light"
+msgstr "Avy amin'ny haizina ho amin'ny mazava"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_search
+msgid "From Visitors"
+msgstr "Avy amin'ny mpitsidika"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_search
+msgid "Group By"
+msgstr "Sokajiana araka"
+
+#. module: rm_testimonies
+#: model:ir.model.fields,field_description:rm_testimonies.field_rm_testimony__has_audio
+msgid "Has Audio"
+msgstr "Manana feo"
+
+#. module: rm_testimonies
+#: model:ir.model.fields,help:rm_testimonies.field_rm_testimony__duration
+msgid "Length of the recording, shown next to the speaker's name. Read from the file when one is attached, so it rarely needs typing. Leave at zero to hide it."
+msgstr "Faharetan'ny feo voarakitra, aseho eo akaikin'ny anaran'ny mpitantara. Vakina avy amin'ny rakitra rehefa misy napetaka, ka zara raha ilaina soratana. Avelao ho aotra raha tsy tiana aseho."
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Listen to inspiring stories of faith and transformation"
+msgstr "Mihainoa tantara mampahery momba ny finoana sy ny fiovana"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Loading the testimonies…"
+msgstr "Mampiditra ny fijoroana vavolombelona…"
+
+#. module: rm_testimonies
+#: model:res.groups,name:rm_testimonies.group_rm_testimony_manager
+msgid "Manager"
+msgstr "Mpitantana"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_search
+msgid "My Activities"
+msgstr "Ny asako"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Name *"
+msgstr "Anarana *"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_form
+msgid "Name of the person giving the testimony, as shown on the page."
+msgstr "Anaran'ny olona mitantara, araka ny aseho eo amin'ny pejy."
+
+#. module: rm_testimonies
+#. odoo-javascript
+#: code:addons/rm_testimonies/static/src/js/testimonies.js:0
+msgid "No testimony has been published yet."
+msgstr "Mbola tsy misy fijoroana vavolombelona navoaka."
+
+#. module: rm_testimonies
+#: model:ir.actions.act_window,help:rm_testimonies.action_rm_testimony_review
+msgid "Nothing waiting for review"
+msgstr "Tsy misy andrasana hodinihina"
+
+#. module: rm_testimonies
+#. odoo-python
+#: code:addons/rm_testimonies/models/rm_testimony.py:0
+msgid "Only a draft or rejected testimony can be sent for review."
+msgstr "Ny fijoroana vavolombelona volavola na nolavina ihany no azo alefa hodinihina."
+
+#. module: rm_testimonies
+#: model:ir.model.fields,help:rm_testimonies.field_rm_testimony__state
+msgid "Only validated testimonies appear on the website. What a visitor sends arrives to review, never straight on the page."
+msgstr "Ny fijoroana vavolombelona nankatoavina ihany no miseho eo amin'ny tranonkala. Izay alefan'ny mpitsidika dia tonga hodinihina, fa tsy mivantana eo amin'ny pejy."
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Optional. Record yourself with your phone, then choose the file here — mp3, m4a, ogg or wav, up to 10 MB."
+msgstr "Tsy voatery. Rakito amin'ny findainao ny feonao, dia safidio eto ilay rakitra — mp3, m4a, ogg na wav, 10 MB no farany."
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_search
+msgid "Origin"
+msgstr "Fiaviana"
+
+#. module: rm_testimonies
+#. odoo-javascript
+#: code:addons/rm_testimonies/static/src/js/testimonies.js:0
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Pause"
+msgstr "Ajanony"
+
+#. module: rm_testimonies
+#: model:ir.model.fields,field_description:rm_testimonies.field_rm_testimony__submitter_phone
+msgid "Phone"
+msgstr "Finday"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Phone *"
+msgstr "Finday *"
+
+#. module: rm_testimonies
+#. odoo-javascript
+#: code:addons/rm_testimonies/static/src/js/testimonies.js:0
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Play"
+msgstr "Alefaso"
+
+#. module: rm_testimonies
+#. odoo-python
+#: code:addons/rm_testimonies/controllers/main.py:0
+msgid "Please fill in all the required fields."
+msgstr "Fenoy azafady ny toerana rehetra ilaina."
+
+#. module: rm_testimonies
+#: model:ir.actions.act_window,help:rm_testimonies.action_rm_testimony
+msgid "Record a testimony"
+msgstr "Handrakitra fijoroana vavolombelona"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Recording"
+msgstr "Feo voarakitra"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_form
+msgid "Reject"
+msgstr "Lavina"
+
+#. module: rm_testimonies
+#: model:ir.model.fields.selection,name:rm_testimonies.selection__rm_testimony__state__rejected
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_search
+msgid "Rejected"
+msgstr "Nolavina"
+
+#. module: rm_testimonies
+#. odoo-python
+#: code:addons/rm_testimonies/models/rm_testimony.py:0
+msgid "Rejected, so it stays off the website."
+msgstr "Nolavina, ka tsy mipetraka eo amin'ny tranonkala."
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_form
+msgid "Reset to Draft"
+msgstr "Ampodiana ho volavola"
+
+#. module: rm_testimonies
+#. odoo-javascript
+#: code:addons/rm_testimonies/static/src/js/testimonies.js:0
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Resume"
+msgstr "Tohizo"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_form
+msgid "Review"
+msgstr "Fandinihana"
+
+#. module: rm_testimonies
+#: model:ir.model.fields,field_description:rm_testimonies.field_rm_testimony__review_note
+msgid "Review Note"
+msgstr "Fanamarihana momba ny fandinihana"
+
+#. module: rm_testimonies
+#. odoo-python
+#: code:addons/rm_testimonies/models/rm_testimony.py:0
+msgid "Review this testimony sent from the website"
+msgstr "Diniho ity fijoroana vavolombelona nalefa avy amin'ny tranonkala ity"
+
+#. module: rm_testimonies
+#: model:ir.model.fields,field_description:rm_testimonies.field_rm_testimony__reviewed_by
+msgid "Reviewed by"
+msgstr "Nodinihin'i"
+
+#. module: rm_testimonies
+#: model:ir.model.fields,field_description:rm_testimonies.field_rm_testimony__reviewed_on
+msgid "Reviewed on"
+msgstr "Daty nodinihina"
+
+#. module: rm_testimonies
+#: model:res.groups,name:rm_testimonies.group_rm_testimony_reviewer
+msgid "Reviewer"
+msgstr "Mpandinika"
+
+#. module: rm_testimonies
+#: model:ir.ui.view,name:rm_testimonies.s_rhema_testimonies
+msgid "Rhema Testimonies"
+msgstr "Fijoroana vavolombelona Rhema"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Send"
+msgstr "Alefaso"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_form
+msgid "Send for Review"
+msgstr "Alefa hodinihina"
+
+#. module: rm_testimonies
+#. odoo-javascript
+#: code:addons/rm_testimonies/static/src/js/testimonies.js:0
+msgid "Sending…"
+msgstr "Alefa…"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_form
+msgid "Sent by the Visitor"
+msgstr "Nalefan'ny mpitsidika"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Share your testimony"
+msgstr "Zarao ny fijoroana vavolombelonareo"
+
+#. module: rm_testimonies
+#: model:ir.model.fields,field_description:rm_testimonies.field_rm_testimony__source
+msgid "Source"
+msgstr "Fiaviana"
+
+#. module: rm_testimonies
+#: model:ir.model.fields,field_description:rm_testimonies.field_rm_testimony__speaker
+msgid "Speaker"
+msgstr "Mpitantara"
+
+#. module: rm_testimonies
+#: model:ir.model.fields,field_description:rm_testimonies.field_rm_testimony__state
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_search
+msgid "Status"
+msgstr "Sata"
+
+#. module: rm_testimonies
+#. odoo-javascript
+#: code:addons/rm_testimonies/static/src/js/testimonies.js:0
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Stop"
+msgstr "Ajanony tanteraka"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Submit"
+msgstr "Handefa"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Submit your testimony"
+msgstr "Alefaso ny fijoroana vavolombelonareo"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Tell us your story of faith and how God has worked in your life…"
+msgstr "Lazao aminay ny tantaranao momba ny finoana sy ny fomba niasan'Andriamanitra teo amin'ny fiainanao…"
+
+#. module: rm_testimonies
+#: model:ir.actions.act_window,name:rm_testimonies.action_rm_testimony
+#: model:ir.ui.menu,name:rm_testimonies.menu_rm_testimony
+#: model:website.page,name:rm_testimonies.testimonies_page
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_list
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_search
+msgid "Testimonies"
+msgstr "Fijoroana vavolombelona"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Testimonies (Audio)"
+msgstr "Fijoroana vavolombelona (Audio)"
+
+#. module: rm_testimonies
+#: model:ir.model,name:rm_testimonies.model_rm_testimony
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_form
+msgid "Testimony"
+msgstr "Fijoroana vavolombelona"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Testimony *"
+msgstr "Fijoroana vavolombelona *"
+
+#. module: rm_testimonies
+#. odoo-javascript
+#: code:addons/rm_testimonies/static/src/js/audio_field.js:0
+msgid "Testimony Audio"
+msgstr "Feon'ny fijoroana vavolombelona"
+
+#. module: rm_testimonies
+#. odoo-python
+#: code:addons/rm_testimonies/models/rm_testimony.py:0
+msgid "Testimony sent from the website by %s."
+msgstr "Fijoroana vavolombelona nalefan'i %s avy amin'ny tranonkala."
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Testimony title *"
+msgstr "Lohatenin'ny fijoroana vavolombelona *"
+
+#. module: rm_testimonies
+#. odoo-javascript
+#: code:addons/rm_testimonies/static/src/js/testimonies.js:0
+msgid "Thank you. Your testimony has been sent and our team will read it."
+msgstr "Misaotra. Lasa ny fijoroana vavolombelonao ary hovakian'ny ekipanay izany."
+
+#. module: rm_testimonies
+#. odoo-python
+#: code:addons/rm_testimonies/controllers/main.py:0
+msgid "That file is not an audio recording we can accept."
+msgstr "Tsy rakitra feo azonay ekena io rakitra io."
+
+#. module: rm_testimonies
+#. odoo-javascript
+#: code:addons/rm_testimonies/static/src/js/testimonies.js:0
+msgid "That recording is larger than %s MB. Please choose a shorter one."
+msgstr "Mihoatra ny %s MB io feo voarakitra io. Misafidiana iray fohifohy kokoa azafady."
+
+#. module: rm_testimonies
+#. odoo-javascript
+#: code:addons/rm_testimonies/static/src/js/testimonies.js:0
+msgid "That recording is too large to send."
+msgstr "Lehibe loatra io feo voarakitra io ka tsy afaka alefa."
+
+#. module: rm_testimonies
+#: model:ir.model.constraint,message:rm_testimonies.constraint_rm_testimony_duration_positive
+msgid "The duration cannot be negative."
+msgstr "Tsy mety ho latsaky ny aotra ny faharetana."
+
+#. module: rm_testimonies
+#. odoo-python
+#: code:addons/rm_testimonies/controllers/main.py:0
+msgid "The recording could not be read. Please try again."
+msgstr "Tsy voavaky ilay feo voarakitra. Andramo indray azafady."
+
+#. module: rm_testimonies
+#. odoo-python
+#: code:addons/rm_testimonies/controllers/main.py:0
+msgid "The recording is larger than %s MB. Please send a shorter one."
+msgstr "Mihoatra ny %s MB ilay feo voarakitra. Alefaso iray fohifohy kokoa azafady."
+
+#. module: rm_testimonies
+#. odoo-javascript
+#: code:addons/rm_testimonies/static/src/js/testimonies.js:0
+msgid "The testimonies could not be loaded. Please try again later."
+msgstr "Tsy tafiditra ny fijoroana vavolombelona. Andramo indray azafady."
+
+#. module: rm_testimonies
+#. odoo-javascript
+#: code:addons/rm_testimonies/static/src/js/testimonies.js:0
+msgid "This recording could not be played."
+msgstr "Tsy afaka nalefa ity feo voarakitra ity."
+
+#. module: rm_testimonies
+#. odoo-python
+#: code:addons/rm_testimonies/models/rm_testimony.py:0
+msgid "This testimony is already rejected."
+msgstr "Efa nolavina ity fijoroana vavolombelona ity."
+
+#. module: rm_testimonies
+#. odoo-python
+#: code:addons/rm_testimonies/models/rm_testimony.py:0
+msgid "This testimony is already validated."
+msgstr "Efa nankatoavina ity fijoroana vavolombelona ity."
+
+#. module: rm_testimonies
+#: model:ir.model.fields,field_description:rm_testimonies.field_rm_testimony__name
+msgid "Title"
+msgstr "Lohateny"
+
+#. module: rm_testimonies
+#: model:ir.actions.act_window,name:rm_testimonies.action_rm_testimony_review
+#: model:ir.model.fields.selection,name:rm_testimonies.selection__rm_testimony__state__to_review
+#: model:ir.ui.menu,name:rm_testimonies.menu_rm_testimony_review
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_search
+msgid "To Review"
+msgstr "Hodinihina"
+
+#. module: rm_testimonies
+#: model:ir.model.fields,field_description:rm_testimonies.field_rm_testimony__submitter_town
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.s_rhema_testimonies
+msgid "Town / Region"
+msgstr "Tanàna / Faritra"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_form
+msgid "Validate"
+msgstr "Ankatoavina"
+
+#. module: rm_testimonies
+#: model:ir.model.fields.selection,name:rm_testimonies.selection__rm_testimony__state__validated
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_search
+msgid "Validated"
+msgstr "Nankatoavina"
+
+#. module: rm_testimonies
+#. odoo-python
+#: code:addons/rm_testimonies/models/rm_testimony.py:0
+msgid "Validated and put on the website."
+msgstr "Nankatoavina ary napetraka eo amin'ny tranonkala."
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_form
+msgid "View on"
+msgstr "Jereo ao amin'ny"
+
+#. module: rm_testimonies
+#: model:ir.model.fields.selection,name:rm_testimonies.selection__rm_testimony__source__visitor
+msgid "Visitor"
+msgstr "Mpitsidika"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_form
+msgid "Website"
+msgstr "Tranonkala"
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_form
+msgid "What the page shows under the title."
+msgstr "Izay asehon'ny pejy eo ambanin'ny lohateny."
+
+#. module: rm_testimonies
+#: model:ir.model.fields,help:rm_testimonies.field_rm_testimony__submitter_town
+msgid "Where the person is writing from. Never shown on the page."
+msgstr "Ny toerana anoratan'ilay olona. Tsy aseho eo amin'ny pejy mihitsy."
+
+#. module: rm_testimonies
+#: model:ir.model.fields,help:rm_testimonies.field_rm_testimony__review_note
+msgid "Why the testimony was rejected, or any note the team wants to keep about it. Never shown on the page."
+msgstr "Ny antony nandavana ilay fijoroana vavolombelona, na fanamarihana tian'ny ekipa hotehirizina momba azy. Tsy aseho eo amin'ny pejy mihitsy."
+
+#. module: rm_testimonies
+#: model_terms:ir.ui.view,arch_db:rm_testimonies.view_rm_testimony_search
+msgid "Without Audio"
+msgstr "Tsy misy feo"
+
+#. module: rm_testimonies
+#. odoo-python
+#: code:addons/rm_testimonies/controllers/main.py:0
+msgid "Your submission is too long. Please shorten it."
+msgstr "Lava loatra ny nalefanao. Fohezo azafady."
+
+#. module: rm_testimonies
+#. odoo-javascript
+#: code:addons/rm_testimonies/static/src/js/testimonies.js:0
+msgid "Your testimony could not be sent. Please try again later."
+msgstr "Tsy lasa ny fijoroana vavolombelonao. Andramo indray azafady."

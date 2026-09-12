@@ -1,0 +1,939 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* rm_radio
+#
+msgid ""
+msgstr ""
+
+#. module: rm_radio
+#. odoo-python
+#: code:addons/rm_radio/models/rm_radio_program.py:0
+msgid "%(name)s overlaps with %(other)s, which is already on air then."
+msgstr ""
+"Mifanindry amin'ny %(other)s ny %(name)s, izay efa alefa amin'io "
+"fotoana io."
+
+#. module: rm_radio
+#. odoo-javascript
+#. odoo-python
+#: code:addons/rm_radio/controllers/main.py:0
+#: code:addons/rm_radio/static/src/js/float_time_picker_field.js:0
+msgid "%(time12)s %(period)s"
+msgstr "%(time12)s %(period)s"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "<span class=\"o_rhema_radio_share_label\">Share:</span>"
+msgstr "<span class=\"o_rhema_radio_share_label\">Zarao:</span>"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_form
+msgid ""
+"<span class=\"o_stat_text\">Radio</span>\n"
+"                            <span class=\"o_stat_text\">Page</span>"
+msgstr ""
+"<span class=\"o_stat_text\">Pejy</span>\n"
+"                            <span class=\"o_stat_text\">radio</span>"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "<span>Facebook</span>"
+msgstr "<span>Facebook</span>"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "<span>YouTube</span>"
+msgstr "<span>YouTube</span>"
+
+#. module: rm_radio
+#: model:ir.model.constraint,message:rm_radio.constraint_rm_radio_program_times_differ
+msgid "A program cannot start and end at the same time."
+msgstr ""
+"Tsy afaka manomboka sy mifarana amin'ny ora iray ihany ny "
+"fandaharana."
+
+#. module: rm_radio
+#. odoo-javascript
+#. odoo-python
+#: code:addons/rm_radio/controllers/main.py:0
+#: code:addons/rm_radio/static/src/js/float_time_picker_field.js:0
+msgid "AM"
+msgstr "Maraina"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "About Our Radio"
+msgstr "Momba ny Radio-nay"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_form
+msgid "Accept"
+msgstr "Ekena"
+
+#. module: rm_radio
+#: model:ir.model.fields.selection,name:rm_radio.selection__rm_radio_song_request__state__accepted
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_search
+msgid "Accepted"
+msgstr "Nekena"
+
+#. module: rm_radio
+#. odoo-python
+#: code:addons/rm_radio/models/rm_radio_song_request.py:0
+msgid "Accepted and passed on to the presenters."
+msgstr "Nekena ary nampitaina tamin'ny mpandahateny."
+
+#. module: rm_radio
+#: model_terms:ir.actions.act_window,help:rm_radio.action_rm_radio_program
+msgid "Add a program"
+msgstr "Hanampy fandaharana"
+
+#. module: rm_radio
+#: model:ir.model.fields,help:rm_radio.field_res_config_settings__rm_radio_stream_url
+msgid ""
+"Address of the live audio stream the player opens. The page shows no "
+"player until this is filled in."
+msgstr ""
+"Adiresin'ny fandefasana mivantana sokafan'ny mpilalao. Tsy misy "
+"mpilalao aseho ny pejy raha tsy feno ity."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid ""
+"Address the player opens. The radio page shows no player until this "
+"is filled in."
+msgstr ""
+"Adiresy sokafan'ny mpilalao. Tsy misy mpilalao aseho ny pejy radio "
+"raha tsy feno ity."
+
+#. module: rm_radio
+#: model:ir.actions.act_window,name:rm_radio.action_rm_radio_song_request
+#: model:ir.ui.menu,name:rm_radio.menu_rm_radio_request_all
+msgid "All Requests"
+msgstr "Ny fangatahana rehetra"
+
+#. module: rm_radio
+#: model:ir.model.fields,help:rm_radio.field_rm_radio_program__end_time
+msgid ""
+"An end earlier than the start means the program runs past midnight, "
+"so a night slot needs no splitting in two."
+msgstr ""
+"Ny fiafarana alohan'ny fanombohana dia midika fa mihoatra ny "
+"sasakalina ny fandaharana, ka tsy mila zaraina roa ny fotoana "
+"amin'ny alina."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_program_search
+msgid "Archived"
+msgstr "Voatahiry"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_search
+msgid "Artist"
+msgstr "Mpihira"
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_rm_radio_song_request__artist
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Artist / Band"
+msgstr "Mpihira / Tarika"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid ""
+"Broadcasting our church radio 24/7 with worship music, sermons, "
+"Bible teaching, and testimonies. Listen anytime, anywhere."
+msgstr ""
+"Mampita 24/7 ny radio fiangonana miaraka amin'ny hira fiderana, "
+"toriteny, fampianarana Baiboly, ary fijoroana vavolombelona. Mihaino "
+"amin'ny fotoana rehetra, na aiza na aiza."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Cancel"
+msgstr "Aoka ihany"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_bar.js:0
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Church Radio"
+msgstr "Radio Fiangonana"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.radio_bar
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Close"
+msgstr "Hidiana"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_bar.js:0
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+msgid "Connecting…"
+msgstr "Mampifandray…"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Current Program"
+msgstr "Fandaharana ankehitriny"
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_rm_radio_program__weekday
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_program_search
+msgid "Day"
+msgstr "Andro"
+
+#. module: rm_radio
+#: model:ir.model.fields,help:rm_radio.field_rm_radio_program__weekday
+msgid ""
+"Day the program is on. A program set to every day is part of every "
+"schedule; one set to a weekday only shows on that day."
+msgstr ""
+"Andro andefasana ny fandaharana. Ny voatondro ho isan'andro dia "
+"tafiditra amin'ny fandaharana rehetra; ny voatondro ho andro iray "
+"kosa dia miseho amin'io andro io ihany."
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_rm_radio_program__end_time
+msgid "End"
+msgstr "Fiafarana"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_program_search
+msgid "Every Day"
+msgstr "Isan'andro"
+
+#. module: rm_radio
+#: model:ir.model.fields.selection,name:rm_radio.selection__rm_radio_program__weekday__all
+msgid "Every day"
+msgstr "Isan'andro"
+
+#. module: rm_radio
+#: model_terms:ir.actions.act_window,help:rm_radio.action_rm_radio_song_request
+msgid ""
+"Every song visitors ask for is kept here, whether it was accepted or "
+"not."
+msgstr ""
+"Voatahiry eto ny hira rehetra nangatahin'ny mpitsidika, na nekena na "
+"tsia."
+
+#. module: rm_radio
+#: model:res.groups,comment:rm_radio.group_rm_radio_manager
+msgid ""
+"Everything a reviewer does, and sets the stream address and the "
+"social links."
+msgstr ""
+"Izay rehetra ataon'ny mpandinika, ary koa ny fandrindrana ny "
+"adiresin'ny fandefasana sy ny rohy sosialy."
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_res_config_settings__rm_radio_facebook_url
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid "Facebook Page"
+msgstr "Pejy Facebook"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid ""
+"Fill out the form below to request a worship song. Our team will "
+"review it and add it to the program."
+msgstr ""
+"Fenoy ny fombafomba etsy ambany mba hangataka hira fiderana. Ny "
+"ekipanay dia handinika izany ary halefa amin'ny fandaharana."
+
+#. module: rm_radio
+#: model:ir.model.fields.selection,name:rm_radio.selection__rm_radio_program__weekday__4
+msgid "Friday"
+msgstr "Zoma"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid "General"
+msgstr "Ankapobeny"
+
+#. module: rm_radio
+#: model_terms:ir.actions.act_window,help:rm_radio.action_rm_radio_program
+msgid ""
+"Give it a name, a host and the hours it runs. What is on air right now is\n"
+"           read from here, and so is the schedule the radio page shows."
+msgstr ""
+"Omeo anarana, mpandahateny ary ny ora andefasana azy. Avy eto no amakiana izay alefa izao\n"
+"           sy ny fandaharana aseho eo amin'ny pejy radio."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid ""
+"Have a favorite worship song? Send us your request and we'll add it "
+"to the program."
+msgstr ""
+"Manana hira fiderana tiana ve ianao? Alefaso aminay ny fangatahana "
+"ary hampiditra izany amin'ny fandaharana izahay."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_form
+msgid "Hillsong"
+msgstr "Hillsong"
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_rm_radio_program__host
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_program_search
+msgid "Host"
+msgstr "Mpandahateny"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/xml/float_time_picker.xml:0
+msgid "Hour"
+msgstr "Ora"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_form
+msgid "How Great Is Our God"
+msgstr "How Great Is Our God"
+
+#. module: rm_radio
+#: model:ir.ui.view,website_meta_description:rm_radio.radio_page_ir_ui_view
+msgid ""
+"Listen to the Rhema Madagascar church radio live: worship, sermons "
+"and Bible teaching around the clock."
+msgstr ""
+"Henoy mivantana ny radio fiangonana Rhema Madagasikara: fiderana, "
+"toriteny ary fampianarana Baiboly amin'ny fotoana rehetra."
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_bar.js:0
+msgid "Live"
+msgstr "Mivantana"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Live Broadcast"
+msgstr "Fandefasana Mivantana"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid "Live Stream"
+msgstr "Fandefasana mivantana"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Loading the schedule…"
+msgstr "Maka ny fandaharana…"
+
+#. module: rm_radio
+#: model:res.groups,name:rm_radio.group_rm_radio_manager
+msgid "Manager"
+msgstr "Tompon'andraikitra"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Message (optional)"
+msgstr "Hafatra (tsy voatery)"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_form
+msgid "Message from the Visitor"
+msgstr "Hafatra avy amin'ny mpitsidika"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/xml/float_time_picker.xml:0
+msgid "Minute"
+msgstr "Minitra"
+
+#. module: rm_radio
+#: model:ir.model.fields.selection,name:rm_radio.selection__rm_radio_program__weekday__0
+msgid "Monday"
+msgstr "Alatsinainy"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_program_form
+msgid "Morning Worship Service"
+msgstr "Fanompoam-pivavahana maraina"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/xml/float_time_picker.xml:0
+msgid "Morning or afternoon"
+msgstr "Maraina na hariva"
+
+#. module: rm_radio
+#: model:ir.model.fields.selection,name:rm_radio.selection__rm_radio_song_request__state__new
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_search
+msgid "New"
+msgstr "Vaovao"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+msgid "No program is scheduled for today."
+msgstr "Tsy misy fandaharana voalahatra androany."
+
+#. module: rm_radio
+#: model_terms:ir.actions.act_window,help:rm_radio.action_rm_radio_song_request
+msgid "No request yet"
+msgstr "Mbola tsy misy fangatahana"
+
+#. module: rm_radio
+#: model_terms:ir.actions.act_window,help:rm_radio.action_rm_radio_song_request_review
+msgid "Nothing waiting for review"
+msgstr "Tsy misy miandry fandinihana"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Off air right now"
+msgstr "Tsy alefa amin'izao fotoana izao"
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_rm_radio_program__is_live
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_program_form
+msgid "On Air"
+msgstr "Alefa izao"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "On Air Now"
+msgstr "Alefa izao"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+msgid "On air now on the church radio."
+msgstr "Alefa izao amin'ny radio fiangonana."
+
+#. module: rm_radio
+#. odoo-javascript
+#. odoo-python
+#: code:addons/rm_radio/controllers/main.py:0
+#: code:addons/rm_radio/static/src/js/float_time_picker_field.js:0
+msgid "PM"
+msgstr "Hariva"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_program_form
+msgid "Pasteur Naivoson"
+msgstr "Pasteur Naivoson"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_bar.js:0
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Pause"
+msgstr "Ajanony"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_bar.js:0
+msgid "Paused"
+msgstr "Najanona"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_bar.js:0
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+#: model_terms:ir.ui.view,arch_db:rm_radio.radio_bar
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Play"
+msgstr "Alefaso"
+
+#. module: rm_radio
+#. odoo-python
+#: code:addons/rm_radio/controllers/main.py:0
+msgid "Please tell us which song you would like to hear."
+msgstr "Lazao aminay ny hira tianao ho henoina."
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+msgid "Presented by %s."
+msgstr "Notarihin'i %s."
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_rm_radio_program__name
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_program_form
+msgid "Program"
+msgstr "Fandaharana"
+
+#. module: rm_radio
+#: model:ir.actions.act_window,name:rm_radio.action_rm_radio_program
+#: model:ir.ui.menu,name:rm_radio.menu_rm_radio_program
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_program_list
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_program_search
+msgid "Programs"
+msgstr "Fandaharana"
+
+#. module: rm_radio
+#: model:ir.module.category,name:rm_radio.module_category_rm_radio
+#: model:ir.ui.menu,name:rm_radio.menu_rm_radio_root
+#: model_terms:ir.ui.view,arch_db:rm_radio.radio_bar
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:rm_radio.snippets
+msgid "Radio"
+msgstr "Radio"
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_res_config_settings__rm_radio_station_name
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid "Radio Name"
+msgstr "Anaran'ny radio"
+
+#. module: rm_radio
+#: model:ir.model,name:rm_radio.model_rm_radio_program
+msgid "Radio Program"
+msgstr "Fandaharana radio"
+
+#. module: rm_radio
+#: model:ir.model,name:rm_radio.model_rm_radio_song_request
+msgid "Radio Song Request"
+msgstr "Fangatahana hira"
+
+#. module: rm_radio
+#: model:res.groups,comment:rm_radio.group_rm_radio_reviewer
+msgid ""
+"Reads the song requests sent from the website, accepts or turns them "
+"down, and keeps the schedule up to date."
+msgstr ""
+"Mamaky ny fangatahana hira nalefa avy amin'ny tranonkala, manaiky na "
+"mandà azy ireny, ary mitazona ny fandaharana ho vaovao."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_form
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_list
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_search
+msgid "Received"
+msgstr "Noraisina"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_form
+msgid "Reject"
+msgstr "Lavina"
+
+#. module: rm_radio
+#: model:ir.model.fields.selection,name:rm_radio.selection__rm_radio_song_request__state__rejected
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_search
+msgid "Rejected"
+msgstr "Nolavina"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Request a Song"
+msgstr "Mangataha hira"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Request a Worship Song"
+msgstr "Mangataha hira fiderana"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_form
+msgid "Reset to New"
+msgstr "Averina ho vaovao"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_form
+msgid "Review"
+msgstr "Fandinihana"
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_rm_radio_song_request__review_note
+msgid "Review Note"
+msgstr "Fanamarihana momba ny fandinihana"
+
+#. module: rm_radio
+#. odoo-python
+#: code:addons/rm_radio/models/rm_radio_song_request.py:0
+msgid "Review this song request sent from the website"
+msgstr "Diniho ity fangatahana hira nalefa avy amin'ny tranonkala ity"
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_rm_radio_song_request__reviewed_by
+msgid "Reviewed by"
+msgstr "Nodinihin'i"
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_rm_radio_song_request__reviewed_on
+msgid "Reviewed on"
+msgstr "Nodinihina tamin'ny"
+
+#. module: rm_radio
+#: model:res.groups,name:rm_radio.group_rm_radio_reviewer
+msgid "Reviewer"
+msgstr "Mpandinika"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid "Rhema Radio"
+msgstr "Rhema Radio"
+
+#. module: rm_radio
+#: model:ir.model.fields.selection,name:rm_radio.selection__rm_radio_program__weekday__5
+msgid "Saturday"
+msgstr "Asabotsy"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Send"
+msgstr "Alefaso"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Send request"
+msgstr "Alefaso ny fangatahana"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+msgid "Sending…"
+msgstr "Mandefa…"
+
+#. module: rm_radio
+#: model:ir.actions.act_window,name:rm_radio.action_rm_radio_config_settings
+#: model:ir.ui.menu,name:rm_radio.menu_rm_radio_settings
+msgid "Settings"
+msgstr "Fandrindrana"
+
+#. module: rm_radio
+#: model:ir.model.fields,help:rm_radio.field_rm_radio_program__description
+msgid "Shown on the page while the program is on air."
+msgstr "Aseho eo amin'ny pejy raha mbola alefa ny fandaharana."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid "Social"
+msgstr "Tambajotra sosialy"
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_rm_radio_song_request__song_title
+msgid "Song"
+msgstr "Hira"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_form
+msgid "Song Request"
+msgstr "Fangatahana hira"
+
+#. module: rm_radio
+#: model:ir.ui.menu,name:rm_radio.menu_rm_radio_requests
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_list
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_search
+msgid "Song Requests"
+msgstr "Fangatahana hira"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Song Title *"
+msgstr "Anaran'ny hira *"
+
+#. module: rm_radio
+#. odoo-python
+#: code:addons/rm_radio/models/rm_radio_song_request.py:0
+msgid "Song requested from the website: %s."
+msgstr "Hira nangatahina avy amin'ny tranonkala: %s."
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_rm_radio_program__start_time
+msgid "Start"
+msgstr "Fanombohana"
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_res_config_settings__rm_radio_timezone
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid "Station Timezone"
+msgstr "Faritr'ora ny onjam-peo"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid "Stream"
+msgstr "Fandefasana"
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_res_config_settings__rm_radio_stream_url
+msgid "Stream URL"
+msgstr "Adiresin'ny fandefasana"
+
+#. module: rm_radio
+#: model:ir.model.fields.selection,name:rm_radio.selection__rm_radio_program__weekday__6
+msgid "Sunday"
+msgstr "Alahady"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+msgid "Thank you. Your request has been sent to the team."
+msgstr "Misaotra. Voalefa amin'ny ekipa ny fangatahanao."
+
+#. module: rm_radio
+#: model:ir.model.constraint,message:rm_radio.constraint_rm_radio_program_end_time_in_day
+msgid "The end time must be a time of day."
+msgstr "Tsy maintsy ora anatin'ny andro ny fiafarana."
+
+#. module: rm_radio
+#: model:ir.model.fields,help:rm_radio.field_rm_radio_song_request__message
+msgid ""
+"The note the visitor sent with their request. Never read on air "
+"unless the team decides to."
+msgstr ""
+"Ny hafatra nalefan'ny mpitsidika niaraka tamin'ny fangatahany. Tsy "
+"vakiana an-onjam-peo raha tsy izany no ekena'ny ekipa."
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+msgid "The programme picks up again at the next slot on today's schedule."
+msgstr ""
+"Hiverina ny fandaharana amin'ny fotoana manaraka eo amin'ny "
+"fandaharana androany."
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+msgid "The schedule could not be loaded. Please try again later."
+msgstr "Tsy voaraina ny fandaharana. Andramo indray afaka kelikely."
+
+#. module: rm_radio
+#: model:ir.model.constraint,message:rm_radio.constraint_rm_radio_program_start_time_in_day
+msgid "The start time must be a time of day."
+msgstr "Tsy maintsy ora anatin'ny andro ny fanombohana."
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+msgid "The stream could not be reached. Please try again in a moment."
+msgstr "Tsy tratra ny fandefasana. Andramo indray afaka kelikely."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "The stream is not set up yet. Please come back soon."
+msgstr "Mbola tsy voaomana ny fandefasana. Miverena tsy ho ela."
+
+#. module: rm_radio
+#: model:ir.module.category,description:rm_radio.module_category_rm_radio
+msgid "The web radio: its schedule and the song requests visitors send."
+msgstr ""
+"Ny radio an-tranonkala: ny fandaharany sy ny fangatahana hira "
+"alefan'ny mpitsidika."
+
+#. module: rm_radio
+#. odoo-python
+#: code:addons/rm_radio/models/rm_radio_song_request.py:0
+msgid "This request is already accepted."
+msgstr "Efa nekena ity fangatahana ity."
+
+#. module: rm_radio
+#. odoo-python
+#: code:addons/rm_radio/models/rm_radio_song_request.py:0
+msgid "This request is already rejected."
+msgstr "Efa nolavina ity fangatahana ity."
+
+#. module: rm_radio
+#: model:ir.model.fields.selection,name:rm_radio.selection__rm_radio_program__weekday__3
+msgid "Thursday"
+msgstr "Alakamisy"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/float_time_picker_field.js:0
+msgid "Time (morning / afternoon)"
+msgstr "Ora (maraina / hariva)"
+
+#. module: rm_radio
+#: model:ir.model.fields,help:rm_radio.field_res_config_settings__rm_radio_timezone
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid ""
+"Timezone the schedule is read against, so the program on air is the "
+"one on the church's clock rather than the visitor's."
+msgstr ""
+"Faritr'ora amakiana ny fandaharana, mba ho ny amin'ny "
+"famantaranandron'ny fiangonana no alefa, fa tsy ny an'ny mpitsidika."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid ""
+"Title of the radio page, and the name in the small player that "
+"follows visitors from page to page. The page keeps its own wording "
+"while this is empty."
+msgstr ""
+"Lohatenin'ny pejy radio, sy ny anarana ao amin'ny mpilalao kely "
+"manaraka ny mpitsidika isaky ny pejy. Mitazona ny teniny manokana ny "
+"pejy raha mbola foana ity."
+
+#. module: rm_radio
+#: model:ir.actions.act_window,name:rm_radio.action_rm_radio_song_request_review
+#: model:ir.ui.menu,name:rm_radio.menu_rm_radio_request_review
+msgid "To Review"
+msgstr "Hodinihina"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Today's Schedule"
+msgstr "Fandaharana anio"
+
+#. module: rm_radio
+#: model:ir.model.fields.selection,name:rm_radio.selection__rm_radio_program__weekday__1
+msgid "Tuesday"
+msgstr "Talata"
+
+#. module: rm_radio
+#. odoo-python
+#: code:addons/rm_radio/models/rm_radio_song_request.py:0
+msgid "Turned down, so it does not go on air."
+msgstr "Nolavina, ka tsy halefa."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.radio_bar
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Volume"
+msgstr "Feo"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Want to add a personal note? (thanksgiving, prayer request, etc.)"
+msgstr ""
+"Mety hanampy hafatra manokana ve ianao? (fisaorana, fangatahana "
+"vavaka, sns.)"
+
+#. module: rm_radio
+#: model:ir.model.fields.selection,name:rm_radio.selection__rm_radio_program__weekday__2
+msgid "Wednesday"
+msgstr "Alarobia"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_program_form
+msgid "What the page shows while this program is on air."
+msgstr "Izay asehon'ny pejy raha mbola alefa ity fandaharana ity."
+
+#. module: rm_radio
+#: model:ir.model.fields,help:rm_radio.field_res_config_settings__rm_radio_station_name
+msgid ""
+"What the station is called. Titles the radio page and names the "
+"small player that follows visitors from page to page. The page keeps "
+"its own wording while this is empty."
+msgstr ""
+"Ny anaran'ny onjam-peo. Izy no lohatenin'ny pejy radio ary anaran'ny "
+"mpilalao kely manaraka ny mpitsidika isaky ny pejy. Mitazona ny "
+"teniny manokana ny pejy raha mbola foana ity."
+
+#. module: rm_radio
+#: model:ir.model.fields,help:rm_radio.field_rm_radio_song_request__state
+msgid ""
+"What the team decided about the request. Accepting one is a note for "
+"the presenters, not something the page shows."
+msgstr ""
+"Izay napetraky ny ekipa momba ny fangatahana. Ny fanekena dia "
+"fanamarihana ho an'ny mpandahateny, fa tsy zavatra aseho eo amin'ny "
+"pejy."
+
+#. module: rm_radio
+#: model_terms:ir.actions.act_window,help:rm_radio.action_rm_radio_song_request_review
+msgid ""
+"What visitors ask for from the radio page lands here, so the team reads it\n"
+"           before anything goes on air."
+msgstr ""
+"Tonga eto izay angatahin'ny mpitsidika avy amin'ny pejy radio, mba hovakian'ny ekipa\n"
+"           alohan'ny handefasana azy."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid ""
+"Where the Facebook button on the radio page sends listeners. Hidden "
+"when empty."
+msgstr ""
+"Toerana andefasan'ny bokotra Facebook eo amin'ny pejy radio ny "
+"mpihaino. Miafina raha foana."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid ""
+"Where the YouTube button on the radio page sends listeners. Hidden "
+"when empty."
+msgstr ""
+"Toerana andefasan'ny bokotra YouTube eo amin'ny pejy radio ny "
+"mpihaino. Miafina raha foana."
+
+#. module: rm_radio
+#: model:ir.model.fields,help:rm_radio.field_rm_radio_program__host
+msgid "Who presents the program, shown under its name on the page."
+msgstr ""
+"Iza no mitarika ny fandaharana, aseho eo ambanin'ny anarany eo "
+"amin'ny pejy."
+
+#. module: rm_radio
+#: model:ir.model.fields,help:rm_radio.field_rm_radio_song_request__review_note
+msgid ""
+"Why the request was turned down, or any note the team wants to keep "
+"about it. Never shown on the page."
+msgstr ""
+"Antony nandavana ny fangatahana, na fanamarihana tian'ny ekipa "
+"hotehirizina momba azy. Tsy aseho mihitsy eo amin'ny pejy."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_form
+msgid ""
+"Why this request was turned down, or any note the team wants to "
+"keep. Never shown on the page."
+msgstr ""
+"Antony nandavana ity fangatahana ity, na fanamarihana tian'ny ekipa "
+"hotehirizina. Tsy aseho mihitsy eo amin'ny pejy."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Worship, sermons, and spiritual content 24/7"
+msgstr "Fiderana, toriteny, ary votoaty ara-panahy 24/7"
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_res_config_settings__rm_radio_youtube_url
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid "YouTube Channel"
+msgstr "Fantsona YouTube"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+msgid "Your request could not be sent. Please try again later."
+msgstr "Tsy voalefa ny fangatahanao. Andramo indray afaka kelikely."
+
+#. module: rm_radio
+#. odoo-python
+#: code:addons/rm_radio/controllers/main.py:0
+msgid "Your request is too long. Please shorten it."
+msgstr "Lava loatra ny fangatahanao. Fohezo azafady."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "e.g. Hillsong (if known)"
+msgstr "Ohatra: Hillsong (raha fantatrao)"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "e.g. How Great Is Our God"
+msgstr "Ohatra: Fa lehibe ianao"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid "https://facebook.com/rhemamadagascar"
+msgstr "https://facebook.com/rhemamadagascar"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid "https://stream.example.org/rhema"
+msgstr "https://stream.example.org/rhema"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid "https://youtube.com/@rhemamadagascar"
+msgstr "https://youtube.com/@rhemamadagascar"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.snippets
+msgid ""
+"radio, stream, live, broadcast, player, listen, onair, schedule, "
+"fandaharana, church"
+msgstr ""
+"radio, stream, live, broadcast, player, listen, onair, schedule, "
+"fandaharana, church"

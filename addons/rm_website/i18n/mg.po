@@ -1,0 +1,209 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* rm_website
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0+e\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-07-28 20:42+0000\n"
+"PO-Revision-Date: 2026-07-28 20:42+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.template_footer_rhema
+msgid "+261 00 000 00 00"
+msgstr ""
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.template_footer_rhema
+msgid ""
+"<i class=\"fa fa-map-marker fa-fw me-2\"/><span>Ambositra, "
+"Madagasikara</span>"
+msgstr ""
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.template_footer_rhema
+msgid ""
+"A church that proclaims the Gospel through radio and community engagement."
+msgstr ""
+"Fiangonana mitory ny Filazantsara amin'ny alalan'ny radio sy ny fandraisana anjara amin'ny fiainam-piarahamonina."
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.rhema_nav_links
+msgid "Bible"
+msgstr "Baiboly"
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.template_header_rhema
+msgid "Close"
+msgstr ""
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.template_footer_rhema
+msgid "Contact us"
+msgstr "Hifandray aminay"
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.template_footer_rhema
+msgid "Facebook"
+msgstr ""
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.template_footer_rhema
+msgid "Follow us"
+msgstr "Hanaraka anay"
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.rhema_nav_links
+msgid "Home"
+msgstr "Fandraisana"
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.template_footer_rhema
+msgid "Instagram"
+msgstr ""
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.rhema_nav_links
+msgid "Radio"
+msgstr "Radio"
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.snippet_options
+msgid "Rhema"
+msgstr ""
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.template_header_rhema
+msgid "Rhema Madagascar"
+msgstr ""
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.template_footer_rhema
+msgid "Rhema Madagascar Church."
+msgstr "Fiangonana Rhema Madagasikara."
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.template_footer_rhema
+msgid "Rhema Madagasikara"
+msgstr ""
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.template_footer_rhema
+msgid "Spreading the Word of God with love."
+msgstr "Manaparitaka ny Tenin'Andriamanitra amin'ny fitiavana."
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.rhema_nav_links
+msgid "Testimonies"
+msgstr "Fijoroana vavolombelona"
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.template_header_rhema
+msgid "Toggle navigation"
+msgstr ""
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.template_footer_rhema
+msgid "YouTube"
+msgstr ""
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.template_footer_rhema
+msgid "contact@rhemamada.org"
+msgstr ""
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.s_rhema_hero
+msgid "Welcome to Rhema Madagascar Church"
+msgstr "Tongasoa eto amin'ny Fiangonana Rhema Madagasikara"
+
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.s_rhema_hero
+msgid "A digital home where people can read the Bible, listen to inspiring testimonies, and tune in to live radio. Join us in worship and community."
+msgstr "Toerana nomerika izay ahafahan'ny olona mamaky ny Baiboly, mihaino fijoroana vavolombelona mampahery, ary mihaino ny radio mivantana. Miombòna aminay amin'ny fivavahana sy ny fiaraha-miangona."
+
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.s_rhema_hero
+msgid "Praise"
+msgstr "Fiderana"
+
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.s_rhema_features
+msgid "Read the Bible"
+msgstr "Mamaky ny Baiboly"
+
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.s_rhema_features
+msgid "Access the full Bible with an easy-to-use reader. Search by book, chapter, and verse."
+msgstr "Miditra amin'ny Baiboly feno miaraka amin'ny mpamaky mora ampiasaina. Mitadiava araka ny boky, toko, ary andininy."
+
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.s_rhema_features
+msgid "<span>Start reading</span>"
+msgstr "<span>Manomboka mamaky</span>"
+
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.s_rhema_features
+msgid "Testimonies (Audio)"
+msgstr "Fijoroana vavolombelona (Audio)"
+
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.s_rhema_features
+msgid "Listen to inspiring testimonies from members of our community sharing their faith journeys."
+msgstr "Mihainoa fijoroana vavolombelona mampahery avy amin'ny mpikambana ao amin'ny vondrom-piarahamonina mizara ny diany amin'ny finoana."
+
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.s_rhema_features
+msgid "<span>Listen now</span>"
+msgstr "<span>Mihaino izao</span>"
+
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.s_rhema_features
+msgid "Live Radio"
+msgstr "Radio Mivantana"
+
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.s_rhema_features
+msgid "24/7 online radio with sermons, worship music, and spiritual teaching."
+msgstr "Mihaino ny radio tranonkala 24/7 misy toriteny, hira fiderana, ary fampianarana ara-panahy."
+
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.s_rhema_features
+msgid "<span>Listen</span>"
+msgstr "<span>Mihaino</span>"
+
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.s_rhema_verse
+msgid "Today's Verse"
+msgstr "Andininy androany"
+
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.s_rhema_verse
+msgid "\"For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.\""
+msgstr "\"Fa toy izao no nitiavan'Andriamanitra izao tontolo izao: nomeny ny Zanani-lahy Tokana, mba tsy ho very izay rehetra mino Azy, fa hanana fiainana mandrakizay.\""
+
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.s_rhema_verse
+msgid "John 3:16"
+msgstr "Jaona 3:16"

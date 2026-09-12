@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<!--
+    The banner, the info boxes and the request card are plain markup the client
+    can reword from the builder. The schedule list and the on-air block are left
+    empty on purpose: rm_radio/static/src/js/radio_player.js fills them from
+    /radio/schedule, so the page arch the builder saves never contains a frozen
+    copy of today's programme.
+-->
+<template id="s_rhema_radio" name="Rhema Radio">
+    <t t-set="_rhema_config" t-value="request.env['ir.config_parameter'].sudo()"/>
+    <t t-set="_rhema_stream" t-value="_rhema_config.get_param('rm_radio.stream_url') or ''"/>
+    <t t-set="_rhema_station" t-value="_rhema_config.get_param('rm_radio.station_name') or ''"/>
+    <t t-set="_rhema_facebook" t-value="_rhema_config.get_param('rm_radio.facebook_url') or ''"/>
+    <t t-set="_rhema_youtube" t-value="_rhema_config.get_param('rm_radio.youtube_url') or ''"/>
+    <section class="s_rhema_radio pt32 pb32" data-snippet="s_rhema_radio" data-name="Rhema Radio"
+             t-att-data-stream-url="_rhema_stream" t-att-data-station-name="_rhema_station">
+        <div class="container">
+            <div class="o_rhema_radio_banner position-relative overflow-hidden">
+                <img src="/rm_radio/static/src/img/radio_banner.jpg" alt=""
+                     class="o_rhema_radio_banner_bg position-absolute top-0 start-0 w-100 h-100"/>
+                <div class="o_rhema_radio_banner_overlay position-absolute top-0 start-0 w-100 h-100"/>
+                <div class="o_rhema_radio_banner_body position-relative d-flex align-items-center">
+                    <span class="o_rhema_radio_banner_icon">
+                        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></svg>
+                    </span>
+                    <div>
+                        <!--
+                            The station's own name wins when the settings carry
+                            one, and is not editable here: the builder would only
+                            be writing over something the settings decide. The
+                            wording below stays a plain view term so a church that
+                            names nothing still gets a translated title.
+                        -->
+                        <h2 t-if="_rhema_station" class="o_rhema_radio_banner_title o_not_editable"
+                            data-oe-readonly="true" t-out="_rhema_station"/>
+                        <h2 t-else="" class="o_rhema_radio_banner_title">Church Radio</h2>
+                        <p class="o_rhema_radio_banner_subtitle">Worship, sermons, and spiritual content 24/7</p>
+                    </div>
+                </div>
+            </div>
+
+            <!--
+                Wordings for the buttons the script builds. They sit here as view
+                terms instead of _t() calls because every module's javascript
+                terms are flattened into one dictionary keyed by the English
+                text: a word as common as "Play" is then decided by whichever
+                module the page serves last, and mail ships it untranslated in
+                French. Translated per view, they cannot be overwritten.
+            -->
+            <!--
+                One block element per wording, never a span: the exporter treats
+                inline tags as part of the text around them, so spans here would
+                be gathered into a single term carrying its own markup instead
+                of separate words that can be translated apart.
+            -->
+            <div class="o_rhema_radio_wording d-none" aria-hidden="true">
+                <div data-wording="play">Play</div>
+                <div data-wording="pause">Pause</div>
+                <div data-wording="onair">On Air Now</div>
+                <div data-wording="offair">Off air right now</div>
+            </div>
+
+            <div class="row g-4 mt-0">
+                <div class="col-lg-8">
+                    <div class="o_rhema_radio_card">
+                        <h3 class="o_rhema_radio_card_title">Live Broadcast</h3>
+
+                        <div class="o_rhema_radio_art position-relative d-flex align-items-center justify-content-center o_not_editable" data-oe-readonly="true">
+                            <img src="/rm_radio/static/src/img/radio_community.jpg" alt=""
+                                 class="o_rhema_radio_art_bg position-absolute top-0 start-0 w-100 h-100"/>
+                            <div class="o_rhema_radio_art_overlay position-absolute top-0 start-0 w-100 h-100"/>
+                            <div class="o_rhema_radio_art_body position-relative text-center d-flex flex-column align-items-center">
+                                <div class="o_rhema_radio_art_icon d-flex">
+                                    <svg width="72" height="72" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></svg>
+                                </div>
+                                <div>
+                                    <div class="o_rhema_radio_art_label">On Air Now</div>
+                                    <div class="o_rhema_radio_art_program" aria-live="polite"/>
+                                </div>
+                                <div class="o_rhema_radio_eq d-none" aria-hidden="true">
+                                    <span class="o_rhema_radio_eq_bar"/>
+                                    <span class="o_rhema_radio_eq_bar"/>
+                                    <span class="o_rhema_radio_eq_bar"/>
+                                    <span class="o_rhema_radio_eq_bar"/>
+                                    <span class="o_rhema_radio_eq_bar"/>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div t-if="not _rhema_stream" class="o_rhema_radio_offline o_not_editable" data-oe-readonly="true">
+                            The stream is not set up yet. Please come back soon.
+                        </div>
+
+                        <div t-if="_rhema_stream" class="o_rhema_radio_controls o_not_editable" data-oe-readonly="true">
+                            <div class="d-flex justify-content-center">
+                                <button type="button" class="o_rhema_radio_btn o_rhema_radio_btn_primary o_rhema_radio_toggle"/>
+                            </div>
+
+                            <div t-if="_rhema_facebook or _rhema_youtube"
+                                 class="o_rhema_radio_share d-flex align-items-center justify-content-center flex-wrap">
+                                <span class="o_rhema_radio_share_label">Share:</span>
+                                <a t-if="_rhema_facebook" t-att-href="_rhema_facebook" target="_blank" rel="noopener noreferrer"
+                                   class="o_rhema_radio_btn o_rhema_radio_btn_outline">
+                                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                                    <span>Facebook</span>
+                                </a>
+                                <a t-if="_rhema_youtube" t-att-href="_rhema_youtube" target="_blank" rel="noopener noreferrer"
+                                   class="o_rhema_radio_btn o_rhema_radio_btn_outline">
+                                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.5 6.5a2.8 2.8 0 0 0-2-2C18.8 4 12 4 12 4s-6.8 0-8.5.5a2.8 2.8 0 0 0-2 2A29 29 0 0 0 1 12a29 29 0 0 0 .5 5.5a2.8 2.8 0 0 0 2 2C5.2 20 12 20 12 20s6.8 0 8.5-.5a2.8 2.8 0 0 0 2-2A29 29 0 0 0 23 12a29 29 0 0 0-.5-5.5z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+                                    <span>YouTube</span>
+                                </a>
+                            </div>
+
+                            <div class="o_rhema_radio_volume d-flex align-items-center">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="flex-shrink-0"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/><path d="M19.07 4.93a10 10 0 0 1 0 14.14"/></svg>
+                                <input type="range" min="0" max="100" step="1"
+                                       class="o_rhema_radio_volume_range flex-grow-1" aria-label="Volume"/>
+                                <span class="o_rhema_radio_volume_value"/>
+                            </div>
+                        </div>
+
+                        <div class="o_rhema_radio_info d-flex align-items-start">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="o_rhema_radio_info_icon flex-shrink-0"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                            <div>
+                                <h4 class="o_rhema_radio_info_title">Current Program</h4>
+                                <p class="o_rhema_radio_info_text o_not_editable" data-oe-readonly="true" aria-live="polite"/>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4 o_rhema_radio_sched_col">
+                    <div class="o_rhema_radio_card">
+                        <div class="o_rhema_radio_sched_head d-flex align-items-center">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4"/><path d="M16 2v4"/><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M3 10h18"/></svg>
+                            <h3 class="o_rhema_radio_card_title mb-0">Today's Schedule</h3>
+                        </div>
+                        <div class="o_rhema_radio_sched o_not_editable" data-oe-readonly="true" aria-live="polite">
+                            <p class="o_rhema_radio_placeholder">Loading the schedule…</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4 mt-0">
+                <div class="col-md-6">
+                    <div class="o_rhema_radio_box o_rhema_radio_box_about d-flex align-items-start h-100">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="o_rhema_radio_box_icon flex-shrink-0"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.1 19.1 19"/></svg>
+                        <div>
+                            <h3 class="o_rhema_radio_box_title">About Our Radio</h3>
+                            <p class="o_rhema_radio_box_text">Broadcasting our church radio 24/7 with worship music, sermons, Bible teaching, and testimonies. Listen anytime, anywhere.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="o_rhema_radio_box o_rhema_radio_box_request d-flex align-items-start h-100">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="o_rhema_radio_box_icon flex-shrink-0"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+                        <div>
+                            <h3 class="o_rhema_radio_box_title">Request a Song</h3>
+                            <p class="o_rhema_radio_box_text">Have a favorite worship song? Send us your request and we'll add it to the program.</p>
+                            <button type="button" class="o_rhema_radio_btn o_rhema_radio_btn_outline o_rhema_radio_request_open">Send request</button>
+                            <p class="o_rhema_radio_request_feedback o_not_editable" role="status"/>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="modal fade o_rhema_radio_modal o_not_editable" tabindex="-1" aria-hidden="true">
+                <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+                    <div class="modal-content o_rhema_radio_modal_content">
+                        <div class="modal-header o_rhema_radio_modal_header">
+                            <div>
+                                <h3 class="o_rhema_radio_modal_title">Request a Worship Song</h3>
+                                <p class="o_rhema_radio_modal_subtitle">Fill out the form below to request a worship song. Our team will review it and add it to the program.</p>
+                            </div>
+                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"/>
+                        </div>
+                        <div class="modal-body">
+                            <form class="o_rhema_radio_form">
+                                <div class="o_rhema_radio_field">
+                                    <label class="o_rhema_radio_label" for="rhema_radio_song">Song Title *</label>
+                                    <input type="text" id="rhema_radio_song" name="song_title" class="o_rhema_radio_input"
+                                           placeholder="e.g. How Great Is Our God" maxlength="120" required="required"/>
+                                </div>
+                                <div class="o_rhema_radio_field">
+                                    <label class="o_rhema_radio_label" for="rhema_radio_artist">Artist / Band</label>
+                                    <input type="text" id="rhema_radio_artist" name="artist" class="o_rhema_radio_input"
+                                           placeholder="e.g. Hillsong (if known)" maxlength="120"/>
+                                </div>
+                                <div class="o_rhema_radio_field">
+                                    <label class="o_rhema_radio_label" for="rhema_radio_message">Message (optional)</label>
+                                    <textarea id="rhema_radio_message" name="message"
+                                              class="o_rhema_radio_input o_rhema_radio_textarea"
+                                              placeholder="Want to add a personal note? (thanksgiving, prayer request, etc.)"
+                                              maxlength="1000"/>
+                                </div>
+                                <p class="o_rhema_radio_form_feedback" role="status"/>
+                                <div class="o_rhema_radio_form_actions d-flex justify-content-end">
+                                    <button type="button" class="o_rhema_radio_btn o_rhema_radio_btn_outline" data-bs-dismiss="modal">Cancel</button>
+                                    <button type="submit" class="o_rhema_radio_btn o_rhema_radio_btn_primary">Send</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</template>
+
+<record id="radio_page" model="website.page">
+    <field name="url">/radio</field>
+    <field name="is_published" eval="True"/>
+    <field name="name">Radio</field>
+    <field name="type">qweb</field>
+    <field name="key">rm_radio.radio_page</field>
+    <field name="website_meta_description">Listen to the Rhema Madagascar church radio live: worship, sermons and Bible teaching around the clock.</field>
+    <field name="arch" type="xml">
+        <t name="Radio" t-name="rm_radio.radio_page">
+            <t t-call="website.layout">
+                <div id="wrap" class="oe_structure o_rhema_radio_page">
+                    <t t-call="rm_radio.s_rhema_radio"/>
+                </div>
+            </t>
+        </t>
+    </field>
+</record>
+
+</odoo>

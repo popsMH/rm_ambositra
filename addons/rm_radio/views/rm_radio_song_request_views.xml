@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<record id="view_rm_radio_song_request_list" model="ir.ui.view">
+    <field name="name">rm.radio.song.request.list</field>
+    <field name="model">rm.radio.song.request</field>
+    <field name="arch" type="xml">
+        <list string="Song Requests" decoration-muted="state == 'rejected'">
+            <field name="create_date" string="Received"/>
+            <field name="song_title"/>
+            <field name="artist"/>
+            <field name="reviewed_by" optional="hide"/>
+            <field name="reviewed_on" optional="hide"/>
+            <field name="activity_ids" widget="list_activity" optional="show"/>
+            <field name="state" widget="badge"
+                   decoration-info="state == 'new'"
+                   decoration-success="state == 'accepted'"
+                   decoration-danger="state == 'rejected'"/>
+        </list>
+    </field>
+</record>
+
+<record id="view_rm_radio_song_request_form" model="ir.ui.view">
+    <field name="name">rm.radio.song.request.form</field>
+    <field name="model">rm.radio.song.request</field>
+    <field name="arch" type="xml">
+        <form string="Song Request">
+            <header>
+                <button name="action_accept" type="object" string="Accept"
+                        class="btn-primary" invisible="state == 'accepted'"/>
+                <button name="action_reject" type="object" string="Reject"
+                        invisible="state == 'rejected'"/>
+                <button name="action_reset_to_new" type="object" string="Reset to New"
+                        invisible="state == 'new'"/>
+                <field name="state" widget="statusbar" statusbar_visible="new,accepted"/>
+            </header>
+            <sheet>
+                <div class="oe_button_box" name="button_box">
+                    <button name="action_open_website" type="object" class="oe_stat_button"
+                            icon="fa-globe">
+                        <div class="o_stat_info">
+                            <span class="o_stat_text">Radio</span>
+                            <span class="o_stat_text">Page</span>
+                        </div>
+                    </button>
+                </div>
+                <div class="oe_title">
+                    <label for="song_title"/>
+                    <h1><field name="song_title" placeholder="How Great Is Our God"/></h1>
+                </div>
+                <group>
+                    <group>
+                        <field name="artist" placeholder="Hillsong"/>
+                        <field name="create_date" string="Received" readonly="1"/>
+                    </group>
+                    <group>
+                        <field name="reviewed_by" invisible="not reviewed_by"/>
+                        <field name="reviewed_on" invisible="not reviewed_on"/>
+                    </group>
+                </group>
+                <group string="Message from the Visitor" invisible="not message">
+                    <field name="message" nolabel="1" readonly="1"/>
+                </group>
+                <group string="Review">
+                    <field name="review_note" nolabel="1"
+                           placeholder="Why this request was turned down, or any note the team wants to keep. Never shown on the page."/>
+                </group>
+            </sheet>
+            <chatter/>
+        </form>
+    </field>
+</record>
+
+<record id="view_rm_radio_song_request_search" model="ir.ui.view">
+    <field name="name">rm.radio.song.request.search</field>
+    <field name="model">rm.radio.song.request</field>
+    <field name="arch" type="xml">
+        <search string="Song Requests">
+            <field name="song_title"/>
+            <field name="artist"/>
+            <field name="message"/>
+            <filter name="new" string="New" domain="[('state', '=', 'new')]"/>
+            <filter name="accepted" string="Accepted" domain="[('state', '=', 'accepted')]"/>
+            <filter name="rejected" string="Rejected" domain="[('state', '=', 'rejected')]"/>
+            <separator/>
+            <filter name="my_activities" string="My Activities"
+                    domain="[('activity_user_id', '=', uid)]"/>
+            <group expand="0" string="Group By">
+                <filter name="group_by_state" string="Status" context="{'group_by': 'state'}"/>
+                <filter name="group_by_artist" string="Artist" context="{'group_by': 'artist'}"/>
+                <filter name="group_by_create_date" string="Received" context="{'group_by': 'create_date'}"/>
+            </group>
+        </search>
+    </field>
+</record>
+
+<record id="action_rm_radio_song_request_review" model="ir.actions.act_window">
+    <field name="name">To Review</field>
+    <field name="res_model">rm.radio.song.request</field>
+    <field name="view_mode">list,form</field>
+    <field name="domain">[('state', '=', 'new')]</field>
+    <field name="search_view_id" ref="view_rm_radio_song_request_search"/>
+    <field name="help" type="html">
+        <p class="o_view_nocontent_smiling_face">Nothing waiting for review</p>
+        <p>What visitors ask for from the radio page lands here, so the team reads it
+           before anything goes on air.</p>
+    </field>
+</record>
+
+<record id="action_rm_radio_song_request" model="ir.actions.act_window">
+    <field name="name">All Requests</field>
+    <field name="res_model">rm.radio.song.request</field>
+    <field name="view_mode">list,form</field>
+    <field name="search_view_id" ref="view_rm_radio_song_request_search"/>
+    <field name="help" type="html">
+        <p class="o_view_nocontent_smiling_face">No request yet</p>
+        <p>Every song visitors ask for is kept here, whether it was accepted or not.</p>
+    </field>
+</record>
+
+</odoo>

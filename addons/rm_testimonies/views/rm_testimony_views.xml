@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<record id="view_rm_testimony_list" model="ir.ui.view">
+    <field name="name">rm.testimony.list</field>
+    <field name="model">rm.testimony</field>
+    <field name="arch" type="xml">
+        <list string="Testimonies" decoration-muted="state == 'rejected'">
+            <field name="date"/>
+            <field name="name"/>
+            <field name="speaker"/>
+            <field name="duration_display"/>
+            <field name="source"/>
+            <field name="submitter_phone" optional="hide"/>
+            <field name="submitter_town" optional="hide"/>
+            <field name="reviewed_by" optional="hide"/>
+            <field name="reviewed_on" optional="hide"/>
+            <field name="has_audio" optional="hide"/>
+            <field name="activity_ids" widget="list_activity" optional="show"/>
+            <field name="state" widget="badge"
+                   decoration-info="state == 'to_review'"
+                   decoration-success="state == 'validated'"
+                   decoration-danger="state == 'rejected'"/>
+        </list>
+    </field>
+</record>
+
+<record id="view_rm_testimony_form" model="ir.ui.view">
+    <field name="name">rm.testimony.form</field>
+    <field name="model">rm.testimony</field>
+    <field name="arch" type="xml">
+        <form string="Testimony">
+            <header>
+                <button name="action_submit_for_review" type="object" string="Send for Review"
+                        class="btn-primary" invisible="state not in ('draft', 'rejected')"/>
+                <button name="action_validate" type="object" string="Validate"
+                        class="btn-primary" invisible="state == 'validated'"/>
+                <button name="action_reject" type="object" string="Reject"
+                        invisible="state == 'rejected'"/>
+                <button name="action_reset_to_draft" type="object" string="Reset to Draft"
+                        invisible="state == 'draft'"/>
+                <field name="state" widget="statusbar"
+                       statusbar_visible="draft,to_review,validated"/>
+            </header>
+            <sheet>
+                <div class="oe_button_box" name="button_box">
+                    <button name="action_open_website" type="object" class="oe_stat_button"
+                            icon="fa-globe" invisible="state != 'validated'">
+                        <div class="o_stat_info">
+                            <span class="o_stat_text">View on</span>
+                            <span class="o_stat_text">Website</span>
+                        </div>
+                    </button>
+                </div>
+                <div class="oe_title">
+                    <label for="name"/>
+                    <h1><field name="name" placeholder="From Darkness to Light"/></h1>
+                </div>
+                <group>
+                    <group>
+                        <field name="speaker" placeholder="Brother Nehemia"/>
+                        <field name="date"/>
+                        <field name="source"/>
+                    </group>
+                    <group>
+                        <field name="audio_file" filename="audio_filename"
+                               widget="testimony_audio"
+                               options="{'duration_field': 'duration', 'accepted_file_extensions': 'audio/*'}"/>
+                        <field name="audio_filename" invisible="1"/>
+                        <field name="write_date" invisible="1"/>
+                        <field name="audio_url" invisible="audio_file"/>
+                        <field name="duration"/>
+                        <field name="duration_display" invisible="not duration_display"/>
+                    </group>
+                </group>
+                <group string="Description">
+                    <field name="description" nolabel="1"
+                           placeholder="What the page shows under the title."/>
+                </group>
+                <group string="Sent by the Visitor" invisible="source != 'visitor'">
+                    <field name="submitter_phone"/>
+                    <field name="submitter_town"/>
+                </group>
+                <group string="Review">
+                    <field name="reviewed_by" invisible="not reviewed_by"/>
+                    <field name="reviewed_on" invisible="not reviewed_on"/>
+                    <field name="review_note" nolabel="1" colspan="2"
+                           placeholder="Why this testimony was rejected, or any note the team wants to keep. Never shown on the page."/>
+                </group>
+            </sheet>
+            <chatter/>
+        </form>
+    </field>
+</record>
+
+<record id="view_rm_testimony_search" model="ir.ui.view">
+    <field name="name">rm.testimony.search</field>
+    <field name="model">rm.testimony</field>
+    <field name="arch" type="xml">
+        <search string="Testimonies">
+            <field name="name"/>
+            <field name="speaker"/>
+            <field name="description"/>
+            <field name="submitter_town"/>
+            <filter name="to_review" string="To Review" domain="[('state', '=', 'to_review')]"/>
+            <filter name="validated" string="Validated" domain="[('state', '=', 'validated')]"/>
+            <filter name="rejected" string="Rejected" domain="[('state', '=', 'rejected')]"/>
+            <separator/>
+            <filter name="from_visitors" string="From Visitors" domain="[('source', '=', 'visitor')]"/>
+            <filter name="without_audio" string="Without Audio" domain="[('has_audio', '=', False)]"/>
+            <separator/>
+            <filter name="my_activities" string="My Activities"
+                    domain="[('activity_user_id', '=', uid)]"/>
+            <group expand="0" string="Group By">
+                <filter name="group_by_state" string="Status" context="{'group_by': 'state'}"/>
+                <filter name="group_by_source" string="Origin" context="{'group_by': 'source'}"/>
+                <filter name="group_by_date" string="Date" context="{'group_by': 'date'}"/>
+            </group>
+        </search>
+    </field>
+</record>
+
+<record id="action_rm_testimony_review" model="ir.actions.act_window">
+    <field name="name">To Review</field>
+    <field name="res_model">rm.testimony</field>
+    <field name="view_mode">list,form</field>
+    <field name="domain">[('state', '=', 'to_review')]</field>
+    <field name="context">{'default_state': 'to_review'}</field>
+    <field name="search_view_id" ref="view_rm_testimony_search"/>
+    <field name="help" type="html">
+        <p class="o_view_nocontent_smiling_face">Nothing waiting for review</p>
+        <p>What visitors send from the website lands here, so the church reads it
+           before it reaches the testimonies page.</p>
+    </field>
+</record>
+
+<record id="action_rm_testimony" model="ir.actions.act_window">
+    <field name="name">All Testimonies</field>
+    <field name="res_model">rm.testimony</field>
+    <field name="view_mode">list,form</field>
+    <field name="search_view_id" ref="view_rm_testimony_search"/>
+    <field name="help" type="html">
+        <p class="o_view_nocontent_smiling_face">Record a testimony</p>
+        <p>Give it a title, a speaker and the recording, then validate it to put it
+           on the website.</p>
+    </field>
+</record>
+
+<menuitem id="menu_rm_testimonies_root" name="Testimonies"
+          web_icon="rm_testimonies,static/description/icon.png"
+          groups="group_rm_testimony_reviewer" sequence="60"/>
+<menuitem id="menu_rm_testimony_review" name="To Review"
+          parent="menu_rm_testimonies_root" action="action_rm_testimony_review" sequence="10"/>
+<menuitem id="menu_rm_testimony_all" name="All Testimonies"
+          parent="menu_rm_testimonies_root" action="action_rm_testimony" sequence="20"/>
+
+</odoo>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<template id="snippets" inherit_id="website.snippets" name="Rhema Radio Snippets">
+    <xpath expr="//snippets[@id='snippet_structure']" position="inside">
+        <t t-snippet="rm_radio.s_rhema_radio" string="Radio" group="columns">
+            <keywords>radio, stream, live, broadcast, player, listen, onair, schedule, fandaharana, church</keywords>
+        </t>
+    </xpath>
+</template>
+
+</odoo>

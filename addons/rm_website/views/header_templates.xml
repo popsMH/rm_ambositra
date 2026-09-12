@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<!--
+    The header is rendered inside website.layout's t-cache, which is keyed per
+    website but not per page. The nav links therefore live in a t-nocache block
+    so the active item is recomputed on every request, the same way the
+    language selector handles the active language.
+-->
+<template id="rhema_nav_link" name="Rhema Header Nav Item">
+    <li class="nav-item">
+        <t t-set="_rhema_active" t-value="_rhema_url == _rhema_current_path"/>
+        <a t-att-href="url_for(_rhema_url)"
+           t-attf-class="nav-link o_header_rhema_link #{_rhema_active and 'o_header_rhema_link_active'}">
+            <img t-attf-src="/rm_website/static/src/img/icon_#{_rhema_icon}_#{'white' if _rhema_active else 'blue'}.png"
+                 alt="" class="o_header_rhema_link_icon"/>
+            <t t-out="0"/>
+        </a>
+    </li>
+</template>
+
+<!--
+    Each label is passed as the t-call body rather than carried in a t-value
+    list: the translation exporter only reads text nodes and a fixed set of
+    attributes, so labels held inside an expression never reach the .po files.
+-->
+<template id="rhema_nav_links" name="Rhema Header Nav Links">
+    <t t-nocache="The active nav item depends on the page being rendered.">
+        <!-- Odoo reroutes frontend requests with the language prefix stripped,
+             so the current path is always compared against the bare URL. -->
+        <t t-set="_rhema_current_path" t-value="request.httprequest.path.rstrip('/') or '/'"/>
+        <t t-call="rm_website.rhema_nav_link">
+            <t t-set="_rhema_url" t-valuef="/"/>
+            <t t-set="_rhema_icon" t-valuef="home"/>
+            Home
+        </t>
+        <t t-call="rm_website.rhema_nav_link">
+            <t t-set="_rhema_url" t-valuef="/baiboly"/>
+            <t t-set="_rhema_icon" t-valuef="bible"/>
+            Bible
+        </t>
+        <t t-call="rm_website.rhema_nav_link">
+            <t t-set="_rhema_url" t-valuef="/fijoroana-vavolombelona"/>
+            <t t-set="_rhema_icon" t-valuef="testimonies"/>
+            Testimonies
+        </t>
+        <t t-call="rm_website.rhema_nav_link">
+            <t t-set="_rhema_url" t-valuef="/radio"/>
+            <t t-set="_rhema_icon" t-valuef="radio"/>
+            Radio
+        </t>
+    </t>
+</template>
+
+<template id="template_header_rhema" inherit_id="website.layout" name="Rhema" active="False">
+    <xpath expr="//header" position="attributes">
+        <attribute name="t-attf-class" add="o_no_autohide_menu" separator=" "/>
+    </xpath>
+    <xpath expr="//header//nav" position="replace">
+        <t t-call="website.navbar">
+            <t t-set="_navbar_classes" t-valuef="d-none d-lg-flex shadow-sm bg-white o_header_rhema"/>
+
+            <div id="o_main_nav" class="o_main_nav container-fluid px-4 px-xl-5 d-flex align-items-center justify-content-between">
+                <a href="/" class="o_header_rhema_brand navbar-brand py-2">
+                    <img src="/rm_website/static/src/img/logo.png" alt="Rhema Madagascar" class="o_header_rhema_logo"/>
+                </a>
+                <ul id="top_menu" class="navbar-nav top_menu flex-row align-items-center mb-0">
+                    <t t-call="rm_website.rhema_nav_links"/>
+                    <li class="nav-item o_header_rhema_lang_selector" t-if="len(frontend_languages) > 1" t-nocache="Language links depend on the request language.">
+                        <t t-set="active_lang" t-value="frontend_languages[lang]"/>
+                        <div class="d-flex align-items-center gap-1 rounded-pill p-1">
+                            <a t-foreach="frontend_languages.values()" t-as="lg"
+                               t-att-href="url_localized(lang_code=lg.code, prefetch_langs=True, force_default_lang=True)"
+                               t-att-title="lg.name.split('/').pop()"
+                               t-attf-class="o_header_rhema_lang_link rounded-pill px-2 py-1 #{active_lang == lg and 'o_header_rhema_lang_link_active'}"
+                               t-esc="lg.url_code.split('_')[0].upper()"/>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </t>
+
+        <t t-call="website.navbar">
+            <t t-set="_navbar_classes" t-valuef="o_header_mobile d-flex d-lg-none shadow-sm bg-white"/>
+            <t t-set="_navbar_expand_class" t-valuef=""/>
+            <t t-set="_navbar_name" t-valuef="Mobile"/>
+
+            <div class="o_main_nav container flex-wrap justify-content-between align-items-center">
+                <a href="/" class="o_header_rhema_brand navbar-brand py-2">
+                    <img src="/rm_website/static/src/img/logo.png" alt="Rhema Madagascar" class="o_header_rhema_logo o_header_rhema_logo_mobile"/>
+                </a>
+                <button
+                    class="nav-link btn p-2"
+                    type="button"
+                    data-bs-toggle="offcanvas"
+                    data-bs-target="#top_menu_collapse_mobile_rhema"
+                    aria-controls="top_menu_collapse_mobile_rhema"
+                    aria-expanded="false"
+                    aria-label="Toggle navigation"
+                    >
+                    <span class="navbar-toggler-icon"/>
+                </button>
+                <div class="offcanvas offcanvas-end o_navbar_mobile" id="top_menu_collapse_mobile_rhema">
+                    <div class="offcanvas-header justify-content-end o_not_editable">
+                        <button type="button" class="nav-link btn-close" data-bs-dismiss="offcanvas" aria-label="Close"/>
+                    </div>
+                    <div class="offcanvas-body">
+                        <ul class="navbar-nav top_menu">
+                            <t t-call="rm_website.rhema_nav_links"/>
+                            <li class="nav-item o_header_rhema_lang_selector mt-3" t-if="len(frontend_languages) > 1" t-nocache="Language links depend on the request language.">
+                                <t t-set="active_lang" t-value="frontend_languages[lang]"/>
+                                <div class="d-flex align-items-center gap-1 rounded-pill p-1">
+                                    <a t-foreach="frontend_languages.values()" t-as="lg"
+                                       t-att-href="url_localized(lang_code=lg.code, prefetch_langs=True, force_default_lang=True)"
+                                       t-att-title="lg.name.split('/').pop()"
+                                       t-attf-class="o_header_rhema_lang_link rounded-pill px-2 py-1 #{active_lang == lg and 'o_header_rhema_lang_link_active'}"
+                                       t-esc="lg.url_code.split('_')[0].upper()"/>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </xpath>
+</template>
+
+</odoo>

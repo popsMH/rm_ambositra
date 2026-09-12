@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<record id="view_rm_radio_program_list" model="ir.ui.view">
+    <field name="name">rm.radio.program.list</field>
+    <field name="model">rm.radio.program</field>
+    <field name="arch" type="xml">
+        <list string="Programs" editable="bottom">
+            <field name="sequence" widget="handle"/>
+            <field name="weekday"/>
+            <field name="start_time" widget="float_time_picker"/>
+            <field name="end_time" widget="float_time_picker"/>
+            <field name="name"/>
+            <field name="host"/>
+            <field name="is_live" widget="boolean_toggle" readonly="1" optional="show"/>
+        </list>
+    </field>
+</record>
+
+<record id="view_rm_radio_program_form" model="ir.ui.view">
+    <field name="name">rm.radio.program.form</field>
+    <field name="model">rm.radio.program</field>
+    <field name="arch" type="xml">
+        <form string="Program">
+            <sheet>
+                <widget name="web_ribbon" title="On Air" invisible="not is_live"/>
+                <field name="is_live" invisible="1"/>
+                <div class="oe_title">
+                    <label for="name"/>
+                    <h1><field name="name" placeholder="Morning Worship Service"/></h1>
+                </div>
+                <group>
+                    <group>
+                        <field name="host" placeholder="Pasteur Naivoson"/>
+                        <field name="weekday"/>
+                        <field name="active" widget="boolean_toggle"/>
+                    </group>
+                    <group>
+                        <field name="start_time" widget="float_time_picker"/>
+                        <field name="end_time" widget="float_time_picker"/>
+                    </group>
+                </group>
+                <group string="Description">
+                    <field name="description" nolabel="1"
+                           placeholder="What the page shows while this program is on air."/>
+                </group>
+            </sheet>
+        </form>
+    </field>
+</record>
+
+<record id="view_rm_radio_program_search" model="ir.ui.view">
+    <field name="name">rm.radio.program.search</field>
+    <field name="model">rm.radio.program</field>
+    <field name="arch" type="xml">
+        <search string="Programs">
+            <field name="name"/>
+            <field name="host"/>
+            <filter name="every_day" string="Every Day" domain="[('weekday', '=', 'all')]"/>
+            <separator/>
+            <filter name="archived" string="Archived" domain="[('active', '=', False)]"/>
+            <group expand="0" string="Group By">
+                <filter name="group_by_weekday" string="Day" context="{'group_by': 'weekday'}"/>
+                <filter name="group_by_host" string="Host" context="{'group_by': 'host'}"/>
+            </group>
+        </search>
+    </field>
+</record>
+
+<record id="action_rm_radio_program" model="ir.actions.act_window">
+    <field name="name">Programs</field>
+    <field name="res_model">rm.radio.program</field>
+    <field name="view_mode">list,form</field>
+    <field name="search_view_id" ref="view_rm_radio_program_search"/>
+    <field name="help" type="html">
+        <p class="o_view_nocontent_smiling_face">Add a program</p>
+        <p>Give it a name, a host and the hours it runs. What is on air right now is
+           read from here, and so is the schedule the radio page shows.</p>
+    </field>
+</record>
+
+</odoo>

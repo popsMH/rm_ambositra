@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<record id="res_config_settings_view_form" model="ir.ui.view">
+    <field name="name">res.config.settings.view.form.inherit.rm.radio</field>
+    <field name="model">res.config.settings</field>
+    <field name="priority" eval="90"/>
+    <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+    <field name="arch" type="xml">
+        <xpath expr="//form" position="inside">
+            <app data-string="Radio" string="Radio" name="rm_radio"
+                 groups="rm_radio.group_rm_radio_manager">
+                <block title="General" name="rm_radio_general_setting_container">
+                    <setting id="rm_radio_station" string="Radio Name"
+                             help="Title of the radio page, and the name in the small player that follows visitors from page to page. The page keeps its own wording while this is empty.">
+                        <field name="rm_radio_station_name" placeholder="Rhema Radio"/>
+                    </setting>
+                </block>
+                <block title="Stream" name="rm_radio_stream_setting_container">
+                    <setting id="rm_radio_stream" string="Live Stream"
+                             help="Address the player opens. The radio page shows no player until this is filled in.">
+                        <field name="rm_radio_stream_url" placeholder="https://stream.example.org/rhema"/>
+                    </setting>
+                    <setting id="rm_radio_tz" string="Station Timezone"
+                             help="Timezone the schedule is read against, so the program on air is the one on the church's clock rather than the visitor's.">
+                        <field name="rm_radio_timezone"/>
+                    </setting>
+                </block>
+                <block title="Social" name="rm_radio_social_setting_container">
+                    <setting id="rm_radio_facebook" string="Facebook Page"
+                             help="Where the Facebook button on the radio page sends listeners. Hidden when empty.">
+                        <field name="rm_radio_facebook_url" placeholder="https://facebook.com/rhemamadagascar"/>
+                    </setting>
+                    <setting id="rm_radio_youtube" string="YouTube Channel"
+                             help="Where the YouTube button on the radio page sends listeners. Hidden when empty.">
+                        <field name="rm_radio_youtube_url" placeholder="https://youtube.com/@rhemamadagascar"/>
+                    </setting>
+                </block>
+            </app>
+        </xpath>
+    </field>
+</record>
+
+<record id="action_rm_radio_config_settings" model="ir.actions.act_window">
+    <field name="name">Settings</field>
+    <field name="res_model">res.config.settings</field>
+    <field name="view_id" ref="res_config_settings_view_form"/>
+    <field name="view_mode">form</field>
+    <field name="target">inline</field>
+    <field name="context">{'module': 'rm_radio'}</field>
+</record>
+
+</odoo>

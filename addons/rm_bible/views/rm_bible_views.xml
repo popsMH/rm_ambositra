@@ -1,0 +1,234 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<record id="view_rm_bible_version_list" model="ir.ui.view">
+    <field name="name">rm.bible.version.list</field>
+    <field name="model">rm.bible.version</field>
+    <field name="arch" type="xml">
+        <list string="Bible Versions">
+            <field name="sequence" widget="handle"/>
+            <field name="code"/>
+            <field name="name"/>
+            <field name="lang_code"/>
+            <field name="verse_count"/>
+        </list>
+    </field>
+</record>
+
+<record id="view_rm_bible_version_form" model="ir.ui.view">
+    <field name="name">rm.bible.version.form</field>
+    <field name="model">rm.bible.version</field>
+    <field name="arch" type="xml">
+        <form string="Bible Version">
+            <header>
+                <button name="action_load_corpus" type="object" string="Reload Text"
+                        class="btn-primary"
+                        confirm="This replaces every verse of this version with the text of its corpus file. Continue?"/>
+            </header>
+            <sheet>
+                <div class="oe_title">
+                    <label for="name"/>
+                    <h1><field name="name" placeholder="King James Version"/></h1>
+                </div>
+                <group>
+                    <group>
+                        <field name="code" placeholder="kjv"/>
+                        <field name="lang_code"/>
+                    </group>
+                    <group>
+                        <field name="verse_count"/>
+                        <field name="sequence"/>
+                        <field name="active" widget="boolean_toggle"/>
+                    </group>
+                </group>
+                <group>
+                    <field name="source" placeholder="Where the text was imported from"/>
+                </group>
+            </sheet>
+        </form>
+    </field>
+</record>
+
+<record id="view_rm_bible_book_list" model="ir.ui.view">
+    <field name="name">rm.bible.book.list</field>
+    <field name="model">rm.bible.book</field>
+    <field name="arch" type="xml">
+        <list string="Bible Books">
+            <field name="sequence" widget="handle"/>
+            <field name="code"/>
+            <field name="name"/>
+            <field name="testament"/>
+            <field name="chapter_count"/>
+            <field name="verse_count"/>
+        </list>
+    </field>
+</record>
+
+<record id="view_rm_bible_book_form" model="ir.ui.view">
+    <field name="name">rm.bible.book.form</field>
+    <field name="model">rm.bible.book</field>
+    <field name="arch" type="xml">
+        <form string="Bible Book">
+            <sheet>
+                <div class="oe_title">
+                    <label for="name"/>
+                    <h1><field name="name" placeholder="John"/></h1>
+                </div>
+                <group>
+                    <group>
+                        <field name="code" placeholder="JHN"/>
+                        <field name="testament"/>
+                    </group>
+                    <group>
+                        <field name="chapter_count"/>
+                        <field name="verse_count"/>
+                        <field name="sequence"/>
+                    </group>
+                </group>
+            </sheet>
+        </form>
+    </field>
+</record>
+
+<record id="view_rm_bible_verse_list" model="ir.ui.view">
+    <field name="name">rm.bible.verse.list</field>
+    <field name="model">rm.bible.verse</field>
+    <field name="arch" type="xml">
+        <list string="Bible Verses" editable="bottom">
+            <field name="version_id"/>
+            <field name="book_id"/>
+            <field name="chapter"/>
+            <field name="number"/>
+            <field name="text"/>
+        </list>
+    </field>
+</record>
+
+<record id="view_rm_bible_verse_search" model="ir.ui.view">
+    <field name="name">rm.bible.verse.search</field>
+    <field name="model">rm.bible.verse</field>
+    <field name="arch" type="xml">
+        <search string="Bible Verses">
+            <field name="text"/>
+            <field name="book_id"/>
+            <field name="chapter"/>
+            <field name="version_id"/>
+            <filter name="old_testament" string="Old Testament" domain="[('testament', '=', 'old')]"/>
+            <filter name="new_testament" string="New Testament" domain="[('testament', '=', 'new')]"/>
+            <group expand="0" string="Group By">
+                <filter name="group_by_version" string="Version" context="{'group_by': 'version_id'}"/>
+                <filter name="group_by_book" string="Book" context="{'group_by': 'book_id'}"/>
+                <filter name="group_by_chapter" string="Chapter" context="{'group_by': 'chapter'}"/>
+            </group>
+        </search>
+    </field>
+</record>
+
+<record id="view_rm_bible_daily_verse_list" model="ir.ui.view">
+    <field name="name">rm.bible.daily.verse.list</field>
+    <field name="model">rm.bible.daily.verse</field>
+    <field name="arch" type="xml">
+        <list string="Verse of the Day" editable="bottom">
+            <field name="sequence" widget="handle"/>
+            <field name="book_id"/>
+            <field name="chapter"/>
+            <field name="number"/>
+            <field name="text_preview" optional="show"/>
+            <field name="date"/>
+            <field name="recurrence"/>
+            <field name="active" widget="boolean_toggle" optional="hide"/>
+        </list>
+    </field>
+</record>
+
+<record id="view_rm_bible_daily_verse_form" model="ir.ui.view">
+    <field name="name">rm.bible.daily.verse.form</field>
+    <field name="model">rm.bible.daily.verse</field>
+    <field name="arch" type="xml">
+        <form string="Verse of the Day">
+            <sheet>
+                <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger"
+                        invisible="active"/>
+                <div class="oe_title">
+                    <h1><field name="reference" readonly="1"/></h1>
+                </div>
+                <group>
+                    <group>
+                        <field name="book_id"/>
+                        <field name="chapter"/>
+                        <field name="number"/>
+                    </group>
+                    <group>
+                        <field name="date"/>
+                        <field name="recurrence" invisible="not date"/>
+                        <field name="sequence"/>
+                        <field name="active" widget="boolean_toggle"/>
+                    </group>
+                </group>
+                <group string="Text">
+                    <field name="text_preview" nolabel="1" readonly="1"/>
+                </group>
+            </sheet>
+        </form>
+    </field>
+</record>
+
+<record id="view_rm_bible_daily_verse_search" model="ir.ui.view">
+    <field name="name">rm.bible.daily.verse.search</field>
+    <field name="model">rm.bible.daily.verse</field>
+    <field name="arch" type="xml">
+        <search string="Verse of the Day">
+            <field name="book_id"/>
+            <field name="text_preview"/>
+            <filter name="rotation" string="In the Rotation" domain="[('date', '=', False)]"/>
+            <filter name="pinned" string="Pinned to a Date" domain="[('date', '!=', False)]"/>
+            <separator/>
+            <filter name="archived" string="Archived" domain="[('active', '=', False)]"/>
+            <group expand="0" string="Group By">
+                <filter name="group_by_book" string="Book" context="{'group_by': 'book_id'}"/>
+            </group>
+        </search>
+    </field>
+</record>
+
+<record id="action_rm_bible_daily_verse" model="ir.actions.act_window">
+    <field name="name">Verse of the Day</field>
+    <field name="res_model">rm.bible.daily.verse</field>
+    <field name="view_mode">list,form</field>
+    <field name="search_view_id" ref="view_rm_bible_daily_verse_search"/>
+    <field name="help" type="html">
+        <p class="o_view_nocontent_smiling_face">Add a verse to the rotation</p>
+        <p>
+            The home page shows one of these each day, the same one for every
+            visitor, in the language of the page. Leave the date empty to let a
+            verse take its turn, or pin it to a date to reserve it for that day.
+        </p>
+    </field>
+</record>
+
+<record id="action_rm_bible_version" model="ir.actions.act_window">
+    <field name="name">Versions</field>
+    <field name="res_model">rm.bible.version</field>
+    <field name="view_mode">list,form</field>
+</record>
+
+<record id="action_rm_bible_book" model="ir.actions.act_window">
+    <field name="name">Books</field>
+    <field name="res_model">rm.bible.book</field>
+    <field name="view_mode">list,form</field>
+</record>
+
+<record id="action_rm_bible_verse" model="ir.actions.act_window">
+    <field name="name">Verses</field>
+    <field name="res_model">rm.bible.verse</field>
+    <field name="view_mode">list,form</field>
+    <field name="search_view_id" ref="view_rm_bible_verse_search"/>
+</record>
+
+<!-- Under the Website app's Site > Content menu, next to Pages and Media. -->
+<menuitem id="menu_rm_bible_version" name="Bible Versions" parent="website.menu_content" action="action_rm_bible_version" sequence="79"/>
+<menuitem id="menu_rm_bible_book" name="Bible Books" parent="website.menu_content" action="action_rm_bible_book" sequence="80"/>
+<menuitem id="menu_rm_bible_verse" name="Bible Verses" parent="website.menu_content" action="action_rm_bible_verse" sequence="81"/>
+<menuitem id="menu_rm_bible_daily_verse" name="Verse of the Day" parent="website.menu_content" action="action_rm_bible_daily_verse" sequence="82"/>
+
+</odoo>

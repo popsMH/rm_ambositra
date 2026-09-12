@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<!--
+    The reader shell only. Books and verses are injected by
+    rm_bible/static/src/js/bible_reader.js from the /baiboly/* routes, so the
+    markup the builder saves never contains a frozen copy of the Bible.
+    Everything the widget owns sits in o_not_editable blocks; the banner copy
+    stays editable so the client can reword it.
+-->
+<template id="s_rhema_bible_reader" name="Rhema Bible Reader">
+    <section class="s_rhema_bible pt32 pb32" data-snippet="s_rhema_bible_reader" data-name="Rhema Bible Reader">
+        <div class="container">
+            <div class="o_rhema_bible_banner position-relative overflow-hidden">
+                <img src="/rm_bible/static/src/img/bible_banner.jpg" alt=""
+                     class="o_rhema_bible_banner_bg position-absolute top-0 start-0 w-100 h-100"/>
+                <div class="o_rhema_bible_banner_overlay position-absolute top-0 start-0 w-100 h-100"/>
+                <div class="o_rhema_bible_banner_body position-relative d-flex align-items-center">
+                    <span class="o_rhema_bible_banner_icon">
+                        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+                    </span>
+                    <div>
+                        <h2 class="o_rhema_bible_banner_title">Bible Reader</h2>
+                        <p class="o_rhema_bible_banner_subtitle">Read and explore Holy Scripture</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="o_rhema_bible_reader row g-4 mt-0 o_not_editable" data-oe-readonly="true">
+                <div class="col-lg-4">
+                    <div class="o_rhema_bible_card o_rhema_bible_nav">
+                        <h3 class="o_rhema_bible_card_title">Navigation</h3>
+
+                        <div class="o_rhema_bible_field dropdown">
+                            <div class="o_rhema_bible_label">Book</div>
+                            <button type="button" class="o_rhema_bible_select o_rhema_bible_book_toggle"
+                                    data-bs-toggle="dropdown" aria-expanded="false" aria-label="Book">
+                                <span class="o_rhema_bible_select_value"/>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                            </button>
+                            <div class="dropdown-menu o_rhema_bible_menu o_rhema_bible_book_menu"/>
+                        </div>
+
+                        <div class="o_rhema_bible_field dropdown">
+                            <div class="o_rhema_bible_label">Chapter</div>
+                            <button type="button" class="o_rhema_bible_select o_rhema_bible_chapter_toggle"
+                                    data-bs-toggle="dropdown" aria-expanded="false" aria-label="Chapter">
+                                <span class="o_rhema_bible_select_value"/>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                            </button>
+                            <div class="dropdown-menu o_rhema_bible_menu o_rhema_bible_chapter_menu"/>
+                        </div>
+
+                        <div class="o_rhema_bible_field dropdown">
+                            <div class="o_rhema_bible_label">Verse</div>
+                            <button type="button" class="o_rhema_bible_select o_rhema_bible_verse_toggle"
+                                    data-bs-toggle="dropdown" aria-expanded="false" aria-label="Verse">
+                                <span class="o_rhema_bible_select_value"/>
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                            </button>
+                            <div class="dropdown-menu o_rhema_bible_menu o_rhema_bible_verse_menu"/>
+                        </div>
+
+                        <div class="o_rhema_bible_field">
+                            <div class="o_rhema_bible_label">Search</div>
+                            <div class="o_rhema_bible_search position-relative">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="o_rhema_bible_search_icon" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+                                <input type="search" class="o_rhema_bible_input o_rhema_bible_search_input"
+                                       placeholder="Search for a verse..." aria-label="Search" autocomplete="off"/>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-8">
+                    <div class="o_rhema_bible_card">
+                        <h3 class="o_rhema_bible_card_title">
+                            <span class="o_rhema_bible_reader_title"/>
+                            <small class="o_rhema_bible_version_name"/>
+                        </h3>
+                        <div class="o_rhema_bible_verses" aria-live="polite">
+                            <div class="o_rhema_bible_empty d-flex flex-column align-items-center text-center">
+                                <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+                                <p class="o_rhema_bible_empty_line">Select a book and chapter to start reading</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</template>
+
+<record id="bible_page" model="website.page">
+    <field name="url">/baiboly</field>
+    <field name="is_published" eval="True"/>
+    <field name="name">Bible</field>
+    <field name="type">qweb</field>
+    <field name="key">rm_bible.bible_page</field>
+    <field name="website_meta_description">Read and explore Holy Scripture on the Rhema Madagascar website.</field>
+    <field name="arch" type="xml">
+        <t name="Bible" t-name="rm_bible.bible_page">
+            <t t-call="website.layout">
+                <div id="wrap" class="oe_structure o_rhema_bible_page">
+                    <t t-call="rm_bible.s_rhema_bible_reader"/>
+                </div>
+            </t>
+        </t>
+    </field>
+</record>
+
+</odoo>

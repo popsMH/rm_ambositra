@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+<!--
+    Three dropdowns rather than a typed time: the church reads the clock in
+    twelve hours and says which half of the day it means, so the half of the day
+    is picked rather than spelled. The classes are the ones Odoo's own date and
+    time picker uses, so these sit in the form looking like the rest of it.
+-->
+<t t-name="rm_radio.FloatTimePickerField">
+    <span t-if="props.readonly" t-esc="formatted"/>
+    <div t-else="" class="o_rm_radio_time_picker d-inline-flex align-items-center gap-1">
+        <select class="o_time_picker_select form-control form-control-sm w-auto"
+                t-on-change="onHourChange" aria-label="Hour">
+            <option t-foreach="hours" t-as="hour" t-key="hour"
+                    t-att-value="hour" t-esc="hour"
+                    t-att-selected="hour === parts.hour12"/>
+        </select>
+        <span class="text-muted">:</span>
+        <select class="o_time_picker_select form-control form-control-sm w-auto"
+                t-on-change="onMinuteChange" aria-label="Minute">
+            <option t-foreach="minutes" t-as="minute" t-key="minute"
+                    t-att-value="minute" t-esc="label(minute)"
+                    t-att-selected="minute === parts.minute"/>
+        </select>
+        <select class="o_time_picker_select form-control form-control-sm w-auto"
+                t-on-change="onMeridiemChange" aria-label="Morning or afternoon">
+            <option t-foreach="meridiems" t-as="period" t-key="period[0]"
+                    t-att-value="period[0]" t-esc="period[1]"
+                    t-att-selected="period[0] === parts.meridiem"/>
+        </select>
+    </div>
+</t>
+
+</templates>

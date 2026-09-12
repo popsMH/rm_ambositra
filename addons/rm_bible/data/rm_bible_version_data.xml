@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<!--
+    The Bible versions the module ships. The text of each one lives in
+    data/<code>.json.gz and is loaded by rm.bible.version.action_load_corpus(),
+    which runs on install and can be replayed from the version form.
+
+    Both texts are in the public domain. Adding a version means adding a record
+    here and dropping the matching corpus file next to it.
+-->
+<data noupdate="1">
+
+    <record id="version_kjv" model="rm.bible.version">
+        <field name="name">King James Version</field>
+        <field name="code">kjv</field>
+        <field name="lang_code">en_US</field>
+        <field name="sequence">10</field>
+        <field name="source">aruljohn/Bible-kjv (MIT), public domain text</field>
+    </record>
+
+    <record id="version_ls1910" model="rm.bible.version">
+        <field name="name">Louis Segond 1910</field>
+        <field name="code">ls1910</field>
+        <field name="lang_code">fr_FR</field>
+        <field name="sequence">20</field>
+        <field name="source">getbible.net v2 "ls1910", public domain text</field>
+    </record>
+
+    <!--
+        Follows the Hebrew chapter division, so Joel runs to 4 chapters and
+        Malachi to 3. This digitisation also has no text for the verses the
+        critical editions bracket (Matio 17:21, Marka 9:44 and 9:46, Jaona 5:4,
+        Asan'ny Apostoly 8:37 among them); they are absent rather than blank.
+    -->
+    <record id="version_mg1865" model="rm.bible.version">
+        <field name="name">Baiboly Malagasy 1865</field>
+        <field name="code">mg1865</field>
+        <field name="lang_code">mg_MG</field>
+        <field name="sequence">30</field>
+        <field name="source">scrollmapper/bible_databases "Mg1865", public domain text</field>
+    </record>
+
+</data>
+
+</odoo>

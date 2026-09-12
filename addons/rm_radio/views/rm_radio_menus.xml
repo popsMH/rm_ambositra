@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<menuitem id="menu_rm_radio_root" name="Radio"
+          web_icon="rm_radio,static/description/icon.png"
+          groups="group_rm_radio_reviewer" sequence="61"/>
+
+<menuitem id="menu_rm_radio_requests" name="Song Requests"
+          parent="menu_rm_radio_root" sequence="10"/>
+<menuitem id="menu_rm_radio_request_review" name="To Review"
+          parent="menu_rm_radio_requests" action="action_rm_radio_song_request_review" sequence="10"/>
+<menuitem id="menu_rm_radio_request_all" name="All Requests"
+          parent="menu_rm_radio_requests" action="action_rm_radio_song_request" sequence="20"/>
+
+<menuitem id="menu_rm_radio_program" name="Programs"
+          parent="menu_rm_radio_root" action="action_rm_radio_program" sequence="20"/>
+
+<menuitem id="menu_rm_radio_settings" name="Settings"
+          parent="menu_rm_radio_root" action="action_rm_radio_config_settings"
+          groups="group_rm_radio_manager" sequence="90"/>
+
+</odoo>

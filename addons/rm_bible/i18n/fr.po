@@ -1,0 +1,822 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* rm_bible
+#
+msgid ""
+msgstr ""
+
+#. module: rm_bible
+#. odoo-javascript
+#: code:addons/rm_bible/static/src/js/bible_reader.js:0
+msgid "%(book)s Chapter %(chapter)s"
+msgstr "%(book)s chapitre %(chapter)s"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_1ch
+msgid "1 Chronicles"
+msgstr "1 Chroniques"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_1co
+msgid "1 Corinthians"
+msgstr "1 Corinthiens"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_1jn
+msgid "1 John"
+msgstr "1 Jean"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_1ki
+msgid "1 Kings"
+msgstr "1 Rois"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_1pe
+msgid "1 Peter"
+msgstr "1 Pierre"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_1sa
+msgid "1 Samuel"
+msgstr "1 Samuel"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_1th
+msgid "1 Thessalonians"
+msgstr "1 Thessaloniciens"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_1ti
+msgid "1 Timothy"
+msgstr "1 Timothée"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_2ch
+msgid "2 Chronicles"
+msgstr "2 Chroniques"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_2co
+msgid "2 Corinthians"
+msgstr "2 Corinthiens"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_2jn
+msgid "2 John"
+msgstr "2 Jean"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_2ki
+msgid "2 Kings"
+msgstr "2 Rois"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_2pe
+msgid "2 Peter"
+msgstr "2 Pierre"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_2sa
+msgid "2 Samuel"
+msgstr "2 Samuel"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_2th
+msgid "2 Thessalonians"
+msgstr "2 Thessaloniciens"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_2ti
+msgid "2 Timothy"
+msgstr "2 Timothée"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_3jn
+msgid "3 John"
+msgstr "3 Jean"
+
+#. module: rm_bible
+#: model:ir.model.constraint,message:rm_bible.constraint_rm_bible_book_code_uniq
+msgid "A Bible book with this code already exists."
+msgstr "Un livre de la Bible avec ce code existe déjà."
+
+#. module: rm_bible
+#: model:ir.model.constraint,message:rm_bible.constraint_rm_bible_version_code_uniq
+msgid "A Bible version with this code already exists."
+msgstr "Une version de la Bible avec ce code existe déjà."
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_version__active
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__active
+msgid "Active"
+msgstr "Actif"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_act
+msgid "Acts"
+msgstr "Actes"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_amo
+msgid "Amos"
+msgstr "Amos"
+
+#. module: rm_bible
+#: model:ir.model,name:rm_bible.model_rm_bible_book
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_book_form
+msgid "Bible Book"
+msgstr "Livre de la Bible"
+
+#. module: rm_bible
+#: model:ir.ui.menu,name:rm_bible.menu_rm_bible_book
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_book_list
+msgid "Bible Books"
+msgstr "Livres de la Bible"
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.s_rhema_bible_reader
+#: model_terms:ir.ui.view,arch_db:rm_bible.snippets
+msgid "Bible Reader"
+msgstr "Lecteur de la Bible"
+
+#. module: rm_bible
+#: model:ir.model,name:rm_bible.model_rm_bible_verse
+msgid "Bible Verse"
+msgstr "Verset de la Bible"
+
+#. module: rm_bible
+#: model:ir.ui.menu,name:rm_bible.menu_rm_bible_verse
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_verse_list
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_verse_search
+msgid "Bible Verses"
+msgstr "Versets de la Bible"
+
+#. module: rm_bible
+#: model:ir.model,name:rm_bible.model_rm_bible_version
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_version_form
+msgid "Bible Version"
+msgstr "Version de la Bible"
+
+#. module: rm_bible
+#: model:ir.ui.menu,name:rm_bible.menu_rm_bible_version
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_version_list
+msgid "Bible Versions"
+msgstr "Versions de la Bible"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__book_id
+#: model_terms:ir.ui.view,arch_db:rm_bible.s_rhema_bible_reader
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_verse_search
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__book_id
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_search
+msgid "Book"
+msgstr "Livre"
+
+#. module: rm_bible
+#: model:ir.actions.act_window,name:rm_bible.action_rm_bible_book
+msgid "Books"
+msgstr "Livres"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__chapter
+#: model_terms:ir.ui.view,arch_db:rm_bible.s_rhema_bible_reader
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_verse_search
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__chapter
+msgid "Chapter"
+msgstr "Chapitre"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__chapter_count
+msgid "Chapters"
+msgstr "Chapitres"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__code
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_version__code
+msgid "Code"
+msgstr "Code"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_col
+msgid "Colossians"
+msgstr "Colossiens"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__create_uid
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__create_uid
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_version__create_uid
+msgid "Created by"
+msgstr "Créé par"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__create_date
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__create_date
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_version__create_date
+msgid "Created on"
+msgstr "Créé le"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_dan
+msgid "Daniel"
+msgstr "Daniel"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_deu
+msgid "Deuteronomy"
+msgstr "Deutéronome"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__display_name
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__display_name
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_version__display_name
+msgid "Display Name"
+msgstr "Nom affiché"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_ecc
+msgid "Ecclesiastes"
+msgstr "Ecclésiaste"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_eph
+msgid "Ephesians"
+msgstr "Éphésiens"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_est
+msgid "Esther"
+msgstr "Esther"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_exo
+msgid "Exodus"
+msgstr "Exode"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_ezk
+msgid "Ezekiel"
+msgstr "Ézéchiel"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_ezr
+msgid "Ezra"
+msgstr "Esdras"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_gal
+msgid "Galatians"
+msgstr "Galates"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_gen
+msgid "Genesis"
+msgstr "Genèse"
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_verse_search
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_search
+msgid "Group By"
+msgstr "Regrouper par"
+
+#. module: rm_bible
+#: model:ir.model,name:rm_bible.model_ir_http
+msgid "HTTP Routing"
+msgstr "Routage HTTP"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_hab
+msgid "Habakkuk"
+msgstr "Habacuc"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_hag
+msgid "Haggai"
+msgstr "Aggée"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_heb
+msgid "Hebrews"
+msgstr "Hébreux"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_hos
+msgid "Hosea"
+msgstr "Osée"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__id
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__id
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_version__id
+msgid "ID"
+msgstr ""
+
+#. module: rm_bible
+#: model:ir.model.fields,help:rm_bible.field_rm_bible_version__code
+msgid ""
+"Identifier of the version, also the name of the corpus file the text is "
+"loaded from (data/<code>.json.gz)."
+msgstr "Identifiant de la version, également le nom du fichier source dont le texte est chargé (data/<code>.json.gz)."
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_isa
+msgid "Isaiah"
+msgstr "Ésaïe"
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_book_form
+msgid "JHN"
+msgstr ""
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_jas
+msgid "James"
+msgstr "Jacques"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_jer
+msgid "Jeremiah"
+msgstr "Jérémie"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_job
+msgid "Job"
+msgstr "Job"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_jol
+msgid "Joel"
+msgstr "Joël"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_jhn
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_book_form
+msgid "John"
+msgstr "Jean"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_jon
+msgid "Jonah"
+msgstr "Jonas"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_jos
+msgid "Joshua"
+msgstr "Josué"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_jud
+msgid "Jude"
+msgstr "Jude"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_jdg
+msgid "Judges"
+msgstr "Juges"
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_version_form
+msgid "King James Version"
+msgstr ""
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_lam
+msgid "Lamentations"
+msgstr "Lamentations"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_version__lang_code
+msgid "Language"
+msgstr "Langue"
+
+#. module: rm_bible
+#: model:ir.model.fields,help:rm_bible.field_rm_bible_book__code
+msgid ""
+"Language independent identifier of the book, e.g. JHN for John. Use it when "
+"importing verses so the import does not depend on the language the book "
+"names were loaded in."
+msgstr "Identifiant du livre indépendant de la langue, par ex. JHN pour Jean. À utiliser lors de l'import des versets afin que celui-ci ne dépende pas de la langue dans laquelle les noms de livres ont été chargés."
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__write_uid
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__write_uid
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_version__write_uid
+msgid "Last Updated by"
+msgstr "Dernière modification par"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__write_date
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__write_date
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_version__write_date
+msgid "Last Updated on"
+msgstr "Dernière modification le"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_lev
+msgid "Leviticus"
+msgstr "Lévitique"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_luk
+msgid "Luke"
+msgstr "Luc"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_mal
+msgid "Malachi"
+msgstr "Malachie"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_mrk
+msgid "Mark"
+msgstr "Marc"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_mat
+msgid "Matthew"
+msgstr "Matthieu"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_mic
+msgid "Micah"
+msgstr "Michée"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_nam
+msgid "Nahum"
+msgstr "Nahum"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__name
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_version__name
+msgid "Name"
+msgstr "Nom"
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.s_rhema_bible_reader
+msgid "Navigation"
+msgstr "Navigation"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_neh
+msgid "Nehemiah"
+msgstr "Néhémie"
+
+#. module: rm_bible
+#. odoo-javascript
+#: code:addons/rm_bible/static/src/js/bible_reader.js:0
+#: model:ir.model.fields.selection,name:rm_bible.selection__rm_bible_book__testament__new
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_verse_search
+msgid "New Testament"
+msgstr "Nouveau Testament"
+
+#. module: rm_bible
+#. odoo-javascript
+#: code:addons/rm_bible/static/src/js/bible_reader.js:0
+msgid "No Bible has been loaded yet."
+msgstr "Aucune Bible n'a encore été chargée."
+
+#. module: rm_bible
+#. odoo-python
+#: code:addons/rm_bible/models/rm_bible_version.py:0
+msgid "No corpus file shipped for %(name)s (expected %(path)s)."
+msgstr "Aucun fichier source livré pour %(name)s (attendu : %(path)s)."
+
+#. module: rm_bible
+#. odoo-javascript
+#: code:addons/rm_bible/static/src/js/bible_reader.js:0
+msgid "No verse matches your search."
+msgstr "Aucun verset ne correspond à votre recherche."
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_num
+msgid "Numbers"
+msgstr "Nombres"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_oba
+msgid "Obadiah"
+msgstr "Abdias"
+
+#. module: rm_bible
+#. odoo-javascript
+#: code:addons/rm_bible/static/src/js/bible_reader.js:0
+#: model:ir.model.fields.selection,name:rm_bible.selection__rm_bible_book__testament__old
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_verse_search
+msgid "Old Testament"
+msgstr "Ancien Testament"
+
+#. module: rm_bible
+#. odoo-javascript
+#: code:addons/rm_bible/static/src/js/bible_reader.js:0
+msgid "Only the first results are shown. Refine your search."
+msgstr "Seuls les premiers résultats sont affichés. Affinez votre recherche."
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_phm
+msgid "Philemon"
+msgstr "Philémon"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_php
+msgid "Philippians"
+msgstr "Philippiens"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_pro
+msgid "Proverbs"
+msgstr "Proverbes"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_psa
+msgid "Psalms"
+msgstr "Psaumes"
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.s_rhema_bible_reader
+msgid "Read and explore Holy Scripture"
+msgstr "Lire et explorer les Saintes Écritures"
+
+#. module: rm_bible
+#: model:ir.ui.view,website_meta_description:rm_bible.bible_page_ir_ui_view
+msgid "Read and explore Holy Scripture on the Rhema Madagascar website."
+msgstr "Lisez et explorez les Saintes Écritures sur le site de Rhema Madagascar."
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__reference
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__reference
+msgid "Reference"
+msgstr "Référence"
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_version_form
+msgid "Reload Text"
+msgstr "Recharger le texte"
+
+#. module: rm_bible
+#. odoo-javascript
+#: code:addons/rm_bible/static/src/js/bible_reader.js:0
+msgid "Results for \"%s\""
+msgstr "Résultats pour « %s »"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_rev
+msgid "Revelation"
+msgstr "Apocalypse"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_rom
+msgid "Romans"
+msgstr "Romains"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_rut
+msgid "Ruth"
+msgstr "Ruth"
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.s_rhema_bible_reader
+msgid "Search"
+msgstr "Recherche"
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.s_rhema_bible_reader
+msgid "Search for a verse..."
+msgstr "Rechercher un verset..."
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.s_rhema_bible_reader
+msgid "Select a book and chapter to start reading"
+msgstr "Sélectionnez un livre et un chapitre pour commencer la lecture"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__sequence
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_version__sequence
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__sequence
+msgid "Sequence"
+msgstr "Séquence"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_sng
+msgid "Song of Solomon"
+msgstr "Cantique des cantiques"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_version__source
+msgid "Source"
+msgstr "Source"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__testament
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__testament
+msgid "Testament"
+msgstr "Testament"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__text
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__text_preview
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_form
+msgid "Text"
+msgstr "Texte"
+
+#. module: rm_bible
+#. odoo-javascript
+#: code:addons/rm_bible/static/src/js/bible_reader.js:0
+msgid "The Bible could not be loaded. Please try again later."
+msgstr "La Bible n'a pas pu être chargée. Veuillez réessayer plus tard."
+
+#. module: rm_bible
+#: model:ir.model.constraint,message:rm_bible.constraint_rm_bible_verse_chapter_positive
+#: model:ir.model.constraint,message:rm_bible.constraint_rm_bible_daily_verse_chapter_positive
+msgid "The chapter number must be positive."
+msgstr "Le numéro de chapitre doit être positif."
+
+#. module: rm_bible
+#. odoo-python
+#: code:addons/rm_bible/models/rm_bible_version.py:0
+msgid "The corpus of %(name)s refers to unknown books: %(codes)s."
+msgstr "Le fichier source de %(name)s référence des livres inconnus : %(codes)s."
+
+#. module: rm_bible
+#: model:ir.model.constraint,message:rm_bible.constraint_rm_bible_verse_number_positive
+#: model:ir.model.constraint,message:rm_bible.constraint_rm_bible_daily_verse_number_positive
+msgid "The verse number must be positive."
+msgstr "Le numéro de verset doit être positif."
+
+#. module: rm_bible
+#. odoo-javascript
+#: code:addons/rm_bible/static/src/js/bible_reader.js:0
+msgid "This chapter is not available in this version."
+msgstr "Ce chapitre n'est pas disponible dans cette version."
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_version_form
+msgid ""
+"This replaces every verse of this version with the text of its corpus file. "
+"Continue?"
+msgstr "Chaque verset de cette version sera remplacé par le texte de son fichier source. Continuer ?"
+
+#. module: rm_bible
+#: model:ir.model.constraint,message:rm_bible.constraint_rm_bible_verse_verse_uniq
+msgid "This verse already exists for that version, book and chapter."
+msgstr "Ce verset existe déjà pour cette version, ce livre et ce chapitre."
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_tit
+msgid "Titus"
+msgstr "Tite"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__number
+#: model_terms:ir.ui.view,arch_db:rm_bible.s_rhema_bible_reader
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__number
+msgid "Verse"
+msgstr "Verset"
+
+#. module: rm_bible
+#: model:ir.actions.act_window,name:rm_bible.action_rm_bible_verse
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__verse_ids
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_version__verse_ids
+msgid "Verses"
+msgstr "Versets"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_book__verse_count
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_version__verse_count
+msgid "Verses Loaded"
+msgstr "Versets chargés"
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_verse__version_id
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_verse_search
+msgid "Version"
+msgstr "Version"
+
+#. module: rm_bible
+#: model:ir.actions.act_window,name:rm_bible.action_rm_bible_version
+msgid "Versions"
+msgstr "Versions"
+
+#. module: rm_bible
+#: model:ir.model.fields,help:rm_bible.field_rm_bible_version__lang_code
+msgid "Website language this version is served for."
+msgstr "Langue du site pour laquelle cette version est servie."
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_version_form
+msgid "Where the text was imported from"
+msgstr "Provenance du texte"
+
+#. module: rm_bible
+#: model:ir.model.fields,help:rm_bible.field_rm_bible_version__source
+msgid "Where the text was imported from."
+msgstr "Provenance du texte."
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_zec
+msgid "Zechariah"
+msgstr "Zacharie"
+
+#. module: rm_bible
+#: model:rm.bible.book,name:rm_bible.book_zep
+msgid "Zephaniah"
+msgstr "Sophonie"
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.snippets
+msgid "bible, scripture, reader, verse, chapter, book, baiboly, church"
+msgstr ""
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_version_form
+msgid "kjv"
+msgstr ""
+
+#. module: rm_bible
+#: model:ir.model,name:rm_bible.model_rm_bible_daily_verse
+#: model:ir.actions.act_window,name:rm_bible.action_rm_bible_daily_verse
+#: model:ir.ui.menu,name:rm_bible.menu_rm_bible_daily_verse
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_list
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_form
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_search
+msgid "Verse of the Day"
+msgstr "Verset du jour"
+
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__date
+msgid "Pinned On"
+msgstr "Épinglé le"
+
+
+#. module: rm_bible
+#: model:ir.model.fields,field_description:rm_bible.field_rm_bible_daily_verse__recurrence
+msgid "Recurrence"
+msgstr "Récurrence"
+
+
+#. module: rm_bible
+#: model:ir.model.fields.selection,name:rm_bible.selection__rm_bible_daily_verse__recurrence__once
+msgid "That date only"
+msgstr "Cette date uniquement"
+
+
+#. module: rm_bible
+#: model:ir.model.fields.selection,name:rm_bible.selection__rm_bible_daily_verse__recurrence__yearly
+msgid "Every year"
+msgstr "Chaque année"
+
+
+#. module: rm_bible
+#: model:ir.model.constraint,message:rm_bible.constraint_rm_bible_daily_verse_reference_uniq
+msgid "This verse is already in the rotation."
+msgstr "Ce verset est déjà dans la rotation."
+
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_search
+msgid "In the Rotation"
+msgstr "Dans la rotation"
+
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_search
+msgid "Pinned to a Date"
+msgstr "Épinglé à une date"
+
+
+#. module: rm_bible
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_search
+#: model_terms:ir.ui.view,arch_db:rm_bible.view_rm_bible_daily_verse_form
+msgid "Archived"
+msgstr "Archivé"
+
+
+#. module: rm_bible
+#: model_terms:ir.actions.act_window,help:rm_bible.action_rm_bible_daily_verse
+msgid "Add a verse to the rotation"
+msgstr "Ajouter un verset à la rotation"
+
+
+#. module: rm_bible
+#: model:ir.model.fields,help:rm_bible.field_rm_bible_daily_verse__date
+msgid "Show this verse on that date instead of the rotation. Leave empty to let it take its turn in the daily rotation."
+msgstr "Afficher ce verset à cette date plutôt que la rotation. Laissez vide pour qu'il prenne son tour dans la rotation quotidienne."
+
+
+#. module: rm_bible
+#: model:ir.model.fields,help:rm_bible.field_rm_bible_daily_verse__recurrence
+msgid "Whether the pinned date is a one-off or comes back every year, as Christmas does."
+msgstr "Indique si la date épinglée est ponctuelle ou revient chaque année, comme Noël."
+
+
+#. module: rm_bible
+#: model:ir.model.fields,help:rm_bible.field_rm_bible_daily_verse__text_preview
+msgid "The verse as it reads in the language you are working in. Empty means the version of that language has no text for this reference."
+msgstr "Le verset tel qu'il se lit dans la langue dans laquelle vous travaillez. Vide signifie que la version de cette langue n'a pas de texte pour cette référence."
+
+
+#. module: rm_bible
+#: model_terms:ir.actions.act_window,help:rm_bible.action_rm_bible_daily_verse
+msgid "The home page shows one of these each day, the same one for every visitor, in the language of the page. Leave the date empty to let a verse take its turn, or pin it to a date to reserve it for that day."
+msgstr "La page d'accueil en affiche un chaque jour, le même pour tous les visiteurs, dans la langue de la page. Laissez la date vide pour qu'un verset prenne son tour, ou épinglez-le à une date pour la lui réserver."

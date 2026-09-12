@@ -1,0 +1,541 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<!--
+    The 66 canonical books. Names are the English source terms; the Malagasy
+    and French names ship as translations in i18n/, like every other
+    user-facing string in the project.
+-->
+<data noupdate="1">
+
+    <record id="book_gen" model="rm.bible.book">
+        <field name="code">GEN</field>
+        <field name="name">Genesis</field>
+        <field name="sequence">10</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">50</field>
+    </record>
+
+    <record id="book_exo" model="rm.bible.book">
+        <field name="code">EXO</field>
+        <field name="name">Exodus</field>
+        <field name="sequence">20</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">40</field>
+    </record>
+
+    <record id="book_lev" model="rm.bible.book">
+        <field name="code">LEV</field>
+        <field name="name">Leviticus</field>
+        <field name="sequence">30</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">27</field>
+    </record>
+
+    <record id="book_num" model="rm.bible.book">
+        <field name="code">NUM</field>
+        <field name="name">Numbers</field>
+        <field name="sequence">40</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">36</field>
+    </record>
+
+    <record id="book_deu" model="rm.bible.book">
+        <field name="code">DEU</field>
+        <field name="name">Deuteronomy</field>
+        <field name="sequence">50</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">34</field>
+    </record>
+
+    <record id="book_jos" model="rm.bible.book">
+        <field name="code">JOS</field>
+        <field name="name">Joshua</field>
+        <field name="sequence">60</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">24</field>
+    </record>
+
+    <record id="book_jdg" model="rm.bible.book">
+        <field name="code">JDG</field>
+        <field name="name">Judges</field>
+        <field name="sequence">70</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">21</field>
+    </record>
+
+    <record id="book_rut" model="rm.bible.book">
+        <field name="code">RUT</field>
+        <field name="name">Ruth</field>
+        <field name="sequence">80</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">4</field>
+    </record>
+
+    <record id="book_1sa" model="rm.bible.book">
+        <field name="code">1SA</field>
+        <field name="name">1 Samuel</field>
+        <field name="sequence">90</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">31</field>
+    </record>
+
+    <record id="book_2sa" model="rm.bible.book">
+        <field name="code">2SA</field>
+        <field name="name">2 Samuel</field>
+        <field name="sequence">100</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">24</field>
+    </record>
+
+    <record id="book_1ki" model="rm.bible.book">
+        <field name="code">1KI</field>
+        <field name="name">1 Kings</field>
+        <field name="sequence">110</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">22</field>
+    </record>
+
+    <record id="book_2ki" model="rm.bible.book">
+        <field name="code">2KI</field>
+        <field name="name">2 Kings</field>
+        <field name="sequence">120</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">25</field>
+    </record>
+
+    <record id="book_1ch" model="rm.bible.book">
+        <field name="code">1CH</field>
+        <field name="name">1 Chronicles</field>
+        <field name="sequence">130</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">29</field>
+    </record>
+
+    <record id="book_2ch" model="rm.bible.book">
+        <field name="code">2CH</field>
+        <field name="name">2 Chronicles</field>
+        <field name="sequence">140</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">36</field>
+    </record>
+
+    <record id="book_ezr" model="rm.bible.book">
+        <field name="code">EZR</field>
+        <field name="name">Ezra</field>
+        <field name="sequence">150</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">10</field>
+    </record>
+
+    <record id="book_neh" model="rm.bible.book">
+        <field name="code">NEH</field>
+        <field name="name">Nehemiah</field>
+        <field name="sequence">160</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">13</field>
+    </record>
+
+    <record id="book_est" model="rm.bible.book">
+        <field name="code">EST</field>
+        <field name="name">Esther</field>
+        <field name="sequence">170</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">10</field>
+    </record>
+
+    <record id="book_job" model="rm.bible.book">
+        <field name="code">JOB</field>
+        <field name="name">Job</field>
+        <field name="sequence">180</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">42</field>
+    </record>
+
+    <record id="book_psa" model="rm.bible.book">
+        <field name="code">PSA</field>
+        <field name="name">Psalms</field>
+        <field name="sequence">190</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">150</field>
+    </record>
+
+    <record id="book_pro" model="rm.bible.book">
+        <field name="code">PRO</field>
+        <field name="name">Proverbs</field>
+        <field name="sequence">200</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">31</field>
+    </record>
+
+    <record id="book_ecc" model="rm.bible.book">
+        <field name="code">ECC</field>
+        <field name="name">Ecclesiastes</field>
+        <field name="sequence">210</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">12</field>
+    </record>
+
+    <record id="book_sng" model="rm.bible.book">
+        <field name="code">SNG</field>
+        <field name="name">Song of Solomon</field>
+        <field name="sequence">220</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">8</field>
+    </record>
+
+    <record id="book_isa" model="rm.bible.book">
+        <field name="code">ISA</field>
+        <field name="name">Isaiah</field>
+        <field name="sequence">230</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">66</field>
+    </record>
+
+    <record id="book_jer" model="rm.bible.book">
+        <field name="code">JER</field>
+        <field name="name">Jeremiah</field>
+        <field name="sequence">240</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">52</field>
+    </record>
+
+    <record id="book_lam" model="rm.bible.book">
+        <field name="code">LAM</field>
+        <field name="name">Lamentations</field>
+        <field name="sequence">250</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">5</field>
+    </record>
+
+    <record id="book_ezk" model="rm.bible.book">
+        <field name="code">EZK</field>
+        <field name="name">Ezekiel</field>
+        <field name="sequence">260</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">48</field>
+    </record>
+
+    <record id="book_dan" model="rm.bible.book">
+        <field name="code">DAN</field>
+        <field name="name">Daniel</field>
+        <field name="sequence">270</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">12</field>
+    </record>
+
+    <record id="book_hos" model="rm.bible.book">
+        <field name="code">HOS</field>
+        <field name="name">Hosea</field>
+        <field name="sequence">280</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">14</field>
+    </record>
+
+    <record id="book_jol" model="rm.bible.book">
+        <field name="code">JOL</field>
+        <field name="name">Joel</field>
+        <field name="sequence">290</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">3</field>
+    </record>
+
+    <record id="book_amo" model="rm.bible.book">
+        <field name="code">AMO</field>
+        <field name="name">Amos</field>
+        <field name="sequence">300</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">9</field>
+    </record>
+
+    <record id="book_oba" model="rm.bible.book">
+        <field name="code">OBA</field>
+        <field name="name">Obadiah</field>
+        <field name="sequence">310</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">1</field>
+    </record>
+
+    <record id="book_jon" model="rm.bible.book">
+        <field name="code">JON</field>
+        <field name="name">Jonah</field>
+        <field name="sequence">320</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">4</field>
+    </record>
+
+    <record id="book_mic" model="rm.bible.book">
+        <field name="code">MIC</field>
+        <field name="name">Micah</field>
+        <field name="sequence">330</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">7</field>
+    </record>
+
+    <record id="book_nam" model="rm.bible.book">
+        <field name="code">NAM</field>
+        <field name="name">Nahum</field>
+        <field name="sequence">340</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">3</field>
+    </record>
+
+    <record id="book_hab" model="rm.bible.book">
+        <field name="code">HAB</field>
+        <field name="name">Habakkuk</field>
+        <field name="sequence">350</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">3</field>
+    </record>
+
+    <record id="book_zep" model="rm.bible.book">
+        <field name="code">ZEP</field>
+        <field name="name">Zephaniah</field>
+        <field name="sequence">360</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">3</field>
+    </record>
+
+    <record id="book_hag" model="rm.bible.book">
+        <field name="code">HAG</field>
+        <field name="name">Haggai</field>
+        <field name="sequence">370</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">2</field>
+    </record>
+
+    <record id="book_zec" model="rm.bible.book">
+        <field name="code">ZEC</field>
+        <field name="name">Zechariah</field>
+        <field name="sequence">380</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">14</field>
+    </record>
+
+    <record id="book_mal" model="rm.bible.book">
+        <field name="code">MAL</field>
+        <field name="name">Malachi</field>
+        <field name="sequence">390</field>
+        <field name="testament">old</field>
+        <field name="chapter_count">4</field>
+    </record>
+
+    <record id="book_mat" model="rm.bible.book">
+        <field name="code">MAT</field>
+        <field name="name">Matthew</field>
+        <field name="sequence">400</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">28</field>
+    </record>
+
+    <record id="book_mrk" model="rm.bible.book">
+        <field name="code">MRK</field>
+        <field name="name">Mark</field>
+        <field name="sequence">410</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">16</field>
+    </record>
+
+    <record id="book_luk" model="rm.bible.book">
+        <field name="code">LUK</field>
+        <field name="name">Luke</field>
+        <field name="sequence">420</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">24</field>
+    </record>
+
+    <record id="book_jhn" model="rm.bible.book">
+        <field name="code">JHN</field>
+        <field name="name">John</field>
+        <field name="sequence">430</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">21</field>
+    </record>
+
+    <record id="book_act" model="rm.bible.book">
+        <field name="code">ACT</field>
+        <field name="name">Acts</field>
+        <field name="sequence">440</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">28</field>
+    </record>
+
+    <record id="book_rom" model="rm.bible.book">
+        <field name="code">ROM</field>
+        <field name="name">Romans</field>
+        <field name="sequence">450</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">16</field>
+    </record>
+
+    <record id="book_1co" model="rm.bible.book">
+        <field name="code">1CO</field>
+        <field name="name">1 Corinthians</field>
+        <field name="sequence">460</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">16</field>
+    </record>
+
+    <record id="book_2co" model="rm.bible.book">
+        <field name="code">2CO</field>
+        <field name="name">2 Corinthians</field>
+        <field name="sequence">470</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">13</field>
+    </record>
+
+    <record id="book_gal" model="rm.bible.book">
+        <field name="code">GAL</field>
+        <field name="name">Galatians</field>
+        <field name="sequence">480</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">6</field>
+    </record>
+
+    <record id="book_eph" model="rm.bible.book">
+        <field name="code">EPH</field>
+        <field name="name">Ephesians</field>
+        <field name="sequence">490</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">6</field>
+    </record>
+
+    <record id="book_php" model="rm.bible.book">
+        <field name="code">PHP</field>
+        <field name="name">Philippians</field>
+        <field name="sequence">500</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">4</field>
+    </record>
+
+    <record id="book_col" model="rm.bible.book">
+        <field name="code">COL</field>
+        <field name="name">Colossians</field>
+        <field name="sequence">510</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">4</field>
+    </record>
+
+    <record id="book_1th" model="rm.bible.book">
+        <field name="code">1TH</field>
+        <field name="name">1 Thessalonians</field>
+        <field name="sequence">520</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">5</field>
+    </record>
+
+    <record id="book_2th" model="rm.bible.book">
+        <field name="code">2TH</field>
+        <field name="name">2 Thessalonians</field>
+        <field name="sequence">530</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">3</field>
+    </record>
+
+    <record id="book_1ti" model="rm.bible.book">
+        <field name="code">1TI</field>
+        <field name="name">1 Timothy</field>
+        <field name="sequence">540</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">6</field>
+    </record>
+
+    <record id="book_2ti" model="rm.bible.book">
+        <field name="code">2TI</field>
+        <field name="name">2 Timothy</field>
+        <field name="sequence">550</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">4</field>
+    </record>
+
+    <record id="book_tit" model="rm.bible.book">
+        <field name="code">TIT</field>
+        <field name="name">Titus</field>
+        <field name="sequence">560</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">3</field>
+    </record>
+
+    <record id="book_phm" model="rm.bible.book">
+        <field name="code">PHM</field>
+        <field name="name">Philemon</field>
+        <field name="sequence">570</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">1</field>
+    </record>
+
+    <record id="book_heb" model="rm.bible.book">
+        <field name="code">HEB</field>
+        <field name="name">Hebrews</field>
+        <field name="sequence">580</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">13</field>
+    </record>
+
+    <record id="book_jas" model="rm.bible.book">
+        <field name="code">JAS</field>
+        <field name="name">James</field>
+        <field name="sequence">590</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">5</field>
+    </record>
+
+    <record id="book_1pe" model="rm.bible.book">
+        <field name="code">1PE</field>
+        <field name="name">1 Peter</field>
+        <field name="sequence">600</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">5</field>
+    </record>
+
+    <record id="book_2pe" model="rm.bible.book">
+        <field name="code">2PE</field>
+        <field name="name">2 Peter</field>
+        <field name="sequence">610</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">3</field>
+    </record>
+
+    <record id="book_1jn" model="rm.bible.book">
+        <field name="code">1JN</field>
+        <field name="name">1 John</field>
+        <field name="sequence">620</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">5</field>
+    </record>
+
+    <record id="book_2jn" model="rm.bible.book">
+        <field name="code">2JN</field>
+        <field name="name">2 John</field>
+        <field name="sequence">630</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">1</field>
+    </record>
+
+    <record id="book_3jn" model="rm.bible.book">
+        <field name="code">3JN</field>
+        <field name="name">3 John</field>
+        <field name="sequence">640</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">1</field>
+    </record>
+
+    <record id="book_jud" model="rm.bible.book">
+        <field name="code">JUD</field>
+        <field name="name">Jude</field>
+        <field name="sequence">650</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">1</field>
+    </record>
+
+    <record id="book_rev" model="rm.bible.book">
+        <field name="code">REV</field>
+        <field name="name">Revelation</field>
+        <field name="sequence">660</field>
+        <field name="testament">new</field>
+        <field name="chapter_count">22</field>
+    </record>
+
+</data>
+
+</odoo>

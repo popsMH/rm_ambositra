@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<template id="snippets" inherit_id="website.snippets" name="Rhema Snippets">
+    <xpath expr="//snippets[@id='snippet_structure']" position="inside">
+        <t t-snippet="rm_website.s_rhema_hero" string="Rhema Hero" group="intro">
+            <keywords>hero, banner, welcome, home, header, intro, church, rhema</keywords>
+        </t>
+        <t t-snippet="rm_website.s_rhema_features" string="Rhema Feature Cards" group="columns">
+            <keywords>cards, features, columns, links, bible, testimonies, radio</keywords>
+        </t>
+        <t t-snippet="rm_website.s_rhema_verse" string="Verse of the Day" group="text">
+            <keywords>verse, quote, scripture, bible, daily, citation, banner</keywords>
+        </t>
+    </xpath>
+</template>
+
+</odoo>

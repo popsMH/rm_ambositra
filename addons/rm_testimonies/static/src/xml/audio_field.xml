@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+
+<!--
+    The stock binary field, with a player underneath it. Inherited rather than
+    copied so the upload, download and clear controls keep following core.
+-->
+<t t-name="rm_testimonies.TestimonyAudioField" t-inherit="web.BinaryField" t-inherit-mode="primary">
+    <xpath expr="." position="inside">
+        <audio t-if="audioSrc" t-att-src="audioSrc" controls="controls" preload="metadata"
+               class="o_rm_testimony_audio d-block w-100 mt-2"/>
+    </xpath>
+</t>
+
+</templates>

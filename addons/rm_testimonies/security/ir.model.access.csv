@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_rm_testimony_reviewer,rm.testimony reviewer,model_rm_testimony,group_rm_testimony_reviewer,1,1,1,0
+access_rm_testimony_manager,rm.testimony manager,model_rm_testimony,group_rm_testimony_manager,1,1,1,1

@@ -1,0 +1,414 @@
+// Rhema Madagasikara - Testimonies page
+// Colors follow the palette documented in .claude/CLAUDE.md
+
+.o_rhema_tst_banner {
+    border-radius: 18px;
+
+    .o_rhema_tst_banner_bg {
+        object-fit: cover;
+    }
+
+    .o_rhema_tst_banner_overlay {
+        background: linear-gradient(90deg, rgba(243, 156, 18, .8), rgba(26, 26, 46, .7));
+    }
+
+    .o_rhema_tst_banner_body {
+        gap: 16px;
+        padding: 32px;
+    }
+
+    .o_rhema_tst_banner_icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        width: 64px;
+        height: 64px;
+        border-radius: 12px;
+        background-color: rgba(255, 255, 255, .2);
+        backdrop-filter: blur(4px);
+        color: #fff;
+    }
+
+    .o_rhema_tst_banner_title {
+        margin: 0;
+        color: #fff;
+        font-size: 30px;
+        font-weight: 600;
+    }
+
+    .o_rhema_tst_banner_subtitle {
+        margin: 4px 0 0;
+        color: rgba(255, 255, 255, .9);
+        font-size: 18px;
+    }
+}
+
+.o_rhema_tst_placeholder {
+    margin: 0;
+    padding: 48px 16px;
+    color: #6B6B7B;
+    font-size: 17px;
+}
+
+.o_rhema_tst_card {
+    gap: 16px;
+    padding: 24px;
+    background-color: #fff;
+    border: 1px solid rgba(0, 0, 0, .08);
+    border-radius: 14px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .05);
+    transition: transform .2s ease, box-shadow .2s ease;
+
+    &:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 18px 32px rgba(0, 0, 0, .1);
+    }
+}
+
+.o_rhema_tst_head {
+    gap: 12px;
+
+    .o_rhema_tst_avatar {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        background-color: rgba(243, 156, 18, .1);
+        color: #F39C12;
+        font-size: 14px;
+        font-weight: 600;
+    }
+
+    // min-width lets the flex child shrink so a long speaker name ellipses
+    // instead of pushing the duration out of the card.
+    .o_rhema_tst_head_body {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .o_rhema_tst_title {
+        margin: 0;
+        color: #1A1A2E;
+        font-size: 19px;
+        font-weight: 600;
+        line-height: 1.35;
+    }
+
+    .o_rhema_tst_meta {
+        gap: 4px 14px;
+        margin-top: 8px;
+        color: #6B6B7B;
+        font-size: 14px;
+
+        .o_rhema_tst_meta_item {
+            gap: 5px;
+            max-width: 100%;
+
+            svg {
+                flex-shrink: 0;
+                width: 15px;
+                height: 15px;
+            }
+
+            span {
+                overflow: hidden;
+                text-overflow: ellipsis;
+                white-space: nowrap;
+            }
+        }
+    }
+}
+
+.o_rhema_tst_desc {
+    margin: 0;
+    color: #6B6B7B;
+    font-size: 17px;
+    line-height: 1.55;
+}
+
+.o_rhema_tst_progress {
+    height: 4px;
+    border-radius: 999px;
+    background-color: rgba(0, 0, 0, .08);
+    overflow: hidden;
+
+    .o_rhema_tst_progress_bar {
+        display: block;
+        width: 0;
+        height: 100%;
+        border-radius: inherit;
+        background-color: #F39C12;
+        transition: width .2s linear;
+    }
+}
+
+.o_rhema_tst_actions {
+    gap: 12px;
+
+    .o_rhema_tst_note {
+        color: rgba(107, 107, 123, .8);
+        font-size: 14px;
+    }
+
+    .o_rhema_tst_date {
+        color: #6B6B7B;
+        font-size: 14px;
+    }
+}
+
+.o_rhema_tst_btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.2;
+    white-space: nowrap;
+    transition: background-color .2s ease, border-color .2s ease, color .2s ease;
+
+    svg {
+        flex-shrink: 0;
+    }
+
+    &:focus-visible {
+        outline: 3px solid rgba(243, 156, 18, .18);
+        outline-offset: 2px;
+    }
+}
+
+.o_rhema_tst_btn_outline {
+    border: 1px solid rgba(0, 0, 0, .15);
+    background-color: transparent;
+    color: #1A1A2E;
+
+    &:hover {
+        border-color: #F39C12;
+        background-color: rgba(243, 156, 18, .1);
+    }
+}
+
+.o_rhema_tst_btn_primary {
+    border: 1px solid #F39C12;
+    background-color: #F39C12;
+    color: #fff;
+
+    &:hover {
+        border-color: #ea580c;
+        background-color: #ea580c;
+    }
+}
+
+.o_rhema_tst_share {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-top: 24px;
+    padding: 24px;
+    background-color: #FFF5E6;
+    border: 1px solid rgba(243, 156, 18, .2);
+    border-radius: 14px;
+
+    .o_rhema_tst_share_icon {
+        flex-shrink: 0;
+        margin-top: 2px;
+        color: #F39C12;
+    }
+
+    .o_rhema_tst_share_body {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .o_rhema_tst_share_title {
+        margin: 0;
+        color: #1A1A2E;
+        font-size: 21px;
+        font-weight: 600;
+    }
+
+    .o_rhema_tst_share_text {
+        margin: 10px 0 16px;
+        color: #6B6B7B;
+        font-size: 17px;
+        line-height: 1.6;
+    }
+
+    .o_rhema_tst_share_feedback {
+        margin: 14px 0 0;
+        color: #1A1A2E;
+        font-size: 16px;
+        font-weight: 500;
+
+        &:empty {
+            display: none;
+        }
+    }
+}
+
+.o_rhema_tst_modal {
+    .o_rhema_tst_modal_content {
+        border: none;
+        border-radius: 14px;
+    }
+
+    .o_rhema_tst_modal_header {
+        align-items: flex-start;
+        gap: 16px;
+        padding: 24px 24px 0;
+        border-bottom: none;
+    }
+
+    .o_rhema_tst_modal_title {
+        margin: 0;
+        color: #1A1A2E;
+        font-size: 21px;
+        font-weight: 600;
+    }
+
+    .o_rhema_tst_modal_subtitle {
+        margin: 8px 0 0;
+        color: #6B6B7B;
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .modal-body {
+        padding: 20px 24px 24px;
+    }
+}
+
+.o_rhema_tst_field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+
+    .o_rhema_tst_label {
+        color: #1A1A2E;
+        font-size: 17px;
+        font-weight: 500;
+    }
+}
+
+.o_rhema_tst_input {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid rgba(0, 0, 0, .12);
+    border-radius: 9px;
+    background-color: #F9F9F9;
+    font-family: inherit;
+    font-size: 17px;
+    color: #1A1A2E;
+    outline: none;
+    transition: border-color .2s ease, box-shadow .2s ease;
+
+    &::placeholder {
+        color: #a6a6b3;
+    }
+
+    &:focus, &:focus-visible {
+        border-color: #F39C12;
+        box-shadow: 0 0 0 3px rgba(243, 156, 18, .18);
+    }
+}
+
+.o_rhema_tst_textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+// The file picker keeps the same frame as the text inputs, with the browser's
+// own button tinted to the brand rather than replaced by a custom control.
+.o_rhema_tst_file {
+    padding: 9px 12px;
+    cursor: pointer;
+
+    &::file-selector-button {
+        margin-right: 12px;
+        padding: 7px 14px;
+        border: 1px solid rgba(0, 0, 0, .15);
+        border-radius: 7px;
+        background-color: #fff;
+        font-family: inherit;
+        font-size: 15px;
+        color: #1A1A2E;
+        cursor: pointer;
+    }
+
+    &:hover::file-selector-button {
+        border-color: #F39C12;
+        background-color: rgba(243, 156, 18, .1);
+    }
+}
+
+.o_rhema_tst_hint {
+    margin: 0;
+    color: rgba(107, 107, 123, .85);
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+.o_rhema_tst_preview {
+    width: 100%;
+    margin-top: 4px;
+}
+
+.o_rhema_tst_form_feedback {
+    margin: 0 0 12px;
+    color: #b02a1a;
+    font-size: 16px;
+
+    &:empty {
+        display: none;
+    }
+}
+
+.o_rhema_tst_form_actions {
+    gap: 12px;
+}
+
+@media (max-width: 767.98px) {
+    .o_rhema_tst_banner {
+        border-radius: 14px;
+
+        .o_rhema_tst_banner_body {
+            padding: 22px;
+        }
+
+        .o_rhema_tst_banner_title {
+            font-size: 24px;
+        }
+
+        .o_rhema_tst_banner_subtitle {
+            font-size: 17px;
+        }
+    }
+
+    .o_rhema_tst_share {
+        flex-direction: column;
+
+        .o_rhema_tst_share_body .o_rhema_tst_btn {
+            width: 100%;
+            justify-content: center;
+        }
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .o_rhema_tst_card,
+    .o_rhema_tst_btn,
+    .o_rhema_tst_input,
+    .o_rhema_tst_progress .o_rhema_tst_progress_bar {
+        transition: none;
+    }
+
+    .o_rhema_tst_card:hover {
+        transform: none;
+    }
+}

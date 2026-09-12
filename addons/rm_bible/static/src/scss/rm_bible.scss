@@ -1,0 +1,299 @@
+// Rhema Madagasikara - Bible reader page
+// Colors follow the palette documented in .claude/CLAUDE.md
+
+.o_rhema_bible_banner {
+    border-radius: 18px;
+
+    .o_rhema_bible_banner_bg {
+        object-fit: cover;
+    }
+
+    .o_rhema_bible_banner_overlay {
+        background: linear-gradient(90deg, rgba(26, 26, 46, .8), rgba(243, 156, 18, .6));
+    }
+
+    .o_rhema_bible_banner_body {
+        gap: 16px;
+        padding: 32px;
+    }
+
+    .o_rhema_bible_banner_icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        width: 64px;
+        height: 64px;
+        border-radius: 12px;
+        background-color: rgba(255, 255, 255, .2);
+        backdrop-filter: blur(4px);
+        color: #fff;
+    }
+
+    .o_rhema_bible_banner_title {
+        margin: 0;
+        color: #fff;
+        font-size: 30px;
+        font-weight: 600;
+    }
+
+    .o_rhema_bible_banner_subtitle {
+        margin: 4px 0 0;
+        color: rgba(255, 255, 255, .9);
+        font-size: 18px;
+    }
+}
+
+// Both columns run to the same height: the reader sets it and the navigation
+// card follows, with its fields staying at the top. The design mock-up let the
+// navigation card hug its content instead.
+.o_rhema_bible_card {
+    height: 100%;
+    padding: 24px;
+    background-color: #fff;
+    border: 1px solid rgba(0, 0, 0, .08);
+    border-radius: 14px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .05);
+
+    .o_rhema_bible_card_title {
+        margin: 0 0 16px;
+        font-size: 21px;
+        font-weight: 600;
+        color: #1A1A2E;
+    }
+
+    // Which Bible the visitor is reading: the version follows the page
+    // language, so it is stated rather than chosen.
+    .o_rhema_bible_version_name {
+        margin-left: 10px;
+        color: #6B6B7B;
+        font-size: 15px;
+        font-weight: 400;
+    }
+}
+
+.o_rhema_bible_nav {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+
+    .o_rhema_bible_card_title {
+        margin-bottom: 0;
+    }
+}
+
+.o_rhema_bible_field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 0;
+
+    .o_rhema_bible_label {
+        font-size: 17px;
+        font-weight: 500;
+        color: #1A1A2E;
+    }
+}
+
+.o_rhema_bible_select,
+.o_rhema_bible_input {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid rgba(0, 0, 0, .12);
+    border-radius: 9px;
+    background-color: #F9F9F9;
+    font-size: 17px;
+    font-family: inherit;
+    color: #1A1A2E;
+    outline: none;
+    transition: border-color .2s ease, box-shadow .2s ease;
+
+    &:focus, &:focus-visible {
+        border-color: #F39C12;
+        box-shadow: 0 0 0 3px rgba(243, 156, 18, .18);
+    }
+}
+
+.o_rhema_bible_select {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    text-align: start;
+
+    svg {
+        flex-shrink: 0;
+        opacity: .6;
+    }
+
+    .o_rhema_bible_select_value {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+
+        // Placeholder for the moment before the reader has loaded the books.
+        // In CSS rather than in the markup so it stays out of the .po files.
+        &:empty::before {
+            content: "\2014";
+            color: #6B6B7B;
+        }
+    }
+}
+
+.o_rhema_bible_search {
+    .o_rhema_bible_search_icon {
+        position: absolute;
+        left: 13px;
+        top: 50%;
+        transform: translateY(-50%);
+        color: #6B6B7B;
+        pointer-events: none;
+    }
+
+    .o_rhema_bible_input {
+        padding-left: 38px;
+
+        &::placeholder {
+            color: #a6a6b3;
+        }
+    }
+}
+
+.o_rhema_bible_menu.dropdown-menu {
+    width: 100%;
+    max-height: 300px;
+    overflow: auto;
+    margin-top: 6px;
+    padding: 6px;
+    border: 1px solid rgba(0, 0, 0, .12);
+    border-radius: 10px;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, .15);
+
+    .o_rhema_bible_menu_heading {
+        padding: 10px 8px 6px;
+        color: #6B6B7B;
+        font-size: 14px;
+
+        &:first-child {
+            padding-top: 6px;
+        }
+    }
+
+    .o_rhema_bible_option {
+        display: block;
+        width: 100%;
+        padding: 9px 12px;
+        border: none;
+        border-radius: 7px;
+        background-color: transparent;
+        font-size: 17px;
+        text-align: start;
+        color: #1A1A2E;
+
+        &:hover, &:focus-visible {
+            background-color: rgba(243, 156, 18, .1);
+        }
+    }
+}
+
+.o_rhema_bible_verses {
+    height: 480px;
+    overflow: auto;
+    padding-right: 8px;
+
+    .o_rhema_bible_verse_list {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .o_rhema_bible_verse {
+        display: flex;
+        gap: 12px;
+        padding: 11px;
+        border-radius: 10px;
+        transition: background-color .15s ease;
+
+        &:hover {
+            background-color: rgba(243, 156, 18, .05);
+        }
+    }
+
+    // The verse the navigation panel currently points at.
+    .o_rhema_bible_verse.o_rhema_bible_verse_active,
+    .o_rhema_bible_verse.o_rhema_bible_verse_active:hover {
+        background-color: rgba(243, 156, 18, .12);
+        box-shadow: inset 3px 0 0 #F39C12;
+    }
+
+    .o_rhema_bible_verse_number {
+        flex-shrink: 0;
+        color: #F39C12;
+        font-size: 17px;
+        font-weight: 600;
+    }
+
+    .o_rhema_bible_verse_text {
+        margin: 0;
+        color: #1A1A2E;
+        font-size: 17px;
+        line-height: 1.65;
+    }
+
+    .o_rhema_bible_result {
+        cursor: pointer;
+
+        &:focus-visible {
+            outline: 3px solid rgba(243, 156, 18, .18);
+            outline-offset: 2px;
+        }
+    }
+
+    .o_rhema_bible_empty {
+        gap: 12px;
+        padding: 48px 16px;
+        color: rgba(107, 107, 123, .3);
+
+        .o_rhema_bible_empty_line {
+            margin: 0;
+            color: #6B6B7B;
+            font-size: 17px;
+        }
+
+        .o_rhema_bible_empty_hint {
+            margin: 0;
+            color: rgba(107, 107, 123, .7);
+            font-size: 15px;
+        }
+    }
+}
+
+@media (max-width: 767.98px) {
+    .o_rhema_bible_banner {
+        border-radius: 14px;
+
+        .o_rhema_bible_banner_body {
+            padding: 22px;
+        }
+
+        .o_rhema_bible_banner_title {
+            font-size: 24px;
+        }
+
+        .o_rhema_bible_banner_subtitle {
+            font-size: 17px;
+        }
+    }
+
+    .o_rhema_bible_verses {
+        height: 380px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .o_rhema_bible_verses .o_rhema_bible_verse,
+    .o_rhema_bible_select,
+    .o_rhema_bible_input {
+        transition: none;
+    }
+}

@@ -1,0 +1,706 @@
+// Rhema Madagasikara - Radio page and the bar that follows the listener
+// Colors follow the palette documented in .claude/CLAUDE.md
+
+@keyframes o_rhema_radio_spin {
+    to { transform: rotate(360deg); }
+}
+
+@keyframes o_rhema_radio_eq {
+    0%, 100% { height: 10px; }
+    50% { height: 30px; }
+}
+
+.o_rhema_radio_banner {
+    border-radius: 18px;
+
+    .o_rhema_radio_banner_bg {
+        object-fit: cover;
+    }
+
+    .o_rhema_radio_banner_overlay {
+        background: linear-gradient(90deg, rgba(26, 26, 46, .85), rgba(243, 156, 18, .7));
+    }
+
+    .o_rhema_radio_banner_body {
+        gap: 16px;
+        padding: 32px;
+    }
+
+    .o_rhema_radio_banner_icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        width: 64px;
+        height: 64px;
+        border-radius: 12px;
+        background-color: rgba(255, 255, 255, .2);
+        backdrop-filter: blur(4px);
+        color: #fff;
+    }
+
+    .o_rhema_radio_banner_title {
+        margin: 0;
+        color: #fff;
+        font-size: 30px;
+        font-weight: 600;
+    }
+
+    .o_rhema_radio_banner_subtitle {
+        margin: 4px 0 0;
+        color: rgba(255, 255, 255, .9);
+        font-size: 18px;
+    }
+}
+
+.o_rhema_radio_card {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    height: 100%;
+    padding: 24px;
+    background-color: #fff;
+    border: 1px solid rgba(0, 0, 0, .08);
+    border-radius: 14px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .05);
+
+    .o_rhema_radio_card_title {
+        margin: 0;
+        color: #1A1A2E;
+        font-size: 21px;
+        font-weight: 600;
+    }
+}
+
+//------------------------------------------------------------------------------
+// Live broadcast
+//------------------------------------------------------------------------------
+
+.o_rhema_radio_art {
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #F39C12, #f59e0b 50%, #ea580c);
+    color: #fff;
+
+    .o_rhema_radio_art_bg {
+        object-fit: cover;
+        opacity: .4;
+    }
+
+    .o_rhema_radio_art_overlay {
+        background: linear-gradient(0deg, rgba(243, 156, 18, .8), transparent);
+    }
+
+    .o_rhema_radio_art_body {
+        gap: 14px;
+        padding: 16px;
+    }
+
+    .o_rhema_radio_art_label {
+        font-size: 19px;
+        font-weight: 600;
+    }
+
+    .o_rhema_radio_art_program {
+        font-size: 17px;
+        color: rgba(255, 255, 255, .9);
+    }
+
+    // Only turns while sound is actually coming out, so the page never suggests
+    // a stream is running when it is not.
+    &.o_rhema_radio_art_live .o_rhema_radio_art_icon {
+        animation: o_rhema_radio_spin 3s linear infinite;
+    }
+}
+
+.o_rhema_radio_eq {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 4px;
+    height: 30px;
+
+    .o_rhema_radio_eq_bar {
+        width: 4px;
+        height: 10px;
+        border-radius: 999px;
+        background-color: #fff;
+        animation: o_rhema_radio_eq .8s ease-in-out infinite;
+
+        @for $i from 2 through 5 {
+            &:nth-child(#{$i}) {
+                animation-delay: ($i - 1) * .1s;
+            }
+        }
+    }
+}
+
+.o_rhema_radio_controls {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.o_rhema_radio_offline {
+    padding: 16px;
+    border-radius: 12px;
+    background-color: #FFF5E6;
+    border: 1px solid rgba(243, 156, 18, .2);
+    color: #6B6B7B;
+    font-size: 16px;
+    text-align: center;
+}
+
+.o_rhema_radio_share {
+    gap: 10px;
+
+    .o_rhema_radio_share_label {
+        color: #6B6B7B;
+        font-size: 15px;
+    }
+
+    .o_rhema_radio_btn {
+        padding: 7px 14px;
+        font-size: 15px;
+
+        &:hover {
+            background-color: #FFECD1;
+        }
+    }
+}
+
+.o_rhema_radio_volume {
+    gap: 14px;
+    color: #6B6B7B;
+
+    .o_rhema_radio_volume_value {
+        width: 44px;
+        text-align: right;
+        font-size: 17px;
+    }
+}
+
+.o_rhema_radio_volume_range,
+.o_rhema_radio_bar_range {
+    height: 4px;
+    padding: 0;
+    border-radius: 999px;
+    background-color: rgba(0, 0, 0, .12);
+    appearance: none;
+    cursor: pointer;
+
+    &:focus-visible {
+        outline: 3px solid rgba(243, 156, 18, .18);
+        outline-offset: 4px;
+    }
+
+    // The thumb has to be declared once per engine: a selector list containing
+    // a rule either browser does not know is dropped whole.
+    &::-webkit-slider-thumb {
+        width: 16px;
+        height: 16px;
+        border: none;
+        border-radius: 50%;
+        background-color: #F39C12;
+        appearance: none;
+        cursor: pointer;
+    }
+
+    &::-moz-range-thumb {
+        width: 16px;
+        height: 16px;
+        border: none;
+        border-radius: 50%;
+        background-color: #F39C12;
+        cursor: pointer;
+    }
+}
+
+.o_rhema_radio_info {
+    gap: 12px;
+    padding: 16px;
+    background-color: #FFF5E6;
+    border: 1px solid rgba(243, 156, 18, .2);
+    border-radius: 12px;
+
+    .o_rhema_radio_info_icon {
+        margin-top: 3px;
+        color: #F39C12;
+    }
+
+    .o_rhema_radio_info_title {
+        margin: 0;
+        color: #1A1A2E;
+        font-size: 17px;
+        font-weight: 600;
+    }
+
+    .o_rhema_radio_info_text {
+        margin: 4px 0 0;
+        color: #6B6B7B;
+        font-size: 15px;
+        line-height: 1.55;
+
+        &:empty {
+            display: none;
+        }
+    }
+}
+
+//------------------------------------------------------------------------------
+// Today's schedule
+//------------------------------------------------------------------------------
+
+.o_rhema_radio_sched_head {
+    gap: 8px;
+    color: #6B6B7B;
+}
+
+.o_rhema_radio_sched {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+// Side by side, the schedule matches the live card rather than setting the
+// height itself: the card is taken out of the flow, so the row is only ever as
+// tall as the broadcast beside it and a long day scrolls within that.
+// min-height on the list is what lets it shrink at all -- a flex item defaults
+// to min-content, which is the whole list and would overflow instead.
+@media (min-width: 992px) {
+    .o_rhema_radio_sched_col {
+        position: relative;
+
+        > .o_rhema_radio_card {
+            position: absolute;
+            inset: 0;
+        }
+    }
+
+    .o_rhema_radio_sched {
+        flex: 1 1 auto;
+        min-height: 0;
+        overflow-y: auto;
+        // Room for the bleed the on-air row takes with its negative margins.
+        // Without it that row is wider than the box, and asking for a vertical
+        // scrollbar turns the horizontal one on too: overflow-x computes to
+        // auto as soon as overflow-y stops being visible.
+        padding: 0 12px;
+        margin: 0 -12px;
+        scrollbar-width: thin;
+        scrollbar-color: rgba(243, 156, 18, .5) transparent;
+
+        &::-webkit-scrollbar {
+            width: 6px;
+        }
+
+        &::-webkit-scrollbar-thumb {
+            border-radius: 999px;
+            background-color: rgba(243, 156, 18, .5);
+        }
+
+        &::-webkit-scrollbar-track {
+            background-color: transparent;
+        }
+    }
+}
+
+.o_rhema_radio_slot {
+    // A programme or presenter named in one long word wraps rather than pushing
+    // the panel sideways.
+    overflow-wrap: anywhere;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #eef0f3;
+
+    &:last-child {
+        padding-bottom: 0;
+        border-bottom: none;
+    }
+
+    .o_rhema_radio_slot_time {
+        color: #F39C12;
+        font-size: 17px;
+        font-weight: 500;
+    }
+
+    .o_rhema_radio_slot_program {
+        color: #1A1A2E;
+        font-size: 17px;
+    }
+
+    .o_rhema_radio_slot_host {
+        color: #6B6B7B;
+        font-size: 15px;
+    }
+
+    // The slot on air is marked out for anyone scanning the list rather than
+    // reading it, which on a phone is most people.
+    &.o_rhema_radio_slot_live {
+        margin: 0 -12px;
+        padding: 8px 12px 12px;
+        border-radius: 10px;
+        background-color: #FFF5E6;
+
+        .o_rhema_radio_slot_program {
+            font-weight: 600;
+        }
+    }
+}
+
+.o_rhema_radio_placeholder {
+    margin: 0;
+    color: #6B6B7B;
+    font-size: 16px;
+}
+
+//------------------------------------------------------------------------------
+// About and song request
+//------------------------------------------------------------------------------
+
+.o_rhema_radio_box {
+    gap: 14px;
+    padding: 24px;
+    border: 1px solid rgba(243, 156, 18, .3);
+    border-radius: 14px;
+
+    .o_rhema_radio_box_icon {
+        margin-top: 3px;
+        color: #F39C12;
+    }
+
+    .o_rhema_radio_box_title {
+        margin: 0;
+        color: #1A1A2E;
+        font-size: 19px;
+        font-weight: 600;
+    }
+
+    .o_rhema_radio_box_text {
+        margin: 8px 0 0;
+        color: #6B6B7B;
+        font-size: 17px;
+        line-height: 1.55;
+    }
+
+    .o_rhema_radio_btn {
+        margin-top: 14px;
+    }
+
+    .o_rhema_radio_request_feedback {
+        margin: 14px 0 0;
+        color: #1A1A2E;
+        font-size: 16px;
+        font-weight: 500;
+
+        &:empty {
+            display: none;
+        }
+    }
+}
+
+.o_rhema_radio_box_about {
+    background-color: #FFF5E6;
+}
+
+.o_rhema_radio_box_request {
+    background-color: #FFECD1;
+
+    .o_rhema_radio_btn_outline {
+        background-color: #fff;
+    }
+}
+
+//------------------------------------------------------------------------------
+// Buttons, modal and form
+//------------------------------------------------------------------------------
+
+.o_rhema_radio_btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.2;
+    white-space: nowrap;
+    text-decoration: none;
+    transition: background-color .2s ease, border-color .2s ease, color .2s ease;
+
+    svg {
+        flex-shrink: 0;
+    }
+
+    &:focus-visible {
+        outline: 3px solid rgba(243, 156, 18, .18);
+        outline-offset: 2px;
+    }
+
+    &:disabled {
+        opacity: .6;
+        cursor: not-allowed;
+    }
+}
+
+.o_rhema_radio_btn_outline {
+    border: 1px solid rgba(0, 0, 0, .15);
+    background-color: transparent;
+    color: #1A1A2E;
+
+    &:hover {
+        border-color: #F39C12;
+        background-color: rgba(243, 156, 18, .1);
+        color: #1A1A2E;
+    }
+}
+
+.o_rhema_radio_btn_primary {
+    border: 1px solid #F39C12;
+    background-color: #F39C12;
+    color: #fff;
+    padding: 13px 30px;
+    font-size: 18px;
+
+    &:hover {
+        border-color: #ea580c;
+        background-color: #ea580c;
+        color: #fff;
+    }
+}
+
+.o_rhema_radio_modal {
+    .o_rhema_radio_modal_content {
+        border: none;
+        border-radius: 14px;
+    }
+
+    .o_rhema_radio_modal_header {
+        align-items: flex-start;
+        gap: 16px;
+        padding: 24px 24px 0;
+        border-bottom: none;
+    }
+
+    .o_rhema_radio_modal_title {
+        margin: 0;
+        color: #1A1A2E;
+        font-size: 21px;
+        font-weight: 600;
+    }
+
+    .o_rhema_radio_modal_subtitle {
+        margin: 8px 0 0;
+        color: #6B6B7B;
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .modal-body {
+        padding: 20px 24px 24px;
+    }
+}
+
+.o_rhema_radio_field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+
+    .o_rhema_radio_label {
+        color: #1A1A2E;
+        font-size: 17px;
+        font-weight: 500;
+    }
+}
+
+.o_rhema_radio_input {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid rgba(0, 0, 0, .12);
+    border-radius: 9px;
+    background-color: #F9F9F9;
+    font-family: inherit;
+    font-size: 17px;
+    color: #1A1A2E;
+    outline: none;
+    transition: border-color .2s ease, box-shadow .2s ease;
+
+    &::placeholder {
+        color: #a6a6b3;
+    }
+
+    &:focus, &:focus-visible {
+        border-color: #F39C12;
+        box-shadow: 0 0 0 3px rgba(243, 156, 18, .18);
+    }
+}
+
+.o_rhema_radio_textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.o_rhema_radio_form_feedback {
+    margin: 0 0 12px;
+    color: #b02a1a;
+    font-size: 16px;
+
+    &:empty {
+        display: none;
+    }
+}
+
+.o_rhema_radio_form_actions {
+    gap: 12px;
+}
+
+//------------------------------------------------------------------------------
+// The bar that follows the listener
+//------------------------------------------------------------------------------
+
+.o_rhema_radio_bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    z-index: 1030;
+    width: 100%;
+    background-color: #1A1A2E;
+    color: #fff;
+    box-shadow: 0 -6px 20px -8px rgba(0, 0, 0, .45);
+
+    .o_rhema_radio_bar_inner {
+        gap: 14px;
+        padding-top: 10px;
+        padding-bottom: 10px;
+    }
+
+    .o_rhema_radio_bar_toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 38px;
+        height: 38px;
+        padding: 0;
+        border: none;
+        border-radius: 50%;
+        background-color: #F39C12;
+        color: #fff;
+        cursor: pointer;
+        transition: background-color .2s ease;
+
+        &:hover {
+            background-color: #ea580c;
+        }
+    }
+
+    .o_rhema_radio_bar_body {
+        min-width: 0;
+    }
+
+    .o_rhema_radio_bar_station {
+        font-size: 16px;
+        font-weight: 500;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .o_rhema_radio_bar_status {
+        color: #9ca3af;
+        font-size: 14px;
+    }
+
+    .o_rhema_radio_bar_volume {
+        gap: 8px;
+        color: #9ca3af;
+    }
+
+    .o_rhema_radio_bar_range {
+        width: 110px;
+        background-color: rgba(255, 255, 255, .25);
+    }
+
+    .o_rhema_radio_bar_link {
+        color: #F39C12;
+        font-size: 15px;
+        font-weight: 500;
+        text-decoration: none;
+
+        &:hover {
+            color: #f59e0b;
+            text-decoration: underline;
+        }
+    }
+
+    .o_rhema_radio_bar_close {
+        display: inline-flex;
+        padding: 6px;
+        border: none;
+        border-radius: 8px;
+        background-color: transparent;
+        color: #9ca3af;
+        cursor: pointer;
+
+        &:hover {
+            background-color: rgba(255, 255, 255, .1);
+            color: #fff;
+        }
+    }
+
+    .o_rhema_radio_bar_toggle:focus-visible,
+    .o_rhema_radio_bar_close:focus-visible,
+    .o_rhema_radio_bar_link:focus-visible {
+        outline: 3px solid rgba(243, 156, 18, .35);
+        outline-offset: 2px;
+    }
+}
+
+//------------------------------------------------------------------------------
+// Small screens
+//------------------------------------------------------------------------------
+
+@media (max-width: 767.98px) {
+    .o_rhema_radio_banner {
+        border-radius: 14px;
+
+        .o_rhema_radio_banner_body {
+            padding: 22px;
+        }
+
+        .o_rhema_radio_banner_title {
+            font-size: 24px;
+        }
+
+        .o_rhema_radio_banner_subtitle {
+            font-size: 17px;
+        }
+    }
+
+    .o_rhema_radio_box .o_rhema_radio_btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .o_rhema_radio_btn_primary {
+        padding: 12px 24px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .o_rhema_radio_art.o_rhema_radio_art_live .o_rhema_radio_art_icon,
+    .o_rhema_radio_eq .o_rhema_radio_eq_bar {
+        animation: none;
+    }
+
+    .o_rhema_radio_eq .o_rhema_radio_eq_bar {
+        height: 20px;
+    }
+
+    .o_rhema_radio_btn,
+    .o_rhema_radio_input,
+    .o_rhema_radio_bar_toggle {
+        transition: none;
+    }
+}

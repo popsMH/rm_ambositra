@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<data noupdate="1">
+
+    <record id="module_category_rm_radio" model="ir.module.category">
+        <field name="name">Radio</field>
+        <field name="description">The web radio: its schedule and the song requests visitors send.</field>
+        <field name="sequence">81</field>
+    </record>
+
+    <record id="group_rm_radio_reviewer" model="res.groups">
+        <field name="name">Reviewer</field>
+        <field name="category_id" ref="module_category_rm_radio"/>
+        <field name="comment">Reads the song requests sent from the website, accepts or turns them down, and keeps the schedule up to date.</field>
+    </record>
+
+    <record id="group_rm_radio_manager" model="res.groups">
+        <field name="name">Manager</field>
+        <field name="category_id" ref="module_category_rm_radio"/>
+        <field name="implied_ids" eval="[(4, ref('group_rm_radio_reviewer'))]"/>
+        <field name="comment">Everything a reviewer does, and sets the stream address and the social links.</field>
+    </record>
+
+    <!-- Whoever installs the module is the first reviewer, otherwise the
+         request activities would have nobody to go to. -->
+    <record id="base.user_admin" model="res.users">
+        <field name="groups_id" eval="[(4, ref('group_rm_radio_manager'))]"/>
+    </record>
+
+</data>
+
+</odoo>

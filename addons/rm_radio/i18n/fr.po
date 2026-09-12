@@ -1,0 +1,933 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* rm_radio
+#
+msgid ""
+msgstr ""
+
+#. module: rm_radio
+#. odoo-python
+#: code:addons/rm_radio/models/rm_radio_program.py:0
+msgid "%(name)s overlaps with %(other)s, which is already on air then."
+msgstr ""
+"%(name)s chevauche %(other)s, qui est déjà à l'antenne à ce "
+"moment-là."
+
+#. module: rm_radio
+#. odoo-javascript
+#. odoo-python
+#: code:addons/rm_radio/controllers/main.py:0
+#: code:addons/rm_radio/static/src/js/float_time_picker_field.js:0
+msgid "%(time12)s %(period)s"
+msgstr "%(time24)s"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "<span class=\"o_rhema_radio_share_label\">Share:</span>"
+msgstr "<span class=\"o_rhema_radio_share_label\">Partager :</span>"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_form
+msgid ""
+"<span class=\"o_stat_text\">Radio</span>\n"
+"                            <span class=\"o_stat_text\">Page</span>"
+msgstr ""
+"<span class=\"o_stat_text\">Page</span>\n"
+"                            <span class=\"o_stat_text\">radio</span>"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "<span>Facebook</span>"
+msgstr "<span>Facebook</span>"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "<span>YouTube</span>"
+msgstr "<span>YouTube</span>"
+
+#. module: rm_radio
+#: model:ir.model.constraint,message:rm_radio.constraint_rm_radio_program_times_differ
+msgid "A program cannot start and end at the same time."
+msgstr "Une émission ne peut pas commencer et se terminer à la même heure."
+
+#. module: rm_radio
+#. odoo-javascript
+#. odoo-python
+#: code:addons/rm_radio/controllers/main.py:0
+#: code:addons/rm_radio/static/src/js/float_time_picker_field.js:0
+msgid "AM"
+msgstr "AM"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "About Our Radio"
+msgstr "À propos de notre radio"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_form
+msgid "Accept"
+msgstr "Accepter"
+
+#. module: rm_radio
+#: model:ir.model.fields.selection,name:rm_radio.selection__rm_radio_song_request__state__accepted
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_search
+msgid "Accepted"
+msgstr "Acceptée"
+
+#. module: rm_radio
+#. odoo-python
+#: code:addons/rm_radio/models/rm_radio_song_request.py:0
+msgid "Accepted and passed on to the presenters."
+msgstr "Acceptée et transmise aux animateurs."
+
+#. module: rm_radio
+#: model_terms:ir.actions.act_window,help:rm_radio.action_rm_radio_program
+msgid "Add a program"
+msgstr "Ajouter une émission"
+
+#. module: rm_radio
+#: model:ir.model.fields,help:rm_radio.field_res_config_settings__rm_radio_stream_url
+msgid ""
+"Address of the live audio stream the player opens. The page shows no "
+"player until this is filled in."
+msgstr ""
+"Adresse du flux audio en direct qu'ouvre le lecteur. La page "
+"n'affiche aucun lecteur tant que ce champ est vide."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid ""
+"Address the player opens. The radio page shows no player until this "
+"is filled in."
+msgstr ""
+"Adresse qu'ouvre le lecteur. La page radio n'affiche aucun lecteur "
+"tant que ce champ est vide."
+
+#. module: rm_radio
+#: model:ir.actions.act_window,name:rm_radio.action_rm_radio_song_request
+#: model:ir.ui.menu,name:rm_radio.menu_rm_radio_request_all
+msgid "All Requests"
+msgstr "Toutes les demandes"
+
+#. module: rm_radio
+#: model:ir.model.fields,help:rm_radio.field_rm_radio_program__end_time
+msgid ""
+"An end earlier than the start means the program runs past midnight, "
+"so a night slot needs no splitting in two."
+msgstr ""
+"Une fin antérieure au début signifie que l'émission se poursuit "
+"après minuit, ce qui évite de couper un créneau de nuit en deux."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_program_search
+msgid "Archived"
+msgstr "Archivées"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_search
+msgid "Artist"
+msgstr "Artiste"
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_rm_radio_song_request__artist
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Artist / Band"
+msgstr "Artiste / Groupe"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid ""
+"Broadcasting our church radio 24/7 with worship music, sermons, "
+"Bible teaching, and testimonies. Listen anytime, anywhere."
+msgstr ""
+"Diffusion de notre radio d'église 24h/24 avec chants de louange, "
+"prédications, enseignement biblique et témoignages. Écoutez à tout "
+"moment, partout."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_bar.js:0
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Church Radio"
+msgstr "Radio de l'Église"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.radio_bar
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Close"
+msgstr "Fermer"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_bar.js:0
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+msgid "Connecting…"
+msgstr "Connexion…"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Current Program"
+msgstr "Programme actuel"
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_rm_radio_program__weekday
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_program_search
+msgid "Day"
+msgstr "Jour"
+
+#. module: rm_radio
+#: model:ir.model.fields,help:rm_radio.field_rm_radio_program__weekday
+msgid ""
+"Day the program is on. A program set to every day is part of every "
+"schedule; one set to a weekday only shows on that day."
+msgstr ""
+"Jour de diffusion de l'émission. Une émission réglée sur tous les "
+"jours figure dans chaque grille ; réglée sur un jour de la semaine, "
+"elle n'apparaît que ce jour-là."
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_rm_radio_program__end_time
+msgid "End"
+msgstr "Fin"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_program_search
+msgid "Every Day"
+msgstr "Tous les jours"
+
+#. module: rm_radio
+#: model:ir.model.fields.selection,name:rm_radio.selection__rm_radio_program__weekday__all
+msgid "Every day"
+msgstr "Tous les jours"
+
+#. module: rm_radio
+#: model_terms:ir.actions.act_window,help:rm_radio.action_rm_radio_song_request
+msgid ""
+"Every song visitors ask for is kept here, whether it was accepted or "
+"not."
+msgstr ""
+"Toutes les chansons demandées par les visiteurs sont conservées ici, "
+"qu'elles aient été acceptées ou non."
+
+#. module: rm_radio
+#: model:res.groups,comment:rm_radio.group_rm_radio_manager
+msgid ""
+"Everything a reviewer does, and sets the stream address and the "
+"social links."
+msgstr ""
+"Tout ce que fait un relecteur, plus le réglage de l'adresse du flux "
+"et des liens sociaux."
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_res_config_settings__rm_radio_facebook_url
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid "Facebook Page"
+msgstr "Page Facebook"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid ""
+"Fill out the form below to request a worship song. Our team will "
+"review it and add it to the program."
+msgstr ""
+"Remplissez le formulaire ci-dessous pour demander un chant de "
+"louange. Notre équipe l'examinera et l'ajoutera au programme."
+
+#. module: rm_radio
+#: model:ir.model.fields.selection,name:rm_radio.selection__rm_radio_program__weekday__4
+msgid "Friday"
+msgstr "Vendredi"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid "General"
+msgstr "Général"
+
+#. module: rm_radio
+#: model_terms:ir.actions.act_window,help:rm_radio.action_rm_radio_program
+msgid ""
+"Give it a name, a host and the hours it runs. What is on air right now is\n"
+"           read from here, and so is the schedule the radio page shows."
+msgstr ""
+"Donnez-lui un nom, un animateur et ses horaires. C'est d'ici que sont lus\n"
+"           l'émission actuellement à l'antenne et la grille affichée sur la page radio."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid ""
+"Have a favorite worship song? Send us your request and we'll add it "
+"to the program."
+msgstr ""
+"Vous avez un chant de louange préféré ? Envoyez-nous votre demande "
+"et nous l'ajouterons au programme."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_form
+msgid "Hillsong"
+msgstr "Hillsong"
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_rm_radio_program__host
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_program_search
+msgid "Host"
+msgstr "Animateur"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/xml/float_time_picker.xml:0
+msgid "Hour"
+msgstr "Heure"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_form
+msgid "How Great Is Our God"
+msgstr "How Great Is Our God"
+
+#. module: rm_radio
+#: model:ir.ui.view,website_meta_description:rm_radio.radio_page_ir_ui_view
+msgid ""
+"Listen to the Rhema Madagascar church radio live: worship, sermons "
+"and Bible teaching around the clock."
+msgstr ""
+"Écoutez en direct la radio de l'église Rhema Madagascar : louange, "
+"prédications et enseignement biblique à toute heure."
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_bar.js:0
+msgid "Live"
+msgstr "En direct"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Live Broadcast"
+msgstr "Diffusion en direct"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid "Live Stream"
+msgstr "Flux en direct"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Loading the schedule…"
+msgstr "Chargement du programme…"
+
+#. module: rm_radio
+#: model:res.groups,name:rm_radio.group_rm_radio_manager
+msgid "Manager"
+msgstr "Responsable"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Message (optional)"
+msgstr "Message (facultatif)"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_form
+msgid "Message from the Visitor"
+msgstr "Message du visiteur"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/xml/float_time_picker.xml:0
+msgid "Minute"
+msgstr "Minute"
+
+#. module: rm_radio
+#: model:ir.model.fields.selection,name:rm_radio.selection__rm_radio_program__weekday__0
+msgid "Monday"
+msgstr "Lundi"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_program_form
+msgid "Morning Worship Service"
+msgstr "Culte du matin"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/xml/float_time_picker.xml:0
+msgid "Morning or afternoon"
+msgstr "Matin ou après-midi"
+
+#. module: rm_radio
+#: model:ir.model.fields.selection,name:rm_radio.selection__rm_radio_song_request__state__new
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_search
+msgid "New"
+msgstr "Nouvelle"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+msgid "No program is scheduled for today."
+msgstr "Aucune émission n'est programmée aujourd'hui."
+
+#. module: rm_radio
+#: model_terms:ir.actions.act_window,help:rm_radio.action_rm_radio_song_request
+msgid "No request yet"
+msgstr "Aucune demande pour l'instant"
+
+#. module: rm_radio
+#: model_terms:ir.actions.act_window,help:rm_radio.action_rm_radio_song_request_review
+msgid "Nothing waiting for review"
+msgstr "Rien en attente de relecture"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Off air right now"
+msgstr "Hors antenne pour le moment"
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_rm_radio_program__is_live
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_program_form
+msgid "On Air"
+msgstr "À l'antenne"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "On Air Now"
+msgstr "À l'antenne"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+msgid "On air now on the church radio."
+msgstr "À l'antenne en ce moment sur la radio de l'église."
+
+#. module: rm_radio
+#. odoo-javascript
+#. odoo-python
+#: code:addons/rm_radio/controllers/main.py:0
+#: code:addons/rm_radio/static/src/js/float_time_picker_field.js:0
+msgid "PM"
+msgstr "PM"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_program_form
+msgid "Pasteur Naivoson"
+msgstr "Pasteur Naivoson"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_bar.js:0
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Pause"
+msgstr "Pause"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_bar.js:0
+msgid "Paused"
+msgstr "En pause"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_bar.js:0
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+#: model_terms:ir.ui.view,arch_db:rm_radio.radio_bar
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Play"
+msgstr "Lecture"
+
+#. module: rm_radio
+#. odoo-python
+#: code:addons/rm_radio/controllers/main.py:0
+msgid "Please tell us which song you would like to hear."
+msgstr "Indiquez-nous le chant que vous aimeriez entendre."
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+msgid "Presented by %s."
+msgstr "Présenté par %s."
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_rm_radio_program__name
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_program_form
+msgid "Program"
+msgstr "Émission"
+
+#. module: rm_radio
+#: model:ir.actions.act_window,name:rm_radio.action_rm_radio_program
+#: model:ir.ui.menu,name:rm_radio.menu_rm_radio_program
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_program_list
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_program_search
+msgid "Programs"
+msgstr "Émissions"
+
+#. module: rm_radio
+#: model:ir.module.category,name:rm_radio.module_category_rm_radio
+#: model:ir.ui.menu,name:rm_radio.menu_rm_radio_root
+#: model_terms:ir.ui.view,arch_db:rm_radio.radio_bar
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+#: model_terms:ir.ui.view,arch_db:rm_radio.snippets
+msgid "Radio"
+msgstr "Radio"
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_res_config_settings__rm_radio_station_name
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid "Radio Name"
+msgstr "Nom de la radio"
+
+#. module: rm_radio
+#: model:ir.model,name:rm_radio.model_rm_radio_program
+msgid "Radio Program"
+msgstr "Émission de radio"
+
+#. module: rm_radio
+#: model:ir.model,name:rm_radio.model_rm_radio_song_request
+msgid "Radio Song Request"
+msgstr "Demande de chanson"
+
+#. module: rm_radio
+#: model:res.groups,comment:rm_radio.group_rm_radio_reviewer
+msgid ""
+"Reads the song requests sent from the website, accepts or turns them "
+"down, and keeps the schedule up to date."
+msgstr ""
+"Lit les demandes de chansons envoyées depuis le site, les accepte ou "
+"les refuse, et tient la grille à jour."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_form
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_list
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_search
+msgid "Received"
+msgstr "Reçue le"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_form
+msgid "Reject"
+msgstr "Refuser"
+
+#. module: rm_radio
+#: model:ir.model.fields.selection,name:rm_radio.selection__rm_radio_song_request__state__rejected
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_search
+msgid "Rejected"
+msgstr "Refusée"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Request a Song"
+msgstr "Demander une chanson"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Request a Worship Song"
+msgstr "Demander un chant de louange"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_form
+msgid "Reset to New"
+msgstr "Remettre à nouveau"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_form
+msgid "Review"
+msgstr "Relecture"
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_rm_radio_song_request__review_note
+msgid "Review Note"
+msgstr "Note de relecture"
+
+#. module: rm_radio
+#. odoo-python
+#: code:addons/rm_radio/models/rm_radio_song_request.py:0
+msgid "Review this song request sent from the website"
+msgstr "Relire cette demande de chanson envoyée depuis le site"
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_rm_radio_song_request__reviewed_by
+msgid "Reviewed by"
+msgstr "Relu par"
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_rm_radio_song_request__reviewed_on
+msgid "Reviewed on"
+msgstr "Relu le"
+
+#. module: rm_radio
+#: model:res.groups,name:rm_radio.group_rm_radio_reviewer
+msgid "Reviewer"
+msgstr "Relecteur"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid "Rhema Radio"
+msgstr "Rhema Radio"
+
+#. module: rm_radio
+#: model:ir.model.fields.selection,name:rm_radio.selection__rm_radio_program__weekday__5
+msgid "Saturday"
+msgstr "Samedi"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Send"
+msgstr "Envoyer"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Send request"
+msgstr "Envoyer la demande"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+msgid "Sending…"
+msgstr "Envoi…"
+
+#. module: rm_radio
+#: model:ir.actions.act_window,name:rm_radio.action_rm_radio_config_settings
+#: model:ir.ui.menu,name:rm_radio.menu_rm_radio_settings
+msgid "Settings"
+msgstr "Paramètres"
+
+#. module: rm_radio
+#: model:ir.model.fields,help:rm_radio.field_rm_radio_program__description
+msgid "Shown on the page while the program is on air."
+msgstr "Affiché sur la page pendant que l'émission est à l'antenne."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid "Social"
+msgstr "Réseaux sociaux"
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_rm_radio_song_request__song_title
+msgid "Song"
+msgstr "Chanson"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_form
+msgid "Song Request"
+msgstr "Demande de chanson"
+
+#. module: rm_radio
+#: model:ir.ui.menu,name:rm_radio.menu_rm_radio_requests
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_list
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_search
+msgid "Song Requests"
+msgstr "Demandes de chansons"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Song Title *"
+msgstr "Titre de la chanson *"
+
+#. module: rm_radio
+#. odoo-python
+#: code:addons/rm_radio/models/rm_radio_song_request.py:0
+msgid "Song requested from the website: %s."
+msgstr "Chanson demandée depuis le site : %s."
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_rm_radio_program__start_time
+msgid "Start"
+msgstr "Début"
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_res_config_settings__rm_radio_timezone
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid "Station Timezone"
+msgstr "Fuseau horaire de la station"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid "Stream"
+msgstr "Flux"
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_res_config_settings__rm_radio_stream_url
+msgid "Stream URL"
+msgstr "URL du flux"
+
+#. module: rm_radio
+#: model:ir.model.fields.selection,name:rm_radio.selection__rm_radio_program__weekday__6
+msgid "Sunday"
+msgstr "Dimanche"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+msgid "Thank you. Your request has been sent to the team."
+msgstr "Merci. Votre demande a été transmise à l'équipe."
+
+#. module: rm_radio
+#: model:ir.model.constraint,message:rm_radio.constraint_rm_radio_program_end_time_in_day
+msgid "The end time must be a time of day."
+msgstr "L'heure de fin doit être une heure de la journée."
+
+#. module: rm_radio
+#: model:ir.model.fields,help:rm_radio.field_rm_radio_song_request__message
+msgid ""
+"The note the visitor sent with their request. Never read on air "
+"unless the team decides to."
+msgstr ""
+"La note que le visiteur a jointe à sa demande. Jamais lue à "
+"l'antenne, sauf si l'équipe le décide."
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+msgid "The programme picks up again at the next slot on today's schedule."
+msgstr "Le programme reprend au créneau suivant de la grille du jour."
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+msgid "The schedule could not be loaded. Please try again later."
+msgstr "Le programme n'a pas pu être chargé. Veuillez réessayer plus tard."
+
+#. module: rm_radio
+#: model:ir.model.constraint,message:rm_radio.constraint_rm_radio_program_start_time_in_day
+msgid "The start time must be a time of day."
+msgstr "L'heure de début doit être une heure de la journée."
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+msgid "The stream could not be reached. Please try again in a moment."
+msgstr "Le flux n'a pas pu être atteint. Veuillez réessayer dans un instant."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "The stream is not set up yet. Please come back soon."
+msgstr "Le flux n'est pas encore configuré. Revenez bientôt."
+
+#. module: rm_radio
+#: model:ir.module.category,description:rm_radio.module_category_rm_radio
+msgid "The web radio: its schedule and the song requests visitors send."
+msgstr ""
+"La radio en ligne : sa grille et les demandes de chansons envoyées "
+"par les visiteurs."
+
+#. module: rm_radio
+#. odoo-python
+#: code:addons/rm_radio/models/rm_radio_song_request.py:0
+msgid "This request is already accepted."
+msgstr "Cette demande est déjà acceptée."
+
+#. module: rm_radio
+#. odoo-python
+#: code:addons/rm_radio/models/rm_radio_song_request.py:0
+msgid "This request is already rejected."
+msgstr "Cette demande est déjà refusée."
+
+#. module: rm_radio
+#: model:ir.model.fields.selection,name:rm_radio.selection__rm_radio_program__weekday__3
+msgid "Thursday"
+msgstr "Jeudi"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/float_time_picker_field.js:0
+msgid "Time (morning / afternoon)"
+msgstr "Heure (matin / après-midi)"
+
+#. module: rm_radio
+#: model:ir.model.fields,help:rm_radio.field_res_config_settings__rm_radio_timezone
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid ""
+"Timezone the schedule is read against, so the program on air is the "
+"one on the church's clock rather than the visitor's."
+msgstr ""
+"Fuseau horaire selon lequel la grille est lue, afin que l'émission à "
+"l'antenne soit celle de l'horloge de l'église et non de celle du "
+"visiteur."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid ""
+"Title of the radio page, and the name in the small player that "
+"follows visitors from page to page. The page keeps its own wording "
+"while this is empty."
+msgstr ""
+"Titre de la page radio, et nom affiché dans le petit lecteur qui "
+"suit les visiteurs de page en page. La page conserve son propre "
+"libellé tant que ce champ est vide."
+
+#. module: rm_radio
+#: model:ir.actions.act_window,name:rm_radio.action_rm_radio_song_request_review
+#: model:ir.ui.menu,name:rm_radio.menu_rm_radio_request_review
+msgid "To Review"
+msgstr "À relire"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Today's Schedule"
+msgstr "Programme du jour"
+
+#. module: rm_radio
+#: model:ir.model.fields.selection,name:rm_radio.selection__rm_radio_program__weekday__1
+msgid "Tuesday"
+msgstr "Mardi"
+
+#. module: rm_radio
+#. odoo-python
+#: code:addons/rm_radio/models/rm_radio_song_request.py:0
+msgid "Turned down, so it does not go on air."
+msgstr "Refusée, elle ne passera donc pas à l'antenne."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.radio_bar
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Volume"
+msgstr "Volume"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Want to add a personal note? (thanksgiving, prayer request, etc.)"
+msgstr ""
+"Souhaitez-vous ajouter une note personnelle ? (remerciement, demande "
+"de prière, etc.)"
+
+#. module: rm_radio
+#: model:ir.model.fields.selection,name:rm_radio.selection__rm_radio_program__weekday__2
+msgid "Wednesday"
+msgstr "Mercredi"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_program_form
+msgid "What the page shows while this program is on air."
+msgstr "Ce que la page affiche pendant que cette émission est à l'antenne."
+
+#. module: rm_radio
+#: model:ir.model.fields,help:rm_radio.field_res_config_settings__rm_radio_station_name
+msgid ""
+"What the station is called. Titles the radio page and names the "
+"small player that follows visitors from page to page. The page keeps "
+"its own wording while this is empty."
+msgstr ""
+"Le nom de la station. Il sert de titre à la page radio et nomme le "
+"petit lecteur qui suit les visiteurs de page en page. La page "
+"conserve son propre libellé tant que ce champ est vide."
+
+#. module: rm_radio
+#: model:ir.model.fields,help:rm_radio.field_rm_radio_song_request__state
+msgid ""
+"What the team decided about the request. Accepting one is a note for "
+"the presenters, not something the page shows."
+msgstr ""
+"Ce que l'équipe a décidé au sujet de la demande. Accepter une "
+"demande est une note pour les animateurs, pas quelque chose que la "
+"page affiche."
+
+#. module: rm_radio
+#: model_terms:ir.actions.act_window,help:rm_radio.action_rm_radio_song_request_review
+msgid ""
+"What visitors ask for from the radio page lands here, so the team reads it\n"
+"           before anything goes on air."
+msgstr ""
+"Ce que les visiteurs demandent depuis la page radio arrive ici, afin que l'équipe le lise\n"
+"           avant tout passage à l'antenne."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid ""
+"Where the Facebook button on the radio page sends listeners. Hidden "
+"when empty."
+msgstr ""
+"Où le bouton Facebook de la page radio envoie les auditeurs. Masqué "
+"si vide."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid ""
+"Where the YouTube button on the radio page sends listeners. Hidden "
+"when empty."
+msgstr ""
+"Où le bouton YouTube de la page radio envoie les auditeurs. Masqué "
+"si vide."
+
+#. module: rm_radio
+#: model:ir.model.fields,help:rm_radio.field_rm_radio_program__host
+msgid "Who presents the program, shown under its name on the page."
+msgstr "Qui anime l'émission, affiché sous son nom sur la page."
+
+#. module: rm_radio
+#: model:ir.model.fields,help:rm_radio.field_rm_radio_song_request__review_note
+msgid ""
+"Why the request was turned down, or any note the team wants to keep "
+"about it. Never shown on the page."
+msgstr ""
+"Pourquoi la demande a été refusée, ou toute note que l'équipe "
+"souhaite conserver à son sujet. Jamais affiché sur la page."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.view_rm_radio_song_request_form
+msgid ""
+"Why this request was turned down, or any note the team wants to "
+"keep. Never shown on the page."
+msgstr ""
+"Pourquoi cette demande a été refusée, ou toute note que l'équipe "
+"souhaite conserver. Jamais affiché sur la page."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "Worship, sermons, and spiritual content 24/7"
+msgstr "Louange, prédications et contenu spirituel 24h/24"
+
+#. module: rm_radio
+#: model:ir.model.fields,field_description:rm_radio.field_res_config_settings__rm_radio_youtube_url
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid "YouTube Channel"
+msgstr "Chaîne YouTube"
+
+#. module: rm_radio
+#. odoo-javascript
+#: code:addons/rm_radio/static/src/js/radio_player.js:0
+msgid "Your request could not be sent. Please try again later."
+msgstr "Votre demande n'a pas pu être envoyée. Veuillez réessayer plus tard."
+
+#. module: rm_radio
+#. odoo-python
+#: code:addons/rm_radio/controllers/main.py:0
+msgid "Your request is too long. Please shorten it."
+msgstr "Votre demande est trop longue. Veuillez la raccourcir."
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "e.g. Hillsong (if known)"
+msgstr "ex. Hillsong (si connu)"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.s_rhema_radio
+msgid "e.g. How Great Is Our God"
+msgstr "ex. How Great Is Our God"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid "https://facebook.com/rhemamadagascar"
+msgstr "https://facebook.com/rhemamadagascar"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid "https://stream.example.org/rhema"
+msgstr "https://stream.example.org/rhema"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.res_config_settings_view_form
+msgid "https://youtube.com/@rhemamadagascar"
+msgstr "https://youtube.com/@rhemamadagascar"
+
+#. module: rm_radio
+#: model_terms:ir.ui.view,arch_db:rm_radio.snippets
+msgid ""
+"radio, stream, live, broadcast, player, listen, onair, schedule, "
+"fandaharana, church"
+msgstr ""
+"radio, stream, live, broadcast, player, listen, onair, schedule, "
+"fandaharana, church"

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<template id="snippets" inherit_id="website.snippets" name="Rhema Testimonies Snippets">
+    <xpath expr="//snippets[@id='snippet_structure']" position="inside">
+        <t t-snippet="rm_testimonies.s_rhema_testimonies" string="Testimonies" group="people">
+            <keywords>testimony, testimonies, audio, podcast, story, faith, fijoroana, vavolombelona, church</keywords>
+        </t>
+    </xpath>
+</template>
+
+</odoo>

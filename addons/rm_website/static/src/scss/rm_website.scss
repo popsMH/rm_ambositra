@@ -1,0 +1,345 @@
+// Rhema Madagasikara - branded header/footer templates
+// Colors follow the palette documented in .claude/CLAUDE.md
+
+.o_header_rhema, .o_header_mobile {
+    .o_header_rhema_logo {
+        height: 80px;
+        width: auto;
+    }
+}
+
+.o_header_rhema_logo_mobile {
+    height: 44px;
+}
+
+.o_header_rhema {
+    #top_menu {
+        gap: 12px;
+    }
+}
+
+.o_header_rhema, .o_header_mobile {
+    .o_header_rhema_link {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 16px !important;
+        border: none;
+        border-radius: 9px;
+        font-size: 18px;
+        font-weight: 500;
+        color: #1A1A2E;
+        white-space: nowrap;
+        height: 42px;
+
+        .o_header_rhema_link_icon {
+            width: 18px;
+            height: 18px;
+            object-fit: contain;
+        }
+
+        transition: background-color .15s ease-in-out;
+
+        &:hover {
+            background-color: #FFECD1;
+            color: #1A1A2E;
+        }
+
+        &.o_header_rhema_link_active {
+            background-color: #F39C12;
+            color: #fff;
+
+            &:hover {
+                background-color: #F39C12;
+                color: #fff;
+                filter: brightness(1.05);
+            }
+        }
+    }
+}
+
+.o_header_rhema_lang_selector {
+    > div {
+        background-color: #F9F9F9;
+    }
+
+    .o_header_rhema_lang_link {
+        color: #6B6B7B;
+        font-weight: 600;
+        font-size: .8rem;
+        line-height: 1;
+
+        &:hover {
+            color: #1A1A2E;
+            text-decoration: none !important;
+        }
+
+        &.o_header_rhema_lang_link_active {
+            background-color: #F39C12;
+            color: #fff;
+
+            &:hover {
+                color: #fff;
+                text-decoration: none !important;
+            }
+        }
+    }
+}
+
+.o_footer_rhema {
+    background-color: #1A1A2E;
+    color: rgba(255, 255, 255, .75);
+
+    h5 {
+        color: #fff;
+    }
+
+    a {
+        color: rgba(255, 255, 255, .75);
+
+        &:hover {
+            color: #F39C12;
+        }
+    }
+
+    .s_social_media a {
+        text-decoration: none;
+
+        &:hover {
+            text-decoration: none;
+        }
+
+        i {
+            color: #1A1A2E;
+            background-color: rgba(255, 255, 255, .9);
+
+            &:hover {
+                background-color: #F39C12;
+                color: #fff;
+            }
+        }
+    }
+}
+
+.o_footer_rhema_copyright {
+    background-color: #1A1A2E;
+    border-top: 1px solid rgba(255, 255, 255, .07);
+    color: rgba(255, 255, 255, .8);
+    font-size: 15px;
+
+    .o_footer_rhema_heart {
+        color: #F39C12;
+        margin-left: 4px;
+        animation: o_footer_rhema_heart_glow 2s ease-in-out infinite;
+    }
+
+    .o_footer_rhema_tagline {
+        color: rgba(255, 255, 255, .45);
+        font-size: 14px;
+    }
+}
+
+@keyframes o_footer_rhema_heart_glow {
+    0%, 100% { color: #805721; }
+    50% { color: #F39C12; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .o_footer_rhema_copyright .o_footer_rhema_heart {
+        animation: none;
+    }
+}
+
+// The warm page gradient is site-wide in the design, so it sits on the wrapper
+// rather than on any single page.
+#wrapwrap {
+    background: linear-gradient(135deg, #FFF7ED 0%, #FFFBEB 50%, #FEFCE8 100%);
+}
+
+.o_rhema_hero {
+    border-radius: 24px;
+
+    .o_rhema_hero_bg {
+        object-fit: cover;
+    }
+
+    .o_rhema_hero_overlay {
+        background: linear-gradient(135deg, rgba(26, 26, 46, .92), rgba(26, 26, 46, .82) 45%, rgba(243, 156, 18, .88));
+    }
+
+    .o_rhema_hero_body {
+        max-width: 900px;
+        gap: 22px;
+        padding: 104px 24px;
+    }
+
+    .o_rhema_hero_title {
+        margin: 0;
+        color: #fff;
+        font-size: 39px;
+        font-weight: 600;
+        line-height: 1.25;
+        letter-spacing: -.01em;
+    }
+
+    .o_rhema_hero_subtitle {
+        margin: 0;
+        max-width: 640px;
+        color: rgba(255, 255, 255, .9);
+        font-size: 20px;
+        line-height: 1.6;
+    }
+
+    .o_rhema_hero_photo {
+        width: 100%;
+        max-width: 760px;
+        height: 256px;
+        margin-top: 8px;
+        object-fit: cover;
+        border-radius: 14px;
+        box-shadow: 0 25px 50px -12px rgba(0, 0, 0, .5);
+    }
+}
+
+@media (max-width: 767.98px) {
+    .o_rhema_hero {
+        border-radius: 18px;
+
+        .o_rhema_hero_body {
+            gap: 16px;
+            padding: 56px 16px;
+        }
+
+        .o_rhema_hero_title {
+            font-size: 30px;
+        }
+
+        .o_rhema_hero_subtitle {
+            font-size: 18px;
+        }
+
+        .o_rhema_hero_photo {
+            height: 180px;
+        }
+    }
+}
+
+.o_rhema_fcard {
+    gap: 16px;
+    padding: 26px;
+    background-color: #fff;
+    border: 2px solid rgba(0, 0, 0, .1);
+    border-radius: 14px;
+    color: #1A1A2E;
+    text-decoration: none;
+    transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
+
+    &:hover, &:focus-visible {
+        color: #1A1A2E;
+        text-decoration: none;
+        border-color: rgba(243, 156, 18, .5);
+        box-shadow: 0 25px 40px -12px rgba(0, 0, 0, .18);
+        transform: translateY(-8px);
+    }
+
+    &:focus-visible {
+        outline: 3px solid rgba(243, 156, 18, .18);
+        outline-offset: 2px;
+    }
+
+    .o_rhema_fcard_icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 48px;
+        height: 48px;
+        border-radius: 10px;
+        background-color: rgba(243, 156, 18, .1);
+        color: #F39C12;
+    }
+
+    .o_rhema_fcard_title {
+        margin: 0;
+        font-size: 24px;
+        font-weight: 600;
+        color: #1A1A2E;
+    }
+
+    .o_rhema_fcard_desc {
+        margin: 0;
+        color: #6B6B7B;
+        font-size: 18px;
+        line-height: 1.55;
+    }
+
+    .o_rhema_fcard_cta {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        font-size: 17px;
+        font-weight: 500;
+        color: #1A1A2E;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .o_rhema_fcard {
+        transition: none;
+
+        &:hover, &:focus-visible {
+            transform: none;
+        }
+    }
+}
+
+.o_rhema_verse {
+    padding: 34px 24px;
+    border-radius: 14px;
+    background: linear-gradient(90deg, #F39C12, #f59e0b);
+    color: #fff;
+
+    .o_rhema_verse_blob {
+        position: absolute;
+        border-radius: 50%;
+        background-color: rgba(255, 255, 255, .06);
+        pointer-events: none;
+    }
+
+    .o_rhema_verse_blob_top {
+        top: -128px;
+        right: -128px;
+        width: 256px;
+        height: 256px;
+    }
+
+    .o_rhema_verse_blob_bottom {
+        bottom: -96px;
+        left: -96px;
+        width: 192px;
+        height: 192px;
+    }
+
+    .o_rhema_verse_body {
+        gap: 14px;
+    }
+
+    .o_rhema_verse_label, .o_rhema_verse_ref {
+        margin: 0;
+        color: #FFE9C7;
+        font-size: 18px;
+    }
+
+    .o_rhema_verse_quote {
+        margin: 0;
+        max-width: 760px;
+        font-size: 21px;
+        font-style: italic;
+        line-height: 1.6;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .o_rhema_verse .o_rhema_verse_quote {
+        font-size: 19px;
+    }
+}

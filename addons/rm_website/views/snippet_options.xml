@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<template id="snippet_options" inherit_id="website.snippet_options">
+    <xpath expr="//we-select[@data-variable='header-template']" position="inside">
+        <we-button title="Rhema"
+                   data-name="header_rhema_opt"
+                   data-trigger="regular_header_visibility_opt"
+                   data-customize-website-views="rm_website.template_header_rhema"
+                   data-customize-website-variable="'rhema'"/>
+    </xpath>
+    <xpath expr="//we-select[@data-variable='footer-template']" position="inside">
+        <we-button title="Rhema"
+                   data-customize-website-views="rm_website.template_footer_rhema"
+                   data-customize-website-variable="'rhema'"/>
+    </xpath>
+</template>
+
+</odoo>

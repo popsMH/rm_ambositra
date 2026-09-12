@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<data noupdate="1">
+
+    <record id="module_category_rm_testimonies" model="ir.module.category">
+        <field name="name">Testimonies</field>
+        <field name="description">Moderation of the testimonies published on the website.</field>
+        <field name="sequence">80</field>
+    </record>
+
+    <record id="group_rm_testimony_reviewer" model="res.groups">
+        <field name="name">Reviewer</field>
+        <field name="category_id" ref="module_category_rm_testimonies"/>
+        <field name="comment">Reads the testimonies sent from the website, validates or rejects them, and can record one on behalf of the church.</field>
+    </record>
+
+    <record id="group_rm_testimony_manager" model="res.groups">
+        <field name="name">Manager</field>
+        <field name="category_id" ref="module_category_rm_testimonies"/>
+        <field name="implied_ids" eval="[(4, ref('group_rm_testimony_reviewer'))]"/>
+        <field name="comment">Everything a reviewer does, and may delete a testimony for good.</field>
+    </record>
+
+    <!-- Whoever installs the module is the first reviewer, otherwise the
+         submission activities would have nobody to go to. -->
+    <record id="base.user_admin" model="res.users">
+        <field name="groups_id" eval="[(4, ref('group_rm_testimony_manager'))]"/>
+    </record>
+
+</data>
+
+</odoo>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<template id="snippets" inherit_id="website.snippets" name="Rhema Bible Snippets">
+    <xpath expr="//snippets[@id='snippet_structure']" position="inside">
+        <t t-snippet="rm_bible.s_rhema_bible_reader" string="Bible Reader" group="text">
+            <keywords>bible, scripture, reader, verse, chapter, book, baiboly, church</keywords>
+        </t>
+    </xpath>
+</template>
+
+</odoo>

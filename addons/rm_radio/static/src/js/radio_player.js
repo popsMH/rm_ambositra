@@ -34,7 +34,9 @@ const RadioPlayer = publicWidget.Widget.extend({
         this.rangeEl = this.el.querySelector(".o_rhema_radio_volume_range");
         this.volumeValueEl = this.el.querySelector(".o_rhema_radio_volume_value");
         this.artEl = this.el.querySelector(".o_rhema_radio_art");
+        this.artLabelEl = this.el.querySelector(".o_rhema_radio_art_label");
         this.programEl = this.el.querySelector(".o_rhema_radio_art_program");
+        this.nowPlaying = null;
         this.eqEl = this.el.querySelector(".o_rhema_radio_eq");
         this.schedEl = this.el.querySelector(".o_rhema_radio_sched");
         this.infoTextEl = this.el.querySelector(".o_rhema_radio_info_text");
@@ -87,7 +89,8 @@ const RadioPlayer = publicWidget.Widget.extend({
     //--------------------------------------------------------------------------
 
     _renderNowPlaying(program) {
-        this.programEl.textContent = program ? program.name : this.wording.offair;
+        this.nowPlaying = program || null;
+        this._renderArtText();
         if (this.infoTextEl) {
             this.infoTextEl.textContent = program
                 ? program.description ||
@@ -96,6 +99,19 @@ const RadioPlayer = publicWidget.Widget.extend({
                       : _t("On air now on the church radio."))
                 : _t("The programme picks up again at the next slot on today's schedule.");
         }
+    },
+
+    /**
+     * Name the station's state over the cover art.
+     *
+     * Being off air is the station's own state, not the visitor's: a paused
+     * player, or an hour with nothing booked in the grid, still leaves the
+     * radio broadcasting, so only a stream nobody can reach turns the label.
+     */
+    _renderArtText() {
+        const offAir = !radioStream.canPlay || radioStream.failed;
+        this.artLabelEl.textContent = offAir ? this.wording.offair : this.wording.onair;
+        this.programEl.textContent = offAir || !this.nowPlaying ? "" : this.nowPlaying.name;
     },
 
     _renderSchedule(schedule) {
@@ -153,8 +169,10 @@ const RadioPlayer = publicWidget.Widget.extend({
         }
         if (this.rangeEl) {
             this.rangeEl.value = radioStream.volume;
+            this.rangeEl.style.setProperty("--rm-range-fill", `${radioStream.volume}%`);
             this.volumeValueEl.textContent = `${radioStream.volume}%`;
         }
+        this._renderArtText();
         this.artEl.classList.toggle("o_rhema_radio_art_live", radioStream.playing);
         this.eqEl.classList.toggle("d-none", !radioStream.playing);
 

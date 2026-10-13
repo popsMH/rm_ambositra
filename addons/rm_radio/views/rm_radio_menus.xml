@@ -13,7 +13,7 @@
           parent="menu_rm_radio_requests" action="action_rm_radio_song_request" sequence="20"/>
 
 <menuitem id="menu_rm_radio_program" name="Programs"
-          parent="menu_rm_radio_root" action="action_rm_radio_program" sequence="20"/>
+          parent="menu_rm_radio_root" action="action_rm_radio_program" sequence="9"/>
 
 <menuitem id="menu_rm_radio_settings" name="Settings"
           parent="menu_rm_radio_root" action="action_rm_radio_config_settings"

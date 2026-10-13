@@ -79,6 +79,7 @@ const RadioBar = publicWidget.Widget.extend({
             ? _t("Live")
             : _t("Paused");
         this.rangeEl.value = radioStream.volume;
+        this.rangeEl.style.setProperty("--rm-range-fill", `${radioStream.volume}%`);
     },
 
     _onToggleClicked() {

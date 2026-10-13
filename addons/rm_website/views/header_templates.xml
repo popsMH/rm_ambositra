@@ -71,8 +71,10 @@
                         <div class="d-flex align-items-center gap-1 rounded-pill p-1">
                             <a t-foreach="frontend_languages.values()" t-as="lg"
                                t-att-href="url_localized(lang_code=lg.code, prefetch_langs=True, force_default_lang=True)"
+                               t-att-data-url_code="lg.url_code"
+                               data-no-post-process="1"
                                t-att-title="lg.name.split('/').pop()"
-                               t-attf-class="o_header_rhema_lang_link rounded-pill px-2 py-1 #{active_lang == lg and 'o_header_rhema_lang_link_active'}"
+                               t-attf-class="o_header_rhema_lang_link js_change_lang rounded-pill px-2 py-1 #{active_lang == lg and 'o_header_rhema_lang_link_active'}"
                                t-esc="lg.url_code.split('_')[0].upper()"/>
                         </div>
                     </li>
@@ -112,8 +114,10 @@
                                 <div class="d-flex align-items-center gap-1 rounded-pill p-1">
                                     <a t-foreach="frontend_languages.values()" t-as="lg"
                                        t-att-href="url_localized(lang_code=lg.code, prefetch_langs=True, force_default_lang=True)"
+                                       t-att-data-url_code="lg.url_code"
+                                       data-no-post-process="1"
                                        t-att-title="lg.name.split('/').pop()"
-                                       t-attf-class="o_header_rhema_lang_link rounded-pill px-2 py-1 #{active_lang == lg and 'o_header_rhema_lang_link_active'}"
+                                       t-attf-class="o_header_rhema_lang_link js_change_lang rounded-pill px-2 py-1 #{active_lang == lg and 'o_header_rhema_lang_link_active'}"
                                        t-esc="lg.url_code.split('_')[0].upper()"/>
                                 </div>
                             </li>

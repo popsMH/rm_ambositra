@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<!--
+    website.layout gives internal users a fixed grid button on the frontend that
+    opens a server-rendered dropdown of the root menus, each linking to
+    /odoo/action-<id>. That dropdown is plain QWeb, unrelated to the OWL navbar
+    rm_theme patches, so the frontend was still showing the stock Odoo app list
+    while the backend showed the home menu.
+
+    Point the button straight at rm_theme's home menu instead, so the grid icon
+    means the same thing on both sides of the site.
+-->
+<template id="frontend_to_backend_home_menu" name="Frontend Apps Button To Home Menu"
+          inherit_id="website.layout">
+    <xpath expr="//a[hasclass('o_frontend_to_backend_apps_btn')]" position="attributes">
+        <attribute name="href">/odoo/home-menu</attribute>
+        <attribute name="data-bs-toggle"/>
+    </xpath>
+    <xpath expr="//div[hasclass('o_frontend_to_backend_apps_menu')]" position="replace"/>
+</template>
+
+</odoo>

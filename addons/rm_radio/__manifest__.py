@@ -1,6 +1,6 @@
 {
     'name': 'Rhema Madagascar Radio',
-    'version': '18.0.1.7.0',
+    'version': '18.0.1.7.2',
     'summary': 'Web radio page, its programme grid and the song requests it receives',
     'description': """
 Adds the /radio page of the Rhema Madagascar website: a player for the church's

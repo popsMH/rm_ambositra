@@ -1,0 +1,895 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* rm_donations
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 10:43+0000\n"
+"PO-Revision-Date: 2026-12-01 10:43+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid ""
+"\"Every man according as he purposeth in his heart, so let him give; not "
+"grudgingly, or of necessity: for God loveth a cheerful giver.\""
+msgstr "\"Aoka ny olona rehetra samy hanao araka izay inian'ny fony avy, tsy amin'ny alahelo, na amin'ny faneriterena; fa ny mpanome amin'ny fifaliana no tian'Andriamanitra.\""
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_form
+msgid "#111#"
+msgstr "#111#"
+
+#. module: rm_donations
+#. odoo-python
+#: code:addons/rm_donations/models/rm_donation_notice.py:0
+msgid "%s asks to be called back about a gift."
+msgstr "Mangataka ny hiantsoana azy momba ny fanomezana i %s."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.res_config_settings_view_form
+msgid "+261 34 00 000 00"
+msgstr "+261 34 00 000 00"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_form
+msgid "034 00 000 00"
+msgstr "034 00 000 00"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "034 XX XXX XX"
+msgstr "034 XX XXX XX"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "2 Corinthians 9:7"
+msgstr "2 Korintiana 9:7"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "<span>Call me back</span>"
+msgstr "<span>Antsoy aho</span>"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.give_button
+msgid "<span>Give</span>"
+msgstr "<span>Hanome</span>"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "<span>I have given</span>"
+msgstr "<span>Efa nanome aho</span>"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_channel__account_holder
+msgid "Account Holder"
+msgstr "Tompon'ny kaonty"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_channel__active
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_purpose__active
+msgid "Active"
+msgstr "Mavitrika"
+
+#. module: rm_donations
+#: model_terms:ir.actions.act_window,help:rm_donations.action_rm_donation_channel
+msgid "Add a mobile money number or a bank account"
+msgstr "Manampia laharana mobile money na kaonty amin'ny banky"
+
+#. module: rm_donations
+#: model_terms:ir.actions.act_window,help:rm_donations.action_rm_donation_purpose
+msgid "Add a purpose"
+msgstr "Manampia tanjona"
+
+#. module: rm_donations
+#: model:ir.actions.act_window,name:rm_donations.action_rm_donation_notice
+#: model:ir.ui.menu,name:rm_donations.menu_rm_donation_notice_all
+msgid "All Notices"
+msgstr "Ny fampahafantarana rehetra"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Already given?"
+msgstr "Efa nanome ve ianao?"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Ambositra"
+msgstr "Ambositra"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__amount
+msgid "Amount"
+msgstr "Vola"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Amount <span class=\"o_rhema_don_gift_only\">*</span>"
+msgstr "Vola <span class=\"o_rhema_don_gift_only\">*</span>"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_form
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_search
+msgid "Archived"
+msgstr "Voatahiry"
+
+#. module: rm_donations
+#: model:ir.model.fields.selection,name:rm_donations.selection__rm_donation_channel__kind__bank
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_search
+msgid "Bank Account"
+msgstr "Kaonty amin'ny banky"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Bank Transfer"
+msgstr "Famindrana amin'ny banky"
+
+#. module: rm_donations
+#: model:rm.donation.purpose,name:rm_donations.purpose_building
+msgid "Building Fund"
+msgstr "Fanorenana"
+
+#. module: rm_donations
+#: model:ir.model.fields.selection,name:rm_donations.selection__rm_donation_notice__request_type__callback
+msgid "Call Back"
+msgstr "Hiantsoana"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_search
+msgid "Call Backs"
+msgstr "Hiantsoana"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Call me back"
+msgstr "Antsoy aho"
+
+#. module: rm_donations
+#. odoo-python
+#: code:addons/rm_donations/models/rm_donation_notice.py:0
+msgid "Call this donor back"
+msgstr "Antsoy indray ity mpanome ity"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid ""
+"Call us and we will arrange your gift with you, by phone or with a separate "
+"statement. Or leave your number and we will call you."
+msgstr "Antsoy izahay dia handamina miaraka aminao ny fanomezanao, amin'ny finday na amin'ny taratasy fanamarinana manokana. Na avelao ny laharanao dia hiantso anao izahay."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_form
+msgid "Cancel"
+msgstr "Aoka ihany"
+
+#. module: rm_donations
+#: model:ir.model.fields.selection,name:rm_donations.selection__rm_donation_notice__state__cancelled
+msgid "Cancelled"
+msgstr "Nofoanana"
+
+#. module: rm_donations
+#. odoo-python
+#: code:addons/rm_donations/models/rm_donation_notice.py:0
+msgid "Cancelled."
+msgstr "Nofoanana."
+
+#. module: rm_donations
+#. odoo-python
+#: code:addons/rm_donations/models/rm_donation_notice.py:0
+msgid "Check this gift on the account"
+msgstr "Hamarino amin'ny kaonty ity fanomezana ity"
+
+#. module: rm_donations
+#: model:res.groups,comment:rm_donations.group_rm_donation_officer
+msgid "Checks the gifts visitors report, and calls back those who asked."
+msgstr "Manamarina ny fanomezana ambaran'ny mpitsidika, ary miantso ireo nangataka izany."
+
+#. module: rm_donations
+#. odoo-javascript
+#: code:addons/rm_donations/static/src/js/donation.js:0
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Choose…"
+msgstr "Misafidiana…"
+
+#. module: rm_donations
+#: model:ir.model.fields.selection,name:rm_donations.selection__rm_donation_notice__source__church
+msgid "Church"
+msgstr "Fiangonana"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Close"
+msgstr "Hidiana"
+
+#. module: rm_donations
+#: model:ir.ui.menu,name:rm_donations.menu_rm_donations_config
+msgid "Configuration"
+msgstr "Fandrindrana"
+
+#. module: rm_donations
+#: model:ir.model.fields.selection,name:rm_donations.selection__rm_donation_notice__state__confirmed
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_search
+msgid "Confirmed"
+msgstr "Voamarina"
+
+#. module: rm_donations
+#: model:ir.model.fields,help:rm_donations.field_rm_donation_notice__state
+msgid ""
+"Confirmed means the money was found on the account for a gift, or that the "
+"visitor was called back for a call-back request."
+msgstr "Voamarina: hita tao amin'ny kaonty ny vola raha fanomezana, na efa voaantso ilay mpitsidika raha fangatahana hiantsoana."
+
+#. module: rm_donations
+#. odoo-python
+#: code:addons/rm_donations/models/rm_donation_notice.py:0
+msgid "Confirmed."
+msgstr "Voamarina."
+
+#. module: rm_donations
+#. odoo-javascript
+#: code:addons/rm_donations/static/src/js/donation.js:0
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Copied"
+msgstr "Voadika"
+
+#. module: rm_donations
+#. odoo-javascript
+#: code:addons/rm_donations/static/src/js/donation.js:0
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Copy"
+msgstr "Adikao"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__currency_id
+msgid "Currency"
+msgstr "Vola ampiasaina"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__gift_date
+msgid "Date Sent"
+msgstr "Daty nandefasana"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Date sent"
+msgstr "Daty nandefasana"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_purpose__description
+msgid "Description"
+msgstr "Famaritana"
+
+#. module: rm_donations
+#. odoo-javascript
+#: code:addons/rm_donations/static/src/js/donation.js:0
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Dial"
+msgstr "Antsoy"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_form
+msgid "Dial the code, choose Send money, then enter the number above."
+msgstr "Antsoy ny kaody, safidio ny Handefa vola, ary ampidiro ny laharana etsy ambony."
+
+#. module: rm_donations
+#: model:ir.model,name:rm_donations.model_rm_donation_channel
+msgid "Donation Channel"
+msgstr "Fomba fanomezana"
+
+#. module: rm_donations
+#: model:ir.model,name:rm_donations.model_rm_donation_notice
+msgid "Donation Notice"
+msgstr "Fampahafantarana fanomezana"
+
+#. module: rm_donations
+#: model:ir.model,name:rm_donations.model_rm_donation_purpose
+msgid "Donation Purpose"
+msgstr "Tanjon'ny fanomezana"
+
+#. module: rm_donations
+#: model:ir.module.category,name:rm_donations.module_category_rm_donations
+#: model:ir.ui.menu,name:rm_donations.menu_rm_donations_root
+#: model_terms:ir.ui.view,arch_db:rm_donations.res_config_settings_view_form
+msgid "Donations"
+msgstr "Fanomezana"
+
+#. module: rm_donations
+#: model_terms:ir.actions.act_window,help:rm_donations.action_rm_donation_channel
+msgid ""
+"Each one appears on the giving page with its number and a button to copy it."
+msgstr "Samy miseho amin'ny pejy fanomezana miaraka amin'ny laharany sy bokotra handikana azy."
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__email
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Email"
+msgstr "Mailaka"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Enter your name"
+msgstr "Ampidiro ny anaranao"
+
+#. module: rm_donations
+#: model:res.groups,comment:rm_donations.group_rm_donation_manager
+msgid ""
+"Everything an officer does, and manages the numbers, accounts and purposes "
+"shown on the giving page."
+msgstr "Izay rehetra ataon'ny mpandray andraikitra, ary mitantana ny laharana, ny kaonty ary ny tanjona aseho amin'ny pejy fanomezana."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_form
+msgid "Follow-up"
+msgstr "Fanaraha-maso"
+
+#. module: rm_donations
+#: model:ir.module.category,description:rm_donations.module_category_rm_donations
+msgid ""
+"Follow-up of the gifts and call-back requests sent from the giving page."
+msgstr "Fanaraha-maso ny fanomezana sy ny fangatahana hiantsoana avy amin'ny pejy fanomezana."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "For"
+msgstr "Ho an'ny"
+
+#. module: rm_donations
+#: model:ir.model.fields.selection,name:rm_donations.selection__rm_donation_notice__request_type__gift
+msgid "Gift Made"
+msgstr "Efa nanome"
+
+#. module: rm_donations
+#: model:ir.model.fields,help:rm_donations.field_rm_donation_notice__request_type
+msgid ""
+"Gift Made: the visitor already sent money and tells the church so it can be "
+"checked. Call Back: the visitor asks to be called to arrange a gift by phone"
+" or by a separate statement."
+msgstr "Efa nanome: efa nandefa vola ilay mpitsidika ary milaza izany amin'ny fiangonana mba hohamarinina. Hiantsoana: mangataka ny hiantsoana azy ilay mpitsidika mba handaminana fanomezana amin'ny finday na amin'ny taratasy fanamarinana manokana."
+
+#. module: rm_donations
+#. odoo-python
+#: code:addons/rm_donations/models/rm_donation_notice.py:0
+msgid "Gift notice sent from the website by %s."
+msgstr "Fampahafantarana fanomezana nalefan'i %s avy amin'ny tranonkala."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_search
+msgid "Gifts Made"
+msgstr "Fanomezana natao"
+
+#. module: rm_donations
+#: model_terms:ir.actions.act_window,help:rm_donations.action_rm_donation_notice_todo
+msgid ""
+"Gifts visitors report and call-back requests from the giving page land\n"
+"           here until someone checks or calls."
+msgstr "Eto no tonga ny fanomezana ambaran'ny mpitsidika sy ny fangatahana hiantsoana avy amin'ny pejy fanomezana, mandra-pisy manamarina na miantso."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Give by phone"
+msgstr "Manome amin'ny finday"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.give_button
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+#: model_terms:ir.ui.view,arch_db:rm_donations.snippets
+msgid "Giving"
+msgstr "Fanomezana"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.res_config_settings_view_form
+msgid "Giving Page"
+msgstr "Pejy fanomezana"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_res_config_settings__rm_donations_contact_phone
+#: model_terms:ir.ui.view,arch_db:rm_donations.res_config_settings_view_form
+msgid "Giving Phone"
+msgstr "Finday ho an'ny fanomezana"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_search
+msgid "Group By"
+msgstr "Sokajiana araka"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_channel__instructions
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_form
+msgid "Instructions"
+msgstr "Toromarika"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__internal_note
+msgid "Internal Note"
+msgstr "Fanamarihana anatiny"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Let us know"
+msgstr "Ampahafantaro anay"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid ""
+"Let us know about your gift so we can check it on our account and thank you."
+msgstr "Ampahafantaro anay ny fanomezanao mba hahafahanay manamarina izany amin'ny kaontinay sy hisaotra anao."
+
+#. module: rm_donations
+#: model:ir.model.fields,help:rm_donations.field_rm_donation_channel__swift
+msgid "Lets donors abroad send an international transfer. Hidden when empty."
+msgstr "Ahafahan'ny mpanome any ivelany mandefa vola iraisam-pirenena. Tsy aseho raha foana."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Loading…"
+msgstr "Eo am-pakana…"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_channel__logo
+msgid "Logo"
+msgstr "Sary famantarana"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_form
+msgid "MVola"
+msgstr "MVola"
+
+#. module: rm_donations
+#: model:res.groups,name:rm_donations.group_rm_donation_manager
+msgid "Manager"
+msgstr "Mpitantana"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_form
+msgid "Mark as Called"
+msgstr "Voaantso"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_form
+msgid "Mark as Received"
+msgstr "Voaray"
+
+#. module: rm_donations
+#: model:ir.model.fields,help:rm_donations.field_rm_donation_channel__ussd_code
+msgid ""
+"Menu code a phone dials to open the operator's service, such as #111#. The "
+"page turns it into a button that dials it."
+msgstr "Kaody antsoin'ny finday hanokafana ny tolotry ny mpandraharaha, ohatra #111#. Avadihin'ny pejy ho bokotra miantso azy izany."
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__message
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_form
+msgid "Message"
+msgstr "Hafatra"
+
+#. module: rm_donations
+#: model:ir.model.fields.selection,name:rm_donations.selection__rm_donation_channel__kind__mobile_money
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_search
+msgid "Mobile Money"
+msgstr "Mobile Money"
+
+#. module: rm_donations
+#: model:ir.model.fields,help:rm_donations.field_rm_donation_channel__account_number
+msgid "Mobile money number, or the bank account number (RIB) for a bank."
+msgstr "Laharana mobile money, na laharan'ny kaonty (RIB) raha banky."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_search
+msgid "My Activities"
+msgstr "Ny asako"
+
+#. module: rm_donations
+#. odoo-javascript
+#: code:addons/rm_donations/static/src/js/donation.js:0
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_channel__name
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__donor_name
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_purpose__name
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Name"
+msgstr "Anarana"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Name *"
+msgstr "Anarana *"
+
+#. module: rm_donations
+#: model_terms:ir.actions.act_window,help:rm_donations.action_rm_donation_notice
+msgid "No notice yet"
+msgstr "Mbola tsy misy fampahafantarana"
+
+#. module: rm_donations
+#: model_terms:ir.actions.act_window,help:rm_donations.action_rm_donation_notice_todo
+msgid "Nothing waiting"
+msgstr "Tsy misy miandry"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_form
+msgid "Notice"
+msgstr "Fampahafantarana"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_list
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_search
+msgid "Notices"
+msgstr "Fampahafantarana"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_channel__account_number
+msgid "Number"
+msgstr "Laharana"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.res_config_settings_view_form
+msgid ""
+"Number visitors call to give by phone or to ask about a gift. The call "
+"button is hidden while this is empty."
+msgstr "Laharana antsoin'ny mpitsidika hanomezana amin'ny finday na hanontaniana momba ny fanomezana. Tsy aseho ny bokotra fiantsoana raha mbola foana izany."
+
+#. module: rm_donations
+#: model:ir.model.fields,help:rm_donations.field_res_config_settings__rm_donations_contact_phone
+msgid ""
+"Number visitors call to give by phone or to ask about a gift. The giving "
+"page hides its call button while this is empty."
+msgstr "Laharana antsoin'ny mpitsidika hanomezana amin'ny finday na hanontaniana momba ny fanomezana. Afenin'ny pejy fanomezana ny bokotra fiantsoana raha mbola foana izany."
+
+#. module: rm_donations
+#: model:rm.donation.purpose,name:rm_donations.purpose_offering
+msgid "Offering"
+msgstr "Fanatitra"
+
+#. module: rm_donations
+#: model:res.groups,name:rm_donations.group_rm_donation_officer
+msgid "Officer"
+msgstr "Mpandray andraikitra"
+
+#. module: rm_donations
+#: model:ir.model.fields,help:rm_donations.field_rm_donation_purpose__description
+msgid "One line under the purpose on the giving page."
+msgstr "Andalana iray eo ambanin'ny tanjona amin'ny pejy fanomezana."
+
+#. module: rm_donations
+#. odoo-python
+#: code:addons/rm_donations/models/rm_donation_notice.py:0
+msgid "Only a notice still to process can be confirmed."
+msgstr "Ny fampahafantarana mbola hokarakaraina ihany no azo hamarinina."
+
+#. module: rm_donations
+#: model:ir.model.fields,help:rm_donations.field_rm_donation_channel__name
+msgid ""
+"Operator or bank, as shown on the giving page: MVola, Orange Money, BNI..."
+msgstr "Mpandraharaha na banky, araka ny aseho amin'ny pejy fanomezana: MVola, Orange Money, BNI..."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Our team reads every message and answers by phone."
+msgstr "Vakian'ny ekipanay ny hafatra rehetra ary valiany amin'ny finday."
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__phone
+msgid "Phone"
+msgstr "Finday"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Phone *"
+msgstr "Finday *"
+
+#. module: rm_donations
+#. odoo-python
+#: code:addons/rm_donations/controllers/main.py:0
+msgid "Please choose how you sent your gift."
+msgstr "Safidio azafady ny fomba nandefasanao ny fanomezanao."
+
+#. module: rm_donations
+#. odoo-python
+#: code:addons/rm_donations/controllers/main.py:0
+msgid "Please enter the amount you sent."
+msgstr "Ampidiro azafady ny vola nalefanao."
+
+#. module: rm_donations
+#. odoo-python
+#: code:addons/rm_donations/controllers/main.py:0
+msgid "Please fill in all the required fields."
+msgstr "Fenoy azafady ireo saha tsy maintsy fenoina."
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__processed_by
+msgid "Processed By"
+msgstr "Nokarakarain'i"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__processed_on
+msgid "Processed On"
+msgstr "Nokarakaraina tamin'ny"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__purpose_id
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_search
+msgid "Purpose"
+msgstr "Tanjona"
+
+#. module: rm_donations
+#: model:ir.actions.act_window,name:rm_donations.action_rm_donation_purpose
+#: model:ir.ui.menu,name:rm_donations.menu_rm_donation_purpose
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_purpose_list
+msgid "Purposes"
+msgstr "Tanjona"
+
+#. module: rm_donations
+#: model:rm.donation.purpose,name:rm_donations.purpose_radio
+msgid "Radio Support"
+msgstr "Fanohanana ny Radio"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_form
+msgid "Rakoto Jean"
+msgstr "Rakoto Jean"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_list
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_search
+msgid "Received"
+msgstr "Noraisina"
+
+#. module: rm_donations
+#: model_terms:ir.actions.act_window,help:rm_donations.action_rm_donation_notice
+msgid ""
+"Record a gift received in person, or wait for the ones sent from the giving "
+"page."
+msgstr "Soraty ny fanomezana noraisina mivantana, na andraso ireo avy amin'ny pejy fanomezana."
+
+#. module: rm_donations
+#: model:ir.model.fields,help:rm_donations.field_rm_donation_notice__transaction_ref
+msgid ""
+"Reference the operator or the bank gave the donor, to find the payment on "
+"the statement."
+msgstr "Laharana fanondroana nomen'ny mpandraharaha na ny banky ny mpanome, hahitana ny fandoavana ao amin'ny tatitra."
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__request_type
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_search
+msgid "Request"
+msgstr "Fangatahana"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_form
+msgid "Reset"
+msgstr "Avereno"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_form
+msgid "Rhema Ambositra"
+msgstr "Rhema Ambositra"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_channel__swift
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "SWIFT / BIC"
+msgstr "SWIFT / BIC"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Send"
+msgstr "Alefaso"
+
+#. module: rm_donations
+#. odoo-javascript
+#: code:addons/rm_donations/static/src/js/donation.js:0
+msgid "Sending…"
+msgstr "Eo am-pandefasana…"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__channel_id
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_search
+msgid "Sent Through"
+msgstr "Nalefa tamin'ny"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Sent through *"
+msgstr "Nalefa tamin'ny *"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_channel__sequence
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_purpose__sequence
+msgid "Sequence"
+msgstr "Filaharana"
+
+#. module: rm_donations
+#: model:ir.actions.act_window,name:rm_donations.action_rm_donations_config_settings
+#: model:ir.ui.menu,name:rm_donations.menu_rm_donations_settings
+msgid "Settings"
+msgstr "Fandrindrana"
+
+#. module: rm_donations
+#: model:ir.model.fields,help:rm_donations.field_rm_donation_channel__instructions
+msgid "Short steps shown on the card, such as which menu to pick."
+msgstr "Dingana fohy aseho amin'ny karatra, ohatra hoe inona no safidiana."
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__source
+msgid "Source"
+msgstr "Fiaviana"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__state
+msgid "Status"
+msgstr "Sata"
+
+#. module: rm_donations
+#: model:ir.ui.view,website_meta_description:rm_donations.donation_page_ir_ui_view
+msgid ""
+"Support Rhema Madagascar by mobile money or bank transfer, or call us to "
+"give by phone."
+msgstr "Tohano ny Rhema Madagasikara amin'ny mobile money na famindrana amin'ny banky, na antsoy izahay hanomezana amin'ny finday."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.give_button
+msgid ""
+"Support the church and the radio by mobile money, bank transfer or by phone."
+msgstr "Tohano ny fiangonana sy ny radio amin'ny mobile money, famindrana amin'ny banky na amin'ny finday."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Tell us about your gift"
+msgstr "Ampahafantaro anay ny fanomezanao"
+
+#. module: rm_donations
+#. odoo-javascript
+#: code:addons/rm_donations/static/src/js/donation.js:0
+msgid ""
+"Thank you for your gift. Our team will check it and may call you to confirm."
+msgstr "Misaotra tamin'ny fanomezanao. Hohamarinin'ny ekipanay izany ary mety hiantso anao izahay hanamafisana."
+
+#. module: rm_donations
+#. odoo-javascript
+#: code:addons/rm_donations/static/src/js/donation.js:0
+msgid "Thank you. Our team will call you soon to arrange your gift."
+msgstr "Misaotra. Hiantso anao tsy ho ela ny ekipanay handamina ny fanomezanao."
+
+#. module: rm_donations
+#: model:ir.model.constraint,message:rm_donations.constraint_rm_donation_notice_amount_positive
+msgid "The amount cannot be negative."
+msgstr "Tsy azo atao latsaky ny aotra ny vola."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid ""
+"The reference in the confirmation message from your operator or bank. It "
+"helps us find your gift."
+msgstr "Ilay laharana fanondroana ao amin'ny hafatra fanamarinana avy amin'ny mpandraharaha na ny bankinao. Manampy anay hahita ny fanomezanao izany."
+
+#. module: rm_donations
+#. odoo-javascript
+#: code:addons/rm_donations/static/src/js/donation.js:0
+msgid "The ways to give could not be loaded. Please try again later."
+msgstr "Tsy afaka nampidirina ny fomba fanomezana. Andramo indray rehefa afaka kelikely."
+
+#. module: rm_donations
+#. odoo-python
+#: code:addons/rm_donations/models/rm_donation_notice.py:0
+msgid "This notice is already cancelled."
+msgstr "Efa nofoanana ity fampahafantarana ity."
+
+#. module: rm_donations
+#: model:rm.donation.purpose,name:rm_donations.purpose_tithe
+msgid "Tithe"
+msgstr "Ampahafolony"
+
+#. module: rm_donations
+#: model:ir.actions.act_window,name:rm_donations.action_rm_donation_notice_todo
+#: model:ir.model.fields.selection,name:rm_donations.selection__rm_donation_notice__state__new
+#: model:ir.ui.menu,name:rm_donations.menu_rm_donation_notice_todo
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_search
+msgid "To Process"
+msgstr "Hokarakaraina"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_list
+msgid "Total"
+msgstr "Totaliny"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__town
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Town / Region"
+msgstr "Tanàna / Faritra"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__transaction_ref
+msgid "Transaction Reference"
+msgstr "Laharana fanondroana"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Transaction reference"
+msgstr "Laharana fanondroana"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_channel__kind
+msgid "Type"
+msgstr "Karazana"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_channel__ussd_code
+msgid "USSD Code"
+msgstr "Kaody USSD"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_form
+msgid "Way to Give"
+msgstr "Fomba fanomezana"
+
+#. module: rm_donations
+#: model:ir.actions.act_window,name:rm_donations.action_rm_donation_channel
+#: model:ir.ui.menu,name:rm_donations.menu_rm_donation_channel
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_list
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_search
+msgid "Ways to Give"
+msgstr "Fomba fanomezana"
+
+#. module: rm_donations
+#: model:ir.model.fields.selection,name:rm_donations.selection__rm_donation_notice__source__website
+msgid "Website"
+msgstr "Tranonkala"
+
+#. module: rm_donations
+#: model_terms:ir.actions.act_window,help:rm_donations.action_rm_donation_purpose
+msgid ""
+"What a gift can be for, such as tithe, offering or the radio. Donors pick\n"
+"           one when they tell the church about their gift."
+msgstr "Izay ilana ny fanomezana, ohatra ampahafolony, fanatitra na ny radio. Mifidy iray amin'ireo ny mpanome rehefa mampahafantatra ny fanomezany amin'ny fiangonana."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_form
+msgid "What the team found on the statement or agreed with the donor."
+msgstr "Izay hitan'ny ekipa tao amin'ny tatitra na nifanarahany tamin'ny mpanome."
+
+#. module: rm_donations
+#: model:ir.model.fields,help:rm_donations.field_rm_donation_notice__internal_note
+msgid ""
+"What the team found or agreed with the donor. Never shown on the website."
+msgstr "Izay hitan'ny ekipa na nifanarahany tamin'ny mpanome. Tsy aseho amin'ny tranonkala mihitsy."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_form
+msgid "What the visitor wrote with the notice."
+msgstr "Izay nosoratan'ny mpitsidika niaraka tamin'ny fampahafantarana."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid ""
+"Your gifts carry the Word through the radio and support the life of the "
+"church."
+msgstr "Ny fanomezanareo no mitondra ny Teny amin'ny alalan'ny radio sy manohana ny fiainan'ny fiangonana."
+
+#. module: rm_donations
+#. odoo-javascript
+#: code:addons/rm_donations/static/src/js/donation.js:0
+msgid "Your message could not be sent. Please try again later."
+msgstr "Tsy lasa ny hafatrao. Andramo indray rehefa afaka kelikely."
+
+#. module: rm_donations
+#. odoo-python
+#: code:addons/rm_donations/controllers/main.py:0
+msgid "Your message is too long. Please shorten it."
+msgstr "Lava loatra ny hafatrao. Fohezo azafady."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.snippets
+msgid ""
+"donation, give, giving, tithe, offering, mobile money, mvola, bank, "
+"fanomezana, rakitra, church"
+msgstr "fanomezana, manome, ampahafolony, fanatitra, mobile money, mvola, banky, rakitra, fiangonana, donation, give"

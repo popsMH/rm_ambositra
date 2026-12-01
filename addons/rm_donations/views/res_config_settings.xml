@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<record id="res_config_settings_view_form" model="ir.ui.view">
+    <field name="name">res.config.settings.view.form.inherit.rm.donations</field>
+    <field name="model">res.config.settings</field>
+    <field name="priority" eval="92"/>
+    <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+    <field name="arch" type="xml">
+        <xpath expr="//form" position="inside">
+            <app data-string="Donations" string="Donations" name="rm_donations"
+                 groups="rm_donations.group_rm_donation_manager">
+                <block title="Giving Page" name="rm_donations_page_setting_container">
+                    <setting id="rm_donations_phone" string="Giving Phone"
+                             help="Number visitors call to give by phone or to ask about a gift. The call button is hidden while this is empty.">
+                        <field name="rm_donations_contact_phone" placeholder="+261 34 00 000 00"/>
+                    </setting>
+                </block>
+            </app>
+        </xpath>
+    </field>
+</record>
+
+<record id="action_rm_donations_config_settings" model="ir.actions.act_window">
+    <field name="name">Settings</field>
+    <field name="res_model">res.config.settings</field>
+    <field name="view_id" ref="res_config_settings_view_form"/>
+    <field name="view_mode">form</field>
+    <field name="target">inline</field>
+    <field name="context">{'module': 'rm_donations'}</field>
+</record>
+
+</odoo>

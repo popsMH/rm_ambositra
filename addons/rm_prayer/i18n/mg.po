@@ -1,0 +1,484 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* rm_prayer
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 10:01+0000\n"
+"PO-Revision-Date: 2026-12-01 10:01+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "034 XX XXX XX"
+msgstr "034 XX XXX XX"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid ""
+"<span>Share it on the prayer wall so others can pray too. Only your first "
+"name is shown, and our team reviews it first.</span>"
+msgstr "<span>Zarao eo amin'ny rindrim-bavaka mba hivavahan'ny hafa koa. Ny anaranao voalohany ihany no aseho, ary dinihin'ny ekipanay aloha.</span>"
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__active
+msgid "Active"
+msgstr "Mavitrika"
+
+#. module: rm_prayer
+#: model:ir.actions.act_window,name:rm_prayer.action_rm_prayer_request
+#: model:ir.ui.menu,name:rm_prayer.menu_rm_prayer_all
+msgid "All Requests"
+msgstr "Ny fangatahana rehetra"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Ambositra"
+msgstr "Ambositra"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_form
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_search
+msgid "Archived"
+msgstr "Voatahiry"
+
+#. module: rm_prayer
+#: model:ir.model.fields.selection,name:rm_prayer.selection__rm_prayer_request__source__church
+msgid "Church"
+msgstr "Fiangonana"
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__email
+msgid "Email"
+msgstr "Mailaka"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Enter your name"
+msgstr "Ampidiro ny anaranao"
+
+#. module: rm_prayer
+#: model:res.groups,comment:rm_prayer.group_rm_prayer_manager
+msgid "Everything the prayer team does, and may delete a request for good."
+msgstr "Izay rehetra ataon'ny ekipa mpivavaka, ary afaka mamafa tanteraka fangatahana."
+
+#. module: rm_prayer
+#: model:ir.model.fields,help:rm_prayer.field_rm_prayer_request__public_name
+msgid "First name only, which is all the wall ever shows of the visitor."
+msgstr "Ny anarana voalohany ihany, izay hany aseho momba ilay mpitsidika eo amin'ny rindrim-bavaka."
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_search
+msgid "Group By"
+msgstr "Sokajiana araka"
+
+#. module: rm_prayer
+#: model:ir.model.fields,help:rm_prayer.field_rm_prayer_request__prayer_count
+msgid "How many visitors pressed \"I prayed\" on the wall."
+msgstr "Isan'ny mpitsidika nanindry ny \"Nivavaka aho\" teo amin'ny rindrim-bavaka."
+
+#. module: rm_prayer
+#. odoo-javascript
+#: code:addons/rm_prayer/static/src/js/prayer.js:0
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "I prayed"
+msgstr "Nivavaka aho"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Loading…"
+msgstr "Eo am-pakana…"
+
+#. module: rm_prayer
+#: model:res.groups,name:rm_prayer.group_rm_prayer_manager
+msgid "Manager"
+msgstr "Mpitantana"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_form
+msgid "Mark as Prayed For"
+msgstr "Efa nivavahana"
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__share_publicly
+msgid "May Be Shared"
+msgstr "Azo zaraina"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_search
+msgid "My Activities"
+msgstr "Ny asako"
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__name
+msgid "Name"
+msgstr "Anarana"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Name *"
+msgstr "Anarana *"
+
+#. module: rm_prayer
+#. odoo-javascript
+#: code:addons/rm_prayer/static/src/js/prayer.js:0
+msgid "No prayer request has been shared yet."
+msgstr "Mbola tsy misy fangatahana vavaka nozaraina."
+
+#. module: rm_prayer
+#: model_terms:ir.actions.act_window,help:rm_prayer.action_rm_prayer_request
+msgid "No prayer request yet"
+msgstr "Mbola tsy misy fangatahana vavaka"
+
+#. module: rm_prayer
+#: model_terms:ir.actions.act_window,help:rm_prayer.action_rm_prayer_request_wall
+msgid "Nothing to review for the wall"
+msgstr "Tsy misy hodinihina ho an'ny rindrim-bavaka"
+
+#. module: rm_prayer
+#: model_terms:ir.actions.act_window,help:rm_prayer.action_rm_prayer_request_todo
+msgid "Nothing waiting"
+msgstr "Tsy misy miandry"
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__is_published
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_form
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_search
+msgid "On the Wall"
+msgstr "Eo amin'ny rindrim-bavaka"
+
+#. module: rm_prayer
+#. odoo-python
+#: code:addons/rm_prayer/models/rm_prayer_request.py:0
+msgid "Only a request the visitor agreed to share can go on the wall."
+msgstr "Ny fangatahana nekena hozaraina ihany no azo apetraka eo amin'ny rindrim-bavaka."
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid ""
+"Only our prayer team reads your request, unless you choose to share it on "
+"the prayer wall."
+msgstr "Ny ekipa mpivavaka ihany no mamaky ny fangatahanao, raha tsy misafidy ny hizara izany eo amin'ny rindrim-bavaka ianao."
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Optional. Leave it if you would like someone to call you."
+msgstr "Tsy voatery. Avelao raha tianao ny hisy hiantso anao."
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__phone
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Phone"
+msgstr "Finday"
+
+#. module: rm_prayer
+#. odoo-python
+#: code:addons/rm_prayer/controllers/main.py:0
+msgid "Please fill in all the required fields."
+msgstr "Fenoy azafady ireo saha tsy maintsy fenoina."
+
+#. module: rm_prayer
+#. odoo-python
+#: code:addons/rm_prayer/models/rm_prayer_request.py:0
+msgid "Pray for this request"
+msgstr "Ivavaho ity fangatahana ity"
+
+#. module: rm_prayer
+#. odoo-python
+#: code:addons/rm_prayer/models/rm_prayer_request.py:0
+msgid "Pray for this request and review it for the wall"
+msgstr "Ivavaho ity fangatahana ity ary diniho ho an'ny rindrim-bavaka"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Pray with the members of our community."
+msgstr "Miaraha mivavaka amin'ny mpikambana ao amin'ny fiaraha-monina."
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__prayer_count
+msgid "Prayed Along"
+msgstr "Niara-nivavaka"
+
+#. module: rm_prayer
+#: model:ir.model.fields.selection,name:rm_prayer.selection__rm_prayer_request__state__prayed
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_search
+msgid "Prayed For"
+msgstr "Efa nivavahana"
+
+#. module: rm_prayer
+#. odoo-python
+#: code:addons/rm_prayer/models/rm_prayer_request.py:0
+msgid "Prayed for."
+msgstr "Efa nivavahana."
+
+#. module: rm_prayer
+#: model:ir.module.category,name:rm_prayer.module_category_rm_prayer
+#: model:ir.ui.menu,name:rm_prayer.menu_rm_prayer_root
+msgid "Prayer"
+msgstr "Vavaka"
+
+#. module: rm_prayer
+#: model:ir.model,name:rm_prayer.model_rm_prayer_request
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_form
+msgid "Prayer Request"
+msgstr "Fangatahana vavaka"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.snippets
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_list
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_search
+msgid "Prayer Requests"
+msgstr "Fangatahana vavaka"
+
+#. module: rm_prayer
+#: model:res.groups,name:rm_prayer.group_rm_prayer_team
+msgid "Prayer Team"
+msgstr "Ekipa mpivavaka"
+
+#. module: rm_prayer
+#: model:ir.actions.act_window,name:rm_prayer.action_rm_prayer_request_wall
+#: model:ir.ui.menu,name:rm_prayer.menu_rm_prayer_wall
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_form
+msgid "Prayer Wall"
+msgstr "Rindrim-bavaka"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Prayer request *"
+msgstr "Fangatahana vavaka *"
+
+#. module: rm_prayer
+#. odoo-python
+#: code:addons/rm_prayer/models/rm_prayer_request.py:0
+msgid "Prayer request sent from the website by %s."
+msgstr "Fangatahana vavaka nalefan'i %s avy amin'ny tranonkala."
+
+#. module: rm_prayer
+#: model:ir.module.category,description:rm_prayer.module_category_rm_prayer
+msgid "Prayer requests sent from the website and the public prayer wall."
+msgstr "Fangatahana vavaka avy amin'ny tranonkala sy ny rindrim-bavaka ho an'ny besinimaro."
+
+#. module: rm_prayer
+#: model_terms:ir.actions.act_window,help:rm_prayer.action_rm_prayer_request_todo
+msgid ""
+"Prayer requests sent from the website land here until the team has\n"
+"           prayed for them."
+msgstr "Eto no tonga ny fangatahana vavaka avy amin'ny tranonkala mandra-pivavahan'ny ekipa ho azy."
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Prayer wall"
+msgstr "Rindrim-bavaka"
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__public_name
+msgid "Public Name"
+msgstr "Anarana aseho"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_form
+msgid "Publish on the Wall"
+msgstr "Apetraho eo amin'ny rindrim-bavaka"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_form
+msgid "Rasoa"
+msgstr "Rasoa"
+
+#. module: rm_prayer
+#: model:res.groups,comment:rm_prayer.group_rm_prayer_team
+msgid ""
+"Reads the prayer requests, marks them prayed for, and publishes on the wall "
+"those the visitor agreed to share."
+msgstr "Mamaky ny fangatahana vavaka, manamarika izay efa nivavahana, ary mametraka eo amin'ny rindrim-bavaka ireo nekena hozaraina."
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_list
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_search
+msgid "Received"
+msgstr "Noraisina"
+
+#. module: rm_prayer
+#: model_terms:ir.actions.act_window,help:rm_prayer.action_rm_prayer_request
+msgid ""
+"Record one received in person, or wait for those sent from the website."
+msgstr "Soraty izay noraisina mivantana, na andraso ireo avy amin'ny tranonkala."
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_form
+msgid "Remove from the Wall"
+msgstr "Esory amin'ny rindrim-bavaka"
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__request
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_form
+msgid "Request"
+msgstr "Fangatahana"
+
+#. module: rm_prayer
+#: model_terms:ir.actions.act_window,help:rm_prayer.action_rm_prayer_request_wall
+msgid ""
+"Requests whose sender agreed to share them wait here until someone\n"
+"           reviews the wording and publishes them."
+msgstr "Eto no miandry ny fangatahana nekena hozaraina mandra-pisy mandinika ny fanoratana azy sy mametraka azy."
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_form
+msgid "Reset"
+msgstr "Avereno"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Send"
+msgstr "Alefaso"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Send a prayer request"
+msgstr "Handefa fangatahana vavaka"
+
+#. module: rm_prayer
+#: model:ir.ui.view,website_meta_description:rm_prayer.prayer_page_ir_ui_view
+msgid ""
+"Send a prayer request to the Rhema Madagascar prayer team and pray with the "
+"community."
+msgstr "Andefaso fangatahana vavaka ny ekipa mpivavaka Rhema Madagasikara ary miaraha mivavaka amin'ny fiaraha-monina."
+
+#. module: rm_prayer
+#. odoo-javascript
+#: code:addons/rm_prayer/static/src/js/prayer.js:0
+msgid "Sending…"
+msgstr "Eo am-pandefasana…"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Share what is on your heart. Our prayer team will pray for you."
+msgstr "Zarao izay ao am-ponao. Hivavaka ho anao ny ekipa mpivavaka."
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_form
+msgid "Shown as"
+msgstr "Aseho ho"
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__source
+msgid "Source"
+msgstr "Fiaviana"
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__state
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_search
+msgid "Status"
+msgstr "Sata"
+
+#. module: rm_prayer
+#. odoo-javascript
+#: code:addons/rm_prayer/static/src/js/prayer.js:0
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Thank you for praying"
+msgstr "Misaotra nivavaka"
+
+#. module: rm_prayer
+#. odoo-javascript
+#: code:addons/rm_prayer/static/src/js/prayer.js:0
+msgid ""
+"Thank you. Our prayer team will pray for you, and will review your request "
+"before it appears on the wall."
+msgstr "Misaotra. Hivavaka ho anao ny ekipa mpivavaka, ary hodinihiny ny fangatahanao alohan'ny hisehoany eo amin'ny rindrim-bavaka."
+
+#. module: rm_prayer
+#. odoo-javascript
+#: code:addons/rm_prayer/static/src/js/prayer.js:0
+msgid "Thank you. Our prayer team will pray for you."
+msgstr "Misaotra. Hivavaka ho anao ny ekipa mpivavaka."
+
+#. module: rm_prayer
+#. odoo-javascript
+#: code:addons/rm_prayer/static/src/js/prayer.js:0
+msgid "The prayer wall could not be loaded. Please try again later."
+msgstr "Tsy afaka nampidirina ny rindrim-bavaka. Andramo indray rehefa afaka kelikely."
+
+#. module: rm_prayer
+#: model:ir.model.fields,help:rm_prayer.field_rm_prayer_request__share_publicly
+msgid ""
+"The visitor agreed to have this request shown on the prayer wall. Without it"
+" the request can never be published."
+msgstr "Nanaiky ilay mpitsidika ny hampisehoana ity fangatahana ity eo amin'ny rindrim-bavaka. Raha tsy izany dia tsy azo apetraka mihitsy."
+
+#. module: rm_prayer
+#: model:ir.actions.act_window,name:rm_prayer.action_rm_prayer_request_todo
+#: model:ir.model.fields.selection,name:rm_prayer.selection__rm_prayer_request__state__new
+#: model:ir.ui.menu,name:rm_prayer.menu_rm_prayer_todo
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_search
+msgid "To Pray"
+msgstr "Hivavahana"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_search
+msgid "To Review for the Wall"
+msgstr "Hodinihina ho an'ny rindrim-bavaka"
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__town
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Town / Region"
+msgstr "Tanàna / Faritra"
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__wall_text
+msgid "Wall Text"
+msgstr "Soratra eo amin'ny rindrim-bavaka"
+
+#. module: rm_prayer
+#: model:ir.model.fields.selection,name:rm_prayer.selection__rm_prayer_request__source__website
+msgid "Website"
+msgstr "Tranonkala"
+
+#. module: rm_prayer
+#: model:ir.model.fields,help:rm_prayer.field_rm_prayer_request__wall_text
+msgid ""
+"What the prayer wall shows. Starts as the visitor's own words; trim anything"
+" too personal before publishing."
+msgstr "Izay aseho eo amin'ny rindrim-bavaka. Ny tenin'ilay mpitsidika no fanombohany; esory izay manokana loatra alohan'ny hametrahana azy."
+
+#. module: rm_prayer
+#: model:ir.model.fields,help:rm_prayer.field_rm_prayer_request__request
+msgid ""
+"What the visitor asked for, as they wrote it. Never shown on the website."
+msgstr "Izay nangatahin'ilay mpitsidika, araka ny nanoratany azy. Tsy aseho amin'ny tranonkala mihitsy."
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_form
+msgid "What the wall shows. Remove anything too personal before publishing."
+msgstr "Izay aseho eo amin'ny rindrim-bavaka. Esory izay manokana loatra alohan'ny hametrahana azy."
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "What would you like us to pray for?"
+msgstr "Inona no tianao hivavahanay ho anao?"
+
+#. module: rm_prayer
+#. odoo-python
+#: code:addons/rm_prayer/models/rm_prayer_request.py:0
+msgid "Write the text the wall should show before publishing."
+msgstr "Soraty aloha ny soratra aseho eo amin'ny rindrim-bavaka vao mametraka azy."
+
+#. module: rm_prayer
+#. odoo-javascript
+#: code:addons/rm_prayer/static/src/js/prayer.js:0
+msgid "Your request could not be sent. Please try again later."
+msgstr "Tsy lasa ny fangatahanao. Andramo indray rehefa afaka kelikely."
+
+#. module: rm_prayer
+#. odoo-python
+#: code:addons/rm_prayer/controllers/main.py:0
+msgid "Your request is too long. Please shorten it."
+msgstr "Lava loatra ny fangatahanao. Fohezo azafady."

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<record id="view_rm_donation_channel_list" model="ir.ui.view">
+    <field name="name">rm.donation.channel.list</field>
+    <field name="model">rm.donation.channel</field>
+    <field name="arch" type="xml">
+        <list string="Ways to Give" decoration-muted="not active">
+            <field name="sequence" widget="handle"/>
+            <field name="name"/>
+            <field name="kind"/>
+            <field name="account_number"/>
+            <field name="account_holder"/>
+            <field name="ussd_code" optional="show"/>
+            <field name="active" widget="boolean_toggle"/>
+        </list>
+    </field>
+</record>
+
+<record id="view_rm_donation_channel_form" model="ir.ui.view">
+    <field name="name">rm.donation.channel.form</field>
+    <field name="model">rm.donation.channel</field>
+    <field name="arch" type="xml">
+        <form string="Way to Give">
+            <sheet>
+                <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                <field name="logo" widget="image" class="oe_avatar"/>
+                <div class="oe_title">
+                    <label for="name"/>
+                    <h1><field name="name" placeholder="MVola"/></h1>
+                </div>
+                <group>
+                    <group>
+                        <field name="kind" widget="radio"/>
+                        <field name="account_number" placeholder="034 00 000 00"/>
+                        <field name="account_holder" placeholder="Rhema Ambositra"/>
+                    </group>
+                    <group>
+                        <field name="ussd_code" placeholder="#111#" invisible="kind != 'mobile_money'"/>
+                        <field name="swift" invisible="kind != 'bank'"/>
+                        <field name="active" invisible="1"/>
+                    </group>
+                </group>
+                <group string="Instructions">
+                    <field name="instructions" nolabel="1" colspan="2"
+                           placeholder="Dial the code, choose Send money, then enter the number above."/>
+                </group>
+            </sheet>
+        </form>
+    </field>
+</record>
+
+<record id="view_rm_donation_channel_search" model="ir.ui.view">
+    <field name="name">rm.donation.channel.search</field>
+    <field name="model">rm.donation.channel</field>
+    <field name="arch" type="xml">
+        <search string="Ways to Give">
+            <field name="name"/>
+            <field name="account_number"/>
+            <filter name="mobile_money" string="Mobile Money" domain="[('kind', '=', 'mobile_money')]"/>
+            <filter name="bank" string="Bank Account" domain="[('kind', '=', 'bank')]"/>
+            <separator/>
+            <filter name="archived" string="Archived" domain="[('active', '=', False)]"/>
+        </search>
+    </field>
+</record>
+
+<record id="action_rm_donation_channel" model="ir.actions.act_window">
+    <field name="name">Ways to Give</field>
+    <field name="res_model">rm.donation.channel</field>
+    <field name="view_mode">list,form</field>
+    <field name="search_view_id" ref="view_rm_donation_channel_search"/>
+    <field name="help" type="html">
+        <p class="o_view_nocontent_smiling_face">Add a mobile money number or a bank account</p>
+        <p>Each one appears on the giving page with its number and a button to copy it.</p>
+    </field>
+</record>
+
+</odoo>

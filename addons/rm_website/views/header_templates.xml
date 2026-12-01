@@ -45,6 +45,11 @@
             Testimonies
         </t>
         <t t-call="rm_website.rhema_nav_link">
+            <t t-set="_rhema_url" t-valuef="/vavaka"/>
+            <t t-set="_rhema_icon" t-valuef="prayer"/>
+            Prayer
+        </t>
+        <t t-call="rm_website.rhema_nav_link">
             <t t-set="_rhema_url" t-valuef="/radio"/>
             <t t-set="_rhema_icon" t-valuef="radio"/>
             Radio

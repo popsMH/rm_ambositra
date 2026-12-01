@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<!--
+    Floating "Give" button shown on every page of the site: the giving icon
+    alone, opening a card that describes giving on hover or keyboard focus.
+    The card is part of the link, and touch screens without hover go straight
+    to the page.
+
+    Not gated on `editable`: Odoo sets it for every website designer, even
+    just browsing, which would hide the button from the church's own staff.
+    It is hidden by CSS only while the builder actually edits the page.
+
+    Placed inside #wrapwrap like rm_radio's bar so both live in the same
+    stacking context. It is hidden by CSS alone on a page that already shows
+    the giving section, and lifted above the radio bar while that one shows,
+    so no script and no per-page logic is involved.
+-->
+<template id="give_button" inherit_id="website.layout" name="Rhema Give Button">
+    <xpath expr="//div[@id='wrapwrap']" position="inside">
+        <t t-nocache="The link carries the language prefix of the request.">
+            <a t-att-href="url_for('/fanomezana')" class="o_rhema_give_fab o_not_editable" aria-label="Giving">
+                <div class="o_rhema_give_fab_card">
+                    <div class="o_rhema_give_fab_card_icon">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 14h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16"/><path d="m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"/><path d="m2 15 6 6"/><path d="M19.5 8.5c.7-.7 1.5-1.6 1.5-2.7A2.73 2.73 0 0 0 16 4a2.78 2.78 0 0 0-5 1.8c0 1.2.8 2 1.5 2.8L16 12Z"/></svg>
+                    </div>
+                    <div class="o_rhema_give_fab_card_title">Giving</div>
+                    <div class="o_rhema_give_fab_card_desc">Support the church and the radio by mobile money, bank transfer or by phone.</div>
+                    <div class="o_rhema_give_fab_card_cta">
+                        <span>Give</span>
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                    </div>
+                </div>
+                <span class="o_rhema_give_fab_btn">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 14h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 16"/><path d="m7 20 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"/><path d="m2 15 6 6"/><path d="M19.5 8.5c.7-.7 1.5-1.6 1.5-2.7A2.73 2.73 0 0 0 16 4a2.78 2.78 0 0 0-5 1.8c0 1.2.8 2 1.5 2.8L16 12Z"/></svg>
+                </span>
+            </a>
+        </t>
+    </xpath>
+</template>
+
+</odoo>

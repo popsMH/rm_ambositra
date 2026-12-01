@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<menuitem id="menu_rm_donations_root" name="Donations"
+          web_icon="rm_donations,static/description/icon.png"
+          groups="group_rm_donation_officer" sequence="62"/>
+
+<menuitem id="menu_rm_donation_notice_todo" name="To Process"
+          parent="menu_rm_donations_root" action="action_rm_donation_notice_todo" sequence="10"/>
+<menuitem id="menu_rm_donation_notice_all" name="All Notices"
+          parent="menu_rm_donations_root" action="action_rm_donation_notice" sequence="20"/>
+
+<menuitem id="menu_rm_donations_config" name="Configuration"
+          parent="menu_rm_donations_root" groups="group_rm_donation_manager" sequence="90"/>
+<menuitem id="menu_rm_donation_channel" name="Ways to Give"
+          parent="menu_rm_donations_config" action="action_rm_donation_channel" sequence="10"/>
+<menuitem id="menu_rm_donation_purpose" name="Purposes"
+          parent="menu_rm_donations_config" action="action_rm_donation_purpose" sequence="20"/>
+<menuitem id="menu_rm_donations_settings" name="Settings"
+          parent="menu_rm_donations_config" action="action_rm_donations_config_settings" sequence="90"/>
+
+</odoo>

@@ -1,6 +1,6 @@
 {
     'name': 'Rhema Madagascar Website',
-    'version': '18.0.1.5.0',
+    'version': '18.0.1.6.1',
     'summary': 'Custom header, footer and home page for the Rhema Madagascar website',
     'description': """
 Adds a Rhema Madagascar branded header and footer, selectable from the website
@@ -19,7 +19,7 @@ website snippets, and uses them as the default home page content.
     'category': 'Custom/Rhema Mada',
     # The header links to every page of the site by hand, so the modules that
     # serve those pages are dependencies: without them a nav item leads nowhere.
-    'depends': ['rm_base', 'rm_bible', 'rm_radio', 'website'],
+    'depends': ['rm_base', 'rm_bible', 'rm_donations', 'rm_prayer', 'rm_radio', 'website'],
     'data': [
         'views/frontend_to_backend_templates.xml',
         'views/header_templates.xml',

@@ -18,6 +18,25 @@
     }
 }
 
+// Five nav items in Malagasy overflow a small laptop screen at full size.
+@media (min-width: 992px) and (max-width: 1199.98px) {
+    .o_header_rhema {
+        .o_header_rhema_logo {
+            height: 56px;
+        }
+
+        #top_menu {
+            gap: 2px;
+        }
+
+        #top_menu .o_header_rhema_link {
+            gap: 6px;
+            padding: 8px 8px !important;
+            font-size: 15px;
+        }
+    }
+}
+
 .o_header_rhema, .o_header_mobile {
     .o_header_rhema_link {
         display: inline-flex;

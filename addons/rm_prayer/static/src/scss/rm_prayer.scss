@@ -1,0 +1,311 @@
+// Rhema Madagasikara - Prayer requests page
+// Colors follow the palette documented in .claude/CLAUDE.md.
+
+// Photo under a dark-to-orange overlay, built like the testimonies banner.
+.o_rhema_pry_banner {
+    border-radius: 18px;
+    background-color: #1A1A2E;
+
+    .o_rhema_pry_banner_bg {
+        object-fit: cover;
+    }
+
+    .o_rhema_pry_banner_overlay {
+        background: linear-gradient(90deg, rgba(26, 26, 46, .88), rgba(26, 26, 46, .6) 55%, rgba(234, 88, 12, .55));
+    }
+
+    .o_rhema_pry_banner_body {
+        gap: 16px;
+        padding: 32px;
+    }
+
+    .o_rhema_pry_banner_icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        width: 64px;
+        height: 64px;
+        border-radius: 12px;
+        background-color: rgba(255, 255, 255, .15);
+        color: #F39C12;
+    }
+
+    .o_rhema_pry_banner_title {
+        margin: 0;
+        color: #fff;
+        font-size: 30px;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+    }
+
+    .o_rhema_pry_banner_subtitle {
+        margin: 4px 0 0;
+        color: rgba(255, 255, 255, .88);
+        font-size: 18px;
+    }
+}
+
+.o_rhema_pry_body {
+    margin-top: 16px;
+}
+
+.o_rhema_pry_card {
+    padding: 24px;
+    background-color: #fff;
+    border: 1px solid rgba(0, 0, 0, .08);
+    border-radius: 14px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .05);
+
+    .o_rhema_pry_card_title {
+        margin: 0;
+        color: #1A1A2E;
+        font-size: 21px;
+        font-weight: 600;
+    }
+
+    .o_rhema_pry_card_text {
+        margin: 8px 0 20px;
+        color: #6B6B7B;
+        font-size: 16px;
+        line-height: 1.55;
+    }
+}
+
+.o_rhema_pry_field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+
+    .o_rhema_pry_label {
+        color: #1A1A2E;
+        font-size: 17px;
+        font-weight: 500;
+    }
+}
+
+.o_rhema_pry_input {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid rgba(0, 0, 0, .12);
+    border-radius: 9px;
+    background-color: #F9F9F9;
+    font-family: inherit;
+    font-size: 17px;
+    color: #1A1A2E;
+    outline: none;
+    transition: border-color .2s ease, box-shadow .2s ease;
+
+    &::placeholder {
+        color: #a6a6b3;
+    }
+
+    &:focus, &:focus-visible {
+        border-color: #F39C12;
+        box-shadow: 0 0 0 3px rgba(243, 156, 18, .18);
+    }
+}
+
+.o_rhema_pry_textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.o_rhema_pry_hint {
+    margin: 0;
+    color: rgba(107, 107, 123, .85);
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+.o_rhema_pry_check {
+    gap: 10px;
+    margin-bottom: 16px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background-color: #FFF5E6;
+    color: #1A1A2E;
+    font-size: 15px;
+    line-height: 1.5;
+    cursor: pointer;
+
+    input {
+        flex-shrink: 0;
+        width: 18px;
+        height: 18px;
+        margin-top: 2px;
+        accent-color: #F39C12;
+    }
+}
+
+.o_rhema_pry_form_feedback {
+    margin: 0 0 12px;
+    color: #b02a1a;
+    font-size: 16px;
+
+    &.o_rhema_pry_ok {
+        color: #1A1A2E;
+        font-weight: 500;
+    }
+
+    &:empty {
+        display: none;
+    }
+}
+
+.o_rhema_pry_btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.2;
+    white-space: nowrap;
+    transition: background-color .2s ease, border-color .2s ease, color .2s ease;
+
+    &:focus-visible {
+        outline: 3px solid rgba(243, 156, 18, .18);
+        outline-offset: 2px;
+    }
+}
+
+.o_rhema_pry_btn_primary {
+    border: 1px solid #F39C12;
+    background-color: #F39C12;
+    color: #fff;
+
+    &:hover {
+        border-color: #ea580c;
+        background-color: #ea580c;
+    }
+
+    &:disabled {
+        opacity: .6;
+    }
+}
+
+.o_rhema_pry_btn_outline {
+    border: 1px solid rgba(0, 0, 0, .15);
+    background-color: #fff;
+    color: #1A1A2E;
+
+    &:hover:not(:disabled) {
+        border-color: #F39C12;
+        background-color: rgba(243, 156, 18, .1);
+    }
+}
+
+.o_rhema_pry_wall_title {
+    margin: 0;
+    color: #1A1A2E;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.o_rhema_pry_wall_text {
+    margin: 6px 0 16px;
+    color: #6B6B7B;
+    font-size: 17px;
+}
+
+.o_rhema_pry_placeholder {
+    margin: 0;
+    padding: 24px 0;
+    color: #6B6B7B;
+    font-size: 17px;
+}
+
+.o_rhema_pry_wall {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.o_rhema_pry_item {
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid rgba(0, 0, 0, .08);
+    border-left: 4px solid #F39C12;
+    border-radius: 12px;
+
+    .o_rhema_pry_item_head {
+        gap: 12px;
+    }
+
+    .o_rhema_pry_item_name {
+        color: #1A1A2E;
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+    .o_rhema_pry_item_date {
+        color: #6B6B7B;
+        font-size: 14px;
+        white-space: nowrap;
+    }
+
+    .o_rhema_pry_item_text {
+        margin: 8px 0 14px;
+        color: #1A1A2E;
+        font-size: 17px;
+        line-height: 1.6;
+        white-space: pre-line;
+        overflow-wrap: anywhere;
+    }
+
+    .o_rhema_pry_pray {
+        padding: 7px 12px;
+        font-size: 15px;
+
+        svg {
+            color: #F39C12;
+        }
+
+        .o_rhema_pry_count {
+            padding: 1px 8px;
+            border-radius: 999px;
+            background-color: #FFECD1;
+            font-size: 13px;
+            font-weight: 600;
+        }
+
+        &.o_rhema_pry_prayed {
+            border-color: rgba(243, 156, 18, .35);
+            background-color: #FFF5E6;
+            opacity: 1;
+
+            svg {
+                fill: #F39C12;
+            }
+        }
+    }
+}
+
+@media (max-width: 767.98px) {
+    .o_rhema_pry_banner {
+        border-radius: 14px;
+
+        .o_rhema_pry_banner_body {
+            padding: 22px;
+        }
+
+        .o_rhema_pry_banner_title {
+            font-size: 24px;
+        }
+
+        .o_rhema_pry_banner_subtitle {
+            font-size: 17px;
+        }
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .o_rhema_pry_btn,
+    .o_rhema_pry_input {
+        transition: none;
+    }
+}

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<record id="view_rm_donation_notice_list" model="ir.ui.view">
+    <field name="name">rm.donation.notice.list</field>
+    <field name="model">rm.donation.notice</field>
+    <field name="arch" type="xml">
+        <list string="Notices" decoration-muted="state == 'cancelled'">
+            <field name="create_date" string="Received"/>
+            <field name="request_type"/>
+            <field name="donor_name"/>
+            <field name="phone"/>
+            <field name="amount" sum="Total"/>
+            <field name="currency_id" column_invisible="True"/>
+            <field name="channel_id"/>
+            <field name="purpose_id" optional="show"/>
+            <field name="transaction_ref" optional="hide"/>
+            <field name="source" optional="hide"/>
+            <field name="activity_ids" widget="list_activity" optional="show"/>
+            <field name="state" widget="badge"
+                   decoration-info="state == 'new'"
+                   decoration-success="state == 'confirmed'"/>
+        </list>
+    </field>
+</record>
+
+<record id="view_rm_donation_notice_form" model="ir.ui.view">
+    <field name="name">rm.donation.notice.form</field>
+    <field name="model">rm.donation.notice</field>
+    <field name="arch" type="xml">
+        <form string="Notice">
+            <header>
+                <button name="action_confirm" type="object" string="Mark as Received"
+                        class="btn-primary" invisible="state != 'new' or request_type != 'gift'"/>
+                <button name="action_confirm" type="object" string="Mark as Called"
+                        class="btn-primary" invisible="state != 'new' or request_type != 'callback'"/>
+                <button name="action_cancel" type="object" string="Cancel"
+                        invisible="state == 'cancelled'"/>
+                <button name="action_reset" type="object" string="Reset"
+                        invisible="state == 'new'"/>
+                <field name="state" widget="statusbar" statusbar_visible="new,confirmed"/>
+            </header>
+            <sheet>
+                <div class="oe_title">
+                    <label for="donor_name"/>
+                    <h1><field name="donor_name" placeholder="Rakoto Jean"/></h1>
+                </div>
+                <group>
+                    <group>
+                        <field name="request_type" widget="radio"/>
+                        <field name="phone" widget="phone"/>
+                        <field name="email" widget="email"/>
+                        <field name="town"/>
+                        <field name="source"/>
+                    </group>
+                    <group>
+                        <field name="amount" required="request_type == 'gift'"/>
+                        <field name="currency_id" groups="base.group_multi_currency"/>
+                        <field name="channel_id" required="request_type == 'gift'"/>
+                        <field name="purpose_id"/>
+                        <field name="transaction_ref" invisible="request_type != 'gift'"/>
+                        <field name="gift_date" invisible="request_type != 'gift'"/>
+                    </group>
+                </group>
+                <notebook>
+                    <page string="Message" name="message">
+                        <field name="message" placeholder="What the visitor wrote with the notice."/>
+                    </page>
+                    <page string="Follow-up" name="follow_up">
+                        <group>
+                            <field name="processed_by" invisible="not processed_by"/>
+                            <field name="processed_on" invisible="not processed_on"/>
+                        </group>
+                        <field name="internal_note"
+                               placeholder="What the team found on the statement or agreed with the donor."/>
+                    </page>
+                </notebook>
+            </sheet>
+            <chatter/>
+        </form>
+    </field>
+</record>
+
+<record id="view_rm_donation_notice_search" model="ir.ui.view">
+    <field name="name">rm.donation.notice.search</field>
+    <field name="model">rm.donation.notice</field>
+    <field name="arch" type="xml">
+        <search string="Notices">
+            <field name="donor_name"/>
+            <field name="phone"/>
+            <field name="transaction_ref"/>
+            <field name="channel_id"/>
+            <filter name="to_process" string="To Process" domain="[('state', '=', 'new')]"/>
+            <filter name="confirmed" string="Confirmed" domain="[('state', '=', 'confirmed')]"/>
+            <separator/>
+            <filter name="gifts" string="Gifts Made" domain="[('request_type', '=', 'gift')]"/>
+            <filter name="callbacks" string="Call Backs" domain="[('request_type', '=', 'callback')]"/>
+            <separator/>
+            <filter name="my_activities" string="My Activities" domain="[('activity_user_id', '=', uid)]"/>
+            <group expand="0" string="Group By">
+                <filter name="group_by_type" string="Request" context="{'group_by': 'request_type'}"/>
+                <filter name="group_by_channel" string="Sent Through" context="{'group_by': 'channel_id'}"/>
+                <filter name="group_by_purpose" string="Purpose" context="{'group_by': 'purpose_id'}"/>
+                <filter name="group_by_date" string="Received" context="{'group_by': 'create_date'}"/>
+            </group>
+        </search>
+    </field>
+</record>
+
+<record id="action_rm_donation_notice_todo" model="ir.actions.act_window">
+    <field name="name">To Process</field>
+    <field name="res_model">rm.donation.notice</field>
+    <field name="view_mode">list,form</field>
+    <field name="domain">[('state', '=', 'new')]</field>
+    <field name="search_view_id" ref="view_rm_donation_notice_search"/>
+    <field name="help" type="html">
+        <p class="o_view_nocontent_smiling_face">Nothing waiting</p>
+        <p>Gifts visitors report and call-back requests from the giving page land
+           here until someone checks or calls.</p>
+    </field>
+</record>
+
+<record id="action_rm_donation_notice" model="ir.actions.act_window">
+    <field name="name">All Notices</field>
+    <field name="res_model">rm.donation.notice</field>
+    <field name="view_mode">list,form</field>
+    <field name="search_view_id" ref="view_rm_donation_notice_search"/>
+    <field name="help" type="html">
+        <p class="o_view_nocontent_smiling_face">No notice yet</p>
+        <p>Record a gift received in person, or wait for the ones sent from the giving page.</p>
+    </field>
+</record>
+
+</odoo>

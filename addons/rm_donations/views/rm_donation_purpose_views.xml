@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<record id="view_rm_donation_purpose_list" model="ir.ui.view">
+    <field name="name">rm.donation.purpose.list</field>
+    <field name="model">rm.donation.purpose</field>
+    <field name="arch" type="xml">
+        <list string="Purposes" editable="bottom">
+            <field name="sequence" widget="handle"/>
+            <field name="name"/>
+            <field name="description"/>
+            <field name="active" widget="boolean_toggle"/>
+        </list>
+    </field>
+</record>
+
+<record id="action_rm_donation_purpose" model="ir.actions.act_window">
+    <field name="name">Purposes</field>
+    <field name="res_model">rm.donation.purpose</field>
+    <field name="view_mode">list</field>
+    <field name="context">{'active_test': False}</field>
+    <field name="help" type="html">
+        <p class="o_view_nocontent_smiling_face">Add a purpose</p>
+        <p>What a gift can be for, such as tithe, offering or the radio. Donors pick
+           one when they tell the church about their gift.</p>
+    </field>
+</record>
+
+</odoo>

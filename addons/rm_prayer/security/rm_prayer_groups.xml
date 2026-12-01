@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<data noupdate="1">
+
+    <record id="module_category_rm_prayer" model="ir.module.category">
+        <field name="name">Prayer</field>
+        <field name="description">Prayer requests sent from the website and the public prayer wall.</field>
+        <field name="sequence">84</field>
+    </record>
+
+    <record id="group_rm_prayer_team" model="res.groups">
+        <field name="name">Prayer Team</field>
+        <field name="category_id" ref="module_category_rm_prayer"/>
+        <field name="comment">Reads the prayer requests, marks them prayed for, and publishes on the wall those the visitor agreed to share.</field>
+    </record>
+
+    <record id="group_rm_prayer_manager" model="res.groups">
+        <field name="name">Manager</field>
+        <field name="category_id" ref="module_category_rm_prayer"/>
+        <field name="implied_ids" eval="[(4, ref('group_rm_prayer_team'))]"/>
+        <field name="comment">Everything the prayer team does, and may delete a request for good.</field>
+    </record>
+
+    <!-- Whoever installs the module joins the prayer team, otherwise the
+         request activities would have nobody to go to. -->
+    <record id="base.user_admin" model="res.users">
+        <field name="groups_id" eval="[(4, ref('group_rm_prayer_manager'))]"/>
+    </record>
+
+</data>
+
+</odoo>

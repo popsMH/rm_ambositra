@@ -1,0 +1,11 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_rm_donation_channel_public,rm.donation.channel public,model_rm_donation_channel,base.group_public,1,0,0,0
+access_rm_donation_channel_portal,rm.donation.channel portal,model_rm_donation_channel,base.group_portal,1,0,0,0
+access_rm_donation_channel_user,rm.donation.channel user,model_rm_donation_channel,base.group_user,1,0,0,0
+access_rm_donation_channel_manager,rm.donation.channel manager,model_rm_donation_channel,group_rm_donation_manager,1,1,1,1
+access_rm_donation_purpose_public,rm.donation.purpose public,model_rm_donation_purpose,base.group_public,1,0,0,0
+access_rm_donation_purpose_portal,rm.donation.purpose portal,model_rm_donation_purpose,base.group_portal,1,0,0,0
+access_rm_donation_purpose_user,rm.donation.purpose user,model_rm_donation_purpose,base.group_user,1,0,0,0
+access_rm_donation_purpose_manager,rm.donation.purpose manager,model_rm_donation_purpose,group_rm_donation_manager,1,1,1,1
+access_rm_donation_notice_officer,rm.donation.notice officer,model_rm_donation_notice,group_rm_donation_officer,1,1,1,0
+access_rm_donation_notice_manager,rm.donation.notice manager,model_rm_donation_notice,group_rm_donation_manager,1,1,1,1

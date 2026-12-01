@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<data noupdate="1">
+
+    <record id="module_category_rm_donations" model="ir.module.category">
+        <field name="name">Donations</field>
+        <field name="description">Follow-up of the gifts and call-back requests sent from the giving page.</field>
+        <field name="sequence">82</field>
+    </record>
+
+    <record id="group_rm_donation_officer" model="res.groups">
+        <field name="name">Officer</field>
+        <field name="category_id" ref="module_category_rm_donations"/>
+        <field name="comment">Checks the gifts visitors report, and calls back those who asked.</field>
+    </record>
+
+    <record id="group_rm_donation_manager" model="res.groups">
+        <field name="name">Manager</field>
+        <field name="category_id" ref="module_category_rm_donations"/>
+        <field name="implied_ids" eval="[(4, ref('group_rm_donation_officer'))]"/>
+        <field name="comment">Everything an officer does, and manages the numbers, accounts and purposes shown on the giving page.</field>
+    </record>
+
+    <!-- Whoever installs the module is the first officer, otherwise the
+         notice activities would have nobody to go to. -->
+    <record id="base.user_admin" model="res.users">
+        <field name="groups_id" eval="[(4, ref('group_rm_donation_manager'))]"/>
+    </record>
+
+</data>
+
+</odoo>

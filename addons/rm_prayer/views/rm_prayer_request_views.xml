@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<record id="view_rm_prayer_request_list" model="ir.ui.view">
+    <field name="name">rm.prayer.request.list</field>
+    <field name="model">rm.prayer.request</field>
+    <field name="arch" type="xml">
+        <list string="Prayer Requests" decoration-muted="state == 'prayed'">
+            <field name="create_date" string="Received"/>
+            <field name="name"/>
+            <field name="request"/>
+            <field name="phone" optional="hide"/>
+            <field name="town" optional="hide"/>
+            <field name="share_publicly" optional="show"/>
+            <field name="is_published" optional="show"/>
+            <field name="prayer_count" optional="hide"/>
+            <field name="activity_ids" widget="list_activity" optional="show"/>
+            <field name="state" widget="badge"
+                   decoration-info="state == 'new'"
+                   decoration-success="state == 'prayed'"/>
+        </list>
+    </field>
+</record>
+
+<record id="view_rm_prayer_request_form" model="ir.ui.view">
+    <field name="name">rm.prayer.request.form</field>
+    <field name="model">rm.prayer.request</field>
+    <field name="arch" type="xml">
+        <form string="Prayer Request">
+            <header>
+                <button name="action_mark_prayed" type="object" string="Mark as Prayed For"
+                        class="btn-primary" invisible="state != 'new'"/>
+                <button name="action_publish" type="object" string="Publish on the Wall"
+                        invisible="is_published or not share_publicly"/>
+                <button name="action_unpublish" type="object" string="Remove from the Wall"
+                        invisible="not is_published"/>
+                <button name="action_reset" type="object" string="Reset"
+                        invisible="state == 'new'"/>
+                <field name="state" widget="statusbar"/>
+            </header>
+            <sheet>
+                <widget name="web_ribbon" title="On the Wall" invisible="not is_published"/>
+                <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" invisible="active"/>
+                <div class="oe_title">
+                    <label for="name"/>
+                    <h1><field name="name" placeholder="Rasoa"/></h1>
+                </div>
+                <group>
+                    <group>
+                        <field name="phone" widget="phone"/>
+                        <field name="email" widget="email"/>
+                        <field name="town"/>
+                    </group>
+                    <group>
+                        <field name="source"/>
+                        <field name="share_publicly"/>
+                        <field name="prayer_count" invisible="not is_published and not prayer_count"/>
+                        <field name="is_published" invisible="1"/>
+                        <field name="active" invisible="1"/>
+                    </group>
+                </group>
+                <group string="Request">
+                    <field name="request" nolabel="1" colspan="2"/>
+                </group>
+                <group string="Prayer Wall" invisible="not share_publicly">
+                    <field name="public_name" string="Shown as"/>
+                    <field name="wall_text" nolabel="1" colspan="2"
+                           placeholder="What the wall shows. Remove anything too personal before publishing."/>
+                </group>
+            </sheet>
+            <chatter/>
+        </form>
+    </field>
+</record>
+
+<record id="view_rm_prayer_request_search" model="ir.ui.view">
+    <field name="name">rm.prayer.request.search</field>
+    <field name="model">rm.prayer.request</field>
+    <field name="arch" type="xml">
+        <search string="Prayer Requests">
+            <field name="name"/>
+            <field name="request"/>
+            <field name="town"/>
+            <filter name="to_pray" string="To Pray" domain="[('state', '=', 'new')]"/>
+            <filter name="prayed" string="Prayed For" domain="[('state', '=', 'prayed')]"/>
+            <separator/>
+            <filter name="wall_review" string="To Review for the Wall"
+                    domain="[('share_publicly', '=', True), ('is_published', '=', False)]"/>
+            <filter name="on_wall" string="On the Wall" domain="[('is_published', '=', True)]"/>
+            <separator/>
+            <filter name="my_activities" string="My Activities" domain="[('activity_user_id', '=', uid)]"/>
+            <separator/>
+            <filter name="archived" string="Archived" domain="[('active', '=', False)]"/>
+            <group expand="0" string="Group By">
+                <filter name="group_by_state" string="Status" context="{'group_by': 'state'}"/>
+                <filter name="group_by_date" string="Received" context="{'group_by': 'create_date'}"/>
+            </group>
+        </search>
+    </field>
+</record>
+
+<record id="action_rm_prayer_request_todo" model="ir.actions.act_window">
+    <field name="name">To Pray</field>
+    <field name="res_model">rm.prayer.request</field>
+    <field name="view_mode">list,form</field>
+    <field name="domain">[('state', '=', 'new')]</field>
+    <field name="search_view_id" ref="view_rm_prayer_request_search"/>
+    <field name="help" type="html">
+        <p class="o_view_nocontent_smiling_face">Nothing waiting</p>
+        <p>Prayer requests sent from the website land here until the team has
+           prayed for them.</p>
+    </field>
+</record>
+
+<record id="action_rm_prayer_request_wall" model="ir.actions.act_window">
+    <field name="name">Prayer Wall</field>
+    <field name="res_model">rm.prayer.request</field>
+    <field name="view_mode">list,form</field>
+    <field name="domain">[('share_publicly', '=', True)]</field>
+    <field name="context">{'search_default_wall_review': 1}</field>
+    <field name="search_view_id" ref="view_rm_prayer_request_search"/>
+    <field name="help" type="html">
+        <p class="o_view_nocontent_smiling_face">Nothing to review for the wall</p>
+        <p>Requests whose sender agreed to share them wait here until someone
+           reviews the wording and publishes them.</p>
+    </field>
+</record>
+
+<record id="action_rm_prayer_request" model="ir.actions.act_window">
+    <field name="name">All Requests</field>
+    <field name="res_model">rm.prayer.request</field>
+    <field name="view_mode">list,form</field>
+    <field name="search_view_id" ref="view_rm_prayer_request_search"/>
+    <field name="help" type="html">
+        <p class="o_view_nocontent_smiling_face">No prayer request yet</p>
+        <p>Record one received in person, or wait for those sent from the website.</p>
+    </field>
+</record>
+
+<menuitem id="menu_rm_prayer_root" name="Prayer"
+          web_icon="rm_prayer,static/description/icon.png"
+          groups="group_rm_prayer_team" sequence="63"/>
+<menuitem id="menu_rm_prayer_todo" name="To Pray"
+          parent="menu_rm_prayer_root" action="action_rm_prayer_request_todo" sequence="10"/>
+<menuitem id="menu_rm_prayer_wall" name="Prayer Wall"
+          parent="menu_rm_prayer_root" action="action_rm_prayer_request_wall" sequence="20"/>
+<menuitem id="menu_rm_prayer_all" name="All Requests"
+          parent="menu_rm_prayer_root" action="action_rm_prayer_request" sequence="30"/>
+
+</odoo>

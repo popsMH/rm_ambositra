@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<template id="snippets" inherit_id="website.snippets" name="Rhema Prayer Snippets">
+    <xpath expr="//snippets[@id='snippet_structure']" position="inside">
+        <t t-snippet="rm_prayer.s_rhema_prayer" string="Prayer Requests" group="people">
+            <keywords>prayer, pray, request, wall, intercession, vavaka, fangatahana, church</keywords>
+        </t>
+    </xpath>
+</template>
+
+</odoo>

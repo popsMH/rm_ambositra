@@ -1,0 +1,484 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* rm_prayer
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 10:01+0000\n"
+"PO-Revision-Date: 2026-12-01 10:01+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "034 XX XXX XX"
+msgstr "034 XX XXX XX"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid ""
+"<span>Share it on the prayer wall so others can pray too. Only your first "
+"name is shown, and our team reviews it first.</span>"
+msgstr "<span>Partagez-la sur le mur de prière pour que d'autres prient aussi. Seul votre prénom est affiché, et notre équipe la relit d'abord.</span>"
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__active
+msgid "Active"
+msgstr "Actif"
+
+#. module: rm_prayer
+#: model:ir.actions.act_window,name:rm_prayer.action_rm_prayer_request
+#: model:ir.ui.menu,name:rm_prayer.menu_rm_prayer_all
+msgid "All Requests"
+msgstr "Toutes les demandes"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Ambositra"
+msgstr "Ambositra"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_form
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_search
+msgid "Archived"
+msgstr "Archivé"
+
+#. module: rm_prayer
+#: model:ir.model.fields.selection,name:rm_prayer.selection__rm_prayer_request__source__church
+msgid "Church"
+msgstr "Église"
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__email
+msgid "Email"
+msgstr "E-mail"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Enter your name"
+msgstr "Saisissez votre nom"
+
+#. module: rm_prayer
+#: model:res.groups,comment:rm_prayer.group_rm_prayer_manager
+msgid "Everything the prayer team does, and may delete a request for good."
+msgstr "Tout ce que fait l'équipe de prière, et peut supprimer définitivement une demande."
+
+#. module: rm_prayer
+#: model:ir.model.fields,help:rm_prayer.field_rm_prayer_request__public_name
+msgid "First name only, which is all the wall ever shows of the visitor."
+msgstr "Le prénom seulement, tout ce que le mur affiche jamais du visiteur."
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_search
+msgid "Group By"
+msgstr "Regrouper par"
+
+#. module: rm_prayer
+#: model:ir.model.fields,help:rm_prayer.field_rm_prayer_request__prayer_count
+msgid "How many visitors pressed \"I prayed\" on the wall."
+msgstr "Nombre de visiteurs ayant appuyé sur « J'ai prié » sur le mur."
+
+#. module: rm_prayer
+#. odoo-javascript
+#: code:addons/rm_prayer/static/src/js/prayer.js:0
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "I prayed"
+msgstr "J'ai prié"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Loading…"
+msgstr "Chargement…"
+
+#. module: rm_prayer
+#: model:res.groups,name:rm_prayer.group_rm_prayer_manager
+msgid "Manager"
+msgstr "Gestionnaire"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_form
+msgid "Mark as Prayed For"
+msgstr "Marquer comme prié"
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__share_publicly
+msgid "May Be Shared"
+msgstr "Peut être partagée"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_search
+msgid "My Activities"
+msgstr "Mes activités"
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__name
+msgid "Name"
+msgstr "Nom"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Name *"
+msgstr "Nom *"
+
+#. module: rm_prayer
+#. odoo-javascript
+#: code:addons/rm_prayer/static/src/js/prayer.js:0
+msgid "No prayer request has been shared yet."
+msgstr "Aucune demande de prière n'a encore été partagée."
+
+#. module: rm_prayer
+#: model_terms:ir.actions.act_window,help:rm_prayer.action_rm_prayer_request
+msgid "No prayer request yet"
+msgstr "Aucune demande de prière pour l'instant"
+
+#. module: rm_prayer
+#: model_terms:ir.actions.act_window,help:rm_prayer.action_rm_prayer_request_wall
+msgid "Nothing to review for the wall"
+msgstr "Rien à relire pour le mur"
+
+#. module: rm_prayer
+#: model_terms:ir.actions.act_window,help:rm_prayer.action_rm_prayer_request_todo
+msgid "Nothing waiting"
+msgstr "Rien en attente"
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__is_published
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_form
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_search
+msgid "On the Wall"
+msgstr "Sur le mur"
+
+#. module: rm_prayer
+#. odoo-python
+#: code:addons/rm_prayer/models/rm_prayer_request.py:0
+msgid "Only a request the visitor agreed to share can go on the wall."
+msgstr "Seule une demande que le visiteur a accepté de partager peut aller sur le mur."
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid ""
+"Only our prayer team reads your request, unless you choose to share it on "
+"the prayer wall."
+msgstr "Seule notre équipe de prière lit votre demande, sauf si vous choisissez de la partager sur le mur de prière."
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Optional. Leave it if you would like someone to call you."
+msgstr "Facultatif. Laissez-le si vous souhaitez qu'on vous appelle."
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__phone
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Phone"
+msgstr "Téléphone"
+
+#. module: rm_prayer
+#. odoo-python
+#: code:addons/rm_prayer/controllers/main.py:0
+msgid "Please fill in all the required fields."
+msgstr "Veuillez remplir tous les champs obligatoires."
+
+#. module: rm_prayer
+#. odoo-python
+#: code:addons/rm_prayer/models/rm_prayer_request.py:0
+msgid "Pray for this request"
+msgstr "Prier pour cette demande"
+
+#. module: rm_prayer
+#. odoo-python
+#: code:addons/rm_prayer/models/rm_prayer_request.py:0
+msgid "Pray for this request and review it for the wall"
+msgstr "Prier pour cette demande et la relire pour le mur"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Pray with the members of our community."
+msgstr "Priez avec les membres de notre communauté."
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__prayer_count
+msgid "Prayed Along"
+msgstr "Ont prié"
+
+#. module: rm_prayer
+#: model:ir.model.fields.selection,name:rm_prayer.selection__rm_prayer_request__state__prayed
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_search
+msgid "Prayed For"
+msgstr "Prié"
+
+#. module: rm_prayer
+#. odoo-python
+#: code:addons/rm_prayer/models/rm_prayer_request.py:0
+msgid "Prayed for."
+msgstr "Prié."
+
+#. module: rm_prayer
+#: model:ir.module.category,name:rm_prayer.module_category_rm_prayer
+#: model:ir.ui.menu,name:rm_prayer.menu_rm_prayer_root
+msgid "Prayer"
+msgstr "Prière"
+
+#. module: rm_prayer
+#: model:ir.model,name:rm_prayer.model_rm_prayer_request
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_form
+msgid "Prayer Request"
+msgstr "Demande de prière"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.snippets
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_list
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_search
+msgid "Prayer Requests"
+msgstr "Demandes de prière"
+
+#. module: rm_prayer
+#: model:res.groups,name:rm_prayer.group_rm_prayer_team
+msgid "Prayer Team"
+msgstr "Équipe de prière"
+
+#. module: rm_prayer
+#: model:ir.actions.act_window,name:rm_prayer.action_rm_prayer_request_wall
+#: model:ir.ui.menu,name:rm_prayer.menu_rm_prayer_wall
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_form
+msgid "Prayer Wall"
+msgstr "Mur de prière"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Prayer request *"
+msgstr "Demande de prière *"
+
+#. module: rm_prayer
+#. odoo-python
+#: code:addons/rm_prayer/models/rm_prayer_request.py:0
+msgid "Prayer request sent from the website by %s."
+msgstr "Demande de prière envoyée depuis le site par %s."
+
+#. module: rm_prayer
+#: model:ir.module.category,description:rm_prayer.module_category_rm_prayer
+msgid "Prayer requests sent from the website and the public prayer wall."
+msgstr "Demandes de prière envoyées depuis le site et mur de prière public."
+
+#. module: rm_prayer
+#: model_terms:ir.actions.act_window,help:rm_prayer.action_rm_prayer_request_todo
+msgid ""
+"Prayer requests sent from the website land here until the team has\n"
+"           prayed for them."
+msgstr "Les demandes de prière envoyées depuis le site arrivent ici jusqu'à ce que l'équipe ait prié pour elles."
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Prayer wall"
+msgstr "Mur de prière"
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__public_name
+msgid "Public Name"
+msgstr "Nom public"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_form
+msgid "Publish on the Wall"
+msgstr "Publier sur le mur"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_form
+msgid "Rasoa"
+msgstr "Rasoa"
+
+#. module: rm_prayer
+#: model:res.groups,comment:rm_prayer.group_rm_prayer_team
+msgid ""
+"Reads the prayer requests, marks them prayed for, and publishes on the wall "
+"those the visitor agreed to share."
+msgstr "Lit les demandes de prière, les marque comme priées et publie sur le mur celles que le visiteur a accepté de partager."
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_list
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_search
+msgid "Received"
+msgstr "Reçu"
+
+#. module: rm_prayer
+#: model_terms:ir.actions.act_window,help:rm_prayer.action_rm_prayer_request
+msgid ""
+"Record one received in person, or wait for those sent from the website."
+msgstr "Enregistrez une demande reçue en personne, ou attendez celles envoyées depuis le site."
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_form
+msgid "Remove from the Wall"
+msgstr "Retirer du mur"
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__request
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_form
+msgid "Request"
+msgstr "Demande"
+
+#. module: rm_prayer
+#: model_terms:ir.actions.act_window,help:rm_prayer.action_rm_prayer_request_wall
+msgid ""
+"Requests whose sender agreed to share them wait here until someone\n"
+"           reviews the wording and publishes them."
+msgstr "Les demandes que leur auteur a accepté de partager attendent ici qu'on relise leur texte et les publie."
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_form
+msgid "Reset"
+msgstr "Réinitialiser"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Send"
+msgstr "Envoyer"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Send a prayer request"
+msgstr "Envoyer une demande de prière"
+
+#. module: rm_prayer
+#: model:ir.ui.view,website_meta_description:rm_prayer.prayer_page_ir_ui_view
+msgid ""
+"Send a prayer request to the Rhema Madagascar prayer team and pray with the "
+"community."
+msgstr "Envoyez une demande de prière à l'équipe de prière de Rhema Madagascar et priez avec la communauté."
+
+#. module: rm_prayer
+#. odoo-javascript
+#: code:addons/rm_prayer/static/src/js/prayer.js:0
+msgid "Sending…"
+msgstr "Envoi…"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Share what is on your heart. Our prayer team will pray for you."
+msgstr "Partagez ce qui est sur votre cœur. Notre équipe de prière priera pour vous."
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_form
+msgid "Shown as"
+msgstr "Affiché comme"
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__source
+msgid "Source"
+msgstr "Origine"
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__state
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_search
+msgid "Status"
+msgstr "Statut"
+
+#. module: rm_prayer
+#. odoo-javascript
+#: code:addons/rm_prayer/static/src/js/prayer.js:0
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Thank you for praying"
+msgstr "Merci d'avoir prié"
+
+#. module: rm_prayer
+#. odoo-javascript
+#: code:addons/rm_prayer/static/src/js/prayer.js:0
+msgid ""
+"Thank you. Our prayer team will pray for you, and will review your request "
+"before it appears on the wall."
+msgstr "Merci. Notre équipe de prière priera pour vous et relira votre demande avant qu'elle n'apparaisse sur le mur."
+
+#. module: rm_prayer
+#. odoo-javascript
+#: code:addons/rm_prayer/static/src/js/prayer.js:0
+msgid "Thank you. Our prayer team will pray for you."
+msgstr "Merci. Notre équipe de prière priera pour vous."
+
+#. module: rm_prayer
+#. odoo-javascript
+#: code:addons/rm_prayer/static/src/js/prayer.js:0
+msgid "The prayer wall could not be loaded. Please try again later."
+msgstr "Le mur de prière n'a pas pu être chargé. Veuillez réessayer plus tard."
+
+#. module: rm_prayer
+#: model:ir.model.fields,help:rm_prayer.field_rm_prayer_request__share_publicly
+msgid ""
+"The visitor agreed to have this request shown on the prayer wall. Without it"
+" the request can never be published."
+msgstr "Le visiteur a accepté que cette demande soit affichée sur le mur de prière. Sans cela, elle ne peut jamais être publiée."
+
+#. module: rm_prayer
+#: model:ir.actions.act_window,name:rm_prayer.action_rm_prayer_request_todo
+#: model:ir.model.fields.selection,name:rm_prayer.selection__rm_prayer_request__state__new
+#: model:ir.ui.menu,name:rm_prayer.menu_rm_prayer_todo
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_search
+msgid "To Pray"
+msgstr "À prier"
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_search
+msgid "To Review for the Wall"
+msgstr "À relire pour le mur"
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__town
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "Town / Region"
+msgstr "Ville / Région"
+
+#. module: rm_prayer
+#: model:ir.model.fields,field_description:rm_prayer.field_rm_prayer_request__wall_text
+msgid "Wall Text"
+msgstr "Texte du mur"
+
+#. module: rm_prayer
+#: model:ir.model.fields.selection,name:rm_prayer.selection__rm_prayer_request__source__website
+msgid "Website"
+msgstr "Site web"
+
+#. module: rm_prayer
+#: model:ir.model.fields,help:rm_prayer.field_rm_prayer_request__wall_text
+msgid ""
+"What the prayer wall shows. Starts as the visitor's own words; trim anything"
+" too personal before publishing."
+msgstr "Ce que le mur de prière affiche. Reprend d'abord les mots du visiteur ; retirez ce qui est trop personnel avant de publier."
+
+#. module: rm_prayer
+#: model:ir.model.fields,help:rm_prayer.field_rm_prayer_request__request
+msgid ""
+"What the visitor asked for, as they wrote it. Never shown on the website."
+msgstr "Ce que le visiteur a demandé, tel qu'il l'a écrit. Jamais affiché sur le site."
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.view_rm_prayer_request_form
+msgid "What the wall shows. Remove anything too personal before publishing."
+msgstr "Ce que le mur affiche. Retirez ce qui est trop personnel avant de publier."
+
+#. module: rm_prayer
+#: model_terms:ir.ui.view,arch_db:rm_prayer.s_rhema_prayer
+msgid "What would you like us to pray for?"
+msgstr "Pour quoi souhaitez-vous que nous priions ?"
+
+#. module: rm_prayer
+#. odoo-python
+#: code:addons/rm_prayer/models/rm_prayer_request.py:0
+msgid "Write the text the wall should show before publishing."
+msgstr "Écrivez le texte que le mur doit afficher avant de publier."
+
+#. module: rm_prayer
+#. odoo-javascript
+#: code:addons/rm_prayer/static/src/js/prayer.js:0
+msgid "Your request could not be sent. Please try again later."
+msgstr "Votre demande n'a pas pu être envoyée. Veuillez réessayer plus tard."
+
+#. module: rm_prayer
+#. odoo-python
+#: code:addons/rm_prayer/controllers/main.py:0
+msgid "Your request is too long. Please shorten it."
+msgstr "Votre demande est trop longue. Veuillez la raccourcir."

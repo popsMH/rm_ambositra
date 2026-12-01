@@ -1,0 +1,895 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* rm_donations
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-01 10:43+0000\n"
+"PO-Revision-Date: 2026-12-01 10:43+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid ""
+"\"Every man according as he purposeth in his heart, so let him give; not "
+"grudgingly, or of necessity: for God loveth a cheerful giver.\""
+msgstr "\"Que chacun donne comme il l'a résolu en son cœur, sans tristesse ni contrainte ; car Dieu aime celui qui donne avec joie.\""
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_form
+msgid "#111#"
+msgstr "#111#"
+
+#. module: rm_donations
+#. odoo-python
+#: code:addons/rm_donations/models/rm_donation_notice.py:0
+msgid "%s asks to be called back about a gift."
+msgstr "%s demande à être rappelé·e au sujet d'un don."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.res_config_settings_view_form
+msgid "+261 34 00 000 00"
+msgstr "+261 34 00 000 00"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_form
+msgid "034 00 000 00"
+msgstr "034 00 000 00"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "034 XX XXX XX"
+msgstr "034 XX XXX XX"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "2 Corinthians 9:7"
+msgstr "2 Corinthiens 9:7"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "<span>Call me back</span>"
+msgstr "<span>Rappelez-moi</span>"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.give_button
+msgid "<span>Give</span>"
+msgstr "<span>Donner</span>"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "<span>I have given</span>"
+msgstr "<span>J'ai donné</span>"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_channel__account_holder
+msgid "Account Holder"
+msgstr "Titulaire du compte"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_channel__active
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_purpose__active
+msgid "Active"
+msgstr "Actif"
+
+#. module: rm_donations
+#: model_terms:ir.actions.act_window,help:rm_donations.action_rm_donation_channel
+msgid "Add a mobile money number or a bank account"
+msgstr "Ajoutez un numéro mobile money ou un compte bancaire"
+
+#. module: rm_donations
+#: model_terms:ir.actions.act_window,help:rm_donations.action_rm_donation_purpose
+msgid "Add a purpose"
+msgstr "Ajoutez une destination"
+
+#. module: rm_donations
+#: model:ir.actions.act_window,name:rm_donations.action_rm_donation_notice
+#: model:ir.ui.menu,name:rm_donations.menu_rm_donation_notice_all
+msgid "All Notices"
+msgstr "Tous les avis"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Already given?"
+msgstr "Vous avez déjà donné ?"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Ambositra"
+msgstr "Ambositra"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__amount
+msgid "Amount"
+msgstr "Montant"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Amount <span class=\"o_rhema_don_gift_only\">*</span>"
+msgstr "Montant <span class=\"o_rhema_don_gift_only\">*</span>"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_form
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_search
+msgid "Archived"
+msgstr "Archivé"
+
+#. module: rm_donations
+#: model:ir.model.fields.selection,name:rm_donations.selection__rm_donation_channel__kind__bank
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_search
+msgid "Bank Account"
+msgstr "Compte bancaire"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Bank Transfer"
+msgstr "Virement bancaire"
+
+#. module: rm_donations
+#: model:rm.donation.purpose,name:rm_donations.purpose_building
+msgid "Building Fund"
+msgstr "Fonds de construction"
+
+#. module: rm_donations
+#: model:ir.model.fields.selection,name:rm_donations.selection__rm_donation_notice__request_type__callback
+msgid "Call Back"
+msgstr "Rappel"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_search
+msgid "Call Backs"
+msgstr "Rappels"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Call me back"
+msgstr "Rappelez-moi"
+
+#. module: rm_donations
+#. odoo-python
+#: code:addons/rm_donations/models/rm_donation_notice.py:0
+msgid "Call this donor back"
+msgstr "Rappeler ce donateur"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid ""
+"Call us and we will arrange your gift with you, by phone or with a separate "
+"statement. Or leave your number and we will call you."
+msgstr "Appelez-nous et nous organiserons votre don avec vous, par téléphone ou par un relevé séparé. Ou laissez votre numéro et nous vous rappellerons."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_form
+msgid "Cancel"
+msgstr "Annuler"
+
+#. module: rm_donations
+#: model:ir.model.fields.selection,name:rm_donations.selection__rm_donation_notice__state__cancelled
+msgid "Cancelled"
+msgstr "Annulé"
+
+#. module: rm_donations
+#. odoo-python
+#: code:addons/rm_donations/models/rm_donation_notice.py:0
+msgid "Cancelled."
+msgstr "Annulé."
+
+#. module: rm_donations
+#. odoo-python
+#: code:addons/rm_donations/models/rm_donation_notice.py:0
+msgid "Check this gift on the account"
+msgstr "Vérifier ce don sur le compte"
+
+#. module: rm_donations
+#: model:res.groups,comment:rm_donations.group_rm_donation_officer
+msgid "Checks the gifts visitors report, and calls back those who asked."
+msgstr "Vérifie les dons signalés par les visiteurs et rappelle ceux qui l'ont demandé."
+
+#. module: rm_donations
+#. odoo-javascript
+#: code:addons/rm_donations/static/src/js/donation.js:0
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Choose…"
+msgstr "Choisissez…"
+
+#. module: rm_donations
+#: model:ir.model.fields.selection,name:rm_donations.selection__rm_donation_notice__source__church
+msgid "Church"
+msgstr "Église"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Close"
+msgstr "Fermer"
+
+#. module: rm_donations
+#: model:ir.ui.menu,name:rm_donations.menu_rm_donations_config
+msgid "Configuration"
+msgstr "Configuration"
+
+#. module: rm_donations
+#: model:ir.model.fields.selection,name:rm_donations.selection__rm_donation_notice__state__confirmed
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_search
+msgid "Confirmed"
+msgstr "Confirmé"
+
+#. module: rm_donations
+#: model:ir.model.fields,help:rm_donations.field_rm_donation_notice__state
+msgid ""
+"Confirmed means the money was found on the account for a gift, or that the "
+"visitor was called back for a call-back request."
+msgstr "Confirmé signifie que l'argent a été trouvé sur le compte pour un don, ou que le visiteur a été rappelé pour une demande de rappel."
+
+#. module: rm_donations
+#. odoo-python
+#: code:addons/rm_donations/models/rm_donation_notice.py:0
+msgid "Confirmed."
+msgstr "Confirmé."
+
+#. module: rm_donations
+#. odoo-javascript
+#: code:addons/rm_donations/static/src/js/donation.js:0
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Copied"
+msgstr "Copié"
+
+#. module: rm_donations
+#. odoo-javascript
+#: code:addons/rm_donations/static/src/js/donation.js:0
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Copy"
+msgstr "Copier"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__currency_id
+msgid "Currency"
+msgstr "Devise"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__gift_date
+msgid "Date Sent"
+msgstr "Date d'envoi"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Date sent"
+msgstr "Date d'envoi"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_purpose__description
+msgid "Description"
+msgstr "Description"
+
+#. module: rm_donations
+#. odoo-javascript
+#: code:addons/rm_donations/static/src/js/donation.js:0
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Dial"
+msgstr "Composer"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_form
+msgid "Dial the code, choose Send money, then enter the number above."
+msgstr "Composez le code, choisissez Envoyer de l'argent, puis saisissez le numéro ci-dessus."
+
+#. module: rm_donations
+#: model:ir.model,name:rm_donations.model_rm_donation_channel
+msgid "Donation Channel"
+msgstr "Moyen de don"
+
+#. module: rm_donations
+#: model:ir.model,name:rm_donations.model_rm_donation_notice
+msgid "Donation Notice"
+msgstr "Avis de don"
+
+#. module: rm_donations
+#: model:ir.model,name:rm_donations.model_rm_donation_purpose
+msgid "Donation Purpose"
+msgstr "Destination du don"
+
+#. module: rm_donations
+#: model:ir.module.category,name:rm_donations.module_category_rm_donations
+#: model:ir.ui.menu,name:rm_donations.menu_rm_donations_root
+#: model_terms:ir.ui.view,arch_db:rm_donations.res_config_settings_view_form
+msgid "Donations"
+msgstr "Dons"
+
+#. module: rm_donations
+#: model_terms:ir.actions.act_window,help:rm_donations.action_rm_donation_channel
+msgid ""
+"Each one appears on the giving page with its number and a button to copy it."
+msgstr "Chacun apparaît sur la page des dons avec son numéro et un bouton pour le copier."
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__email
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Email"
+msgstr "E-mail"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Enter your name"
+msgstr "Saisissez votre nom"
+
+#. module: rm_donations
+#: model:res.groups,comment:rm_donations.group_rm_donation_manager
+msgid ""
+"Everything an officer does, and manages the numbers, accounts and purposes "
+"shown on the giving page."
+msgstr "Tout ce que fait un responsable, et gère les numéros, comptes et destinations affichés sur la page des dons."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_form
+msgid "Follow-up"
+msgstr "Suivi"
+
+#. module: rm_donations
+#: model:ir.module.category,description:rm_donations.module_category_rm_donations
+msgid ""
+"Follow-up of the gifts and call-back requests sent from the giving page."
+msgstr "Suivi des dons et des demandes de rappel envoyés depuis la page des dons."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "For"
+msgstr "Pour"
+
+#. module: rm_donations
+#: model:ir.model.fields.selection,name:rm_donations.selection__rm_donation_notice__request_type__gift
+msgid "Gift Made"
+msgstr "Don effectué"
+
+#. module: rm_donations
+#: model:ir.model.fields,help:rm_donations.field_rm_donation_notice__request_type
+msgid ""
+"Gift Made: the visitor already sent money and tells the church so it can be "
+"checked. Call Back: the visitor asks to be called to arrange a gift by phone"
+" or by a separate statement."
+msgstr "Don effectué : le visiteur a déjà envoyé l'argent et le signale à l'église pour vérification. Rappel : le visiteur demande à être appelé pour organiser un don par téléphone ou par un relevé séparé."
+
+#. module: rm_donations
+#. odoo-python
+#: code:addons/rm_donations/models/rm_donation_notice.py:0
+msgid "Gift notice sent from the website by %s."
+msgstr "Avis de don envoyé depuis le site par %s."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_search
+msgid "Gifts Made"
+msgstr "Dons effectués"
+
+#. module: rm_donations
+#: model_terms:ir.actions.act_window,help:rm_donations.action_rm_donation_notice_todo
+msgid ""
+"Gifts visitors report and call-back requests from the giving page land\n"
+"           here until someone checks or calls."
+msgstr "Les dons signalés et les demandes de rappel de la page des dons arrivent ici jusqu'à ce que quelqu'un vérifie ou rappelle."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Give by phone"
+msgstr "Donner par téléphone"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.give_button
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+#: model_terms:ir.ui.view,arch_db:rm_donations.snippets
+msgid "Giving"
+msgstr "Dons"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.res_config_settings_view_form
+msgid "Giving Page"
+msgstr "Page des dons"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_res_config_settings__rm_donations_contact_phone
+#: model_terms:ir.ui.view,arch_db:rm_donations.res_config_settings_view_form
+msgid "Giving Phone"
+msgstr "Téléphone pour les dons"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_search
+msgid "Group By"
+msgstr "Regrouper par"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_channel__instructions
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_form
+msgid "Instructions"
+msgstr "Instructions"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__internal_note
+msgid "Internal Note"
+msgstr "Note interne"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Let us know"
+msgstr "Prévenez-nous"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid ""
+"Let us know about your gift so we can check it on our account and thank you."
+msgstr "Prévenez-nous de votre don pour que nous puissions le vérifier sur notre compte et vous remercier."
+
+#. module: rm_donations
+#: model:ir.model.fields,help:rm_donations.field_rm_donation_channel__swift
+msgid "Lets donors abroad send an international transfer. Hidden when empty."
+msgstr "Permet aux donateurs à l'étranger d'envoyer un virement international. Masqué s'il est vide."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Loading…"
+msgstr "Chargement…"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_channel__logo
+msgid "Logo"
+msgstr "Logo"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_form
+msgid "MVola"
+msgstr "MVola"
+
+#. module: rm_donations
+#: model:res.groups,name:rm_donations.group_rm_donation_manager
+msgid "Manager"
+msgstr "Gestionnaire"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_form
+msgid "Mark as Called"
+msgstr "Marquer comme rappelé"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_form
+msgid "Mark as Received"
+msgstr "Marquer comme reçu"
+
+#. module: rm_donations
+#: model:ir.model.fields,help:rm_donations.field_rm_donation_channel__ussd_code
+msgid ""
+"Menu code a phone dials to open the operator's service, such as #111#. The "
+"page turns it into a button that dials it."
+msgstr "Code que le téléphone compose pour ouvrir le service de l'opérateur, comme #111#. La page en fait un bouton qui le compose."
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__message
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_form
+msgid "Message"
+msgstr "Message"
+
+#. module: rm_donations
+#: model:ir.model.fields.selection,name:rm_donations.selection__rm_donation_channel__kind__mobile_money
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_search
+msgid "Mobile Money"
+msgstr "Mobile Money"
+
+#. module: rm_donations
+#: model:ir.model.fields,help:rm_donations.field_rm_donation_channel__account_number
+msgid "Mobile money number, or the bank account number (RIB) for a bank."
+msgstr "Numéro mobile money, ou numéro de compte (RIB) pour une banque."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_search
+msgid "My Activities"
+msgstr "Mes activités"
+
+#. module: rm_donations
+#. odoo-javascript
+#: code:addons/rm_donations/static/src/js/donation.js:0
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_channel__name
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__donor_name
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_purpose__name
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Name"
+msgstr "Nom"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Name *"
+msgstr "Nom *"
+
+#. module: rm_donations
+#: model_terms:ir.actions.act_window,help:rm_donations.action_rm_donation_notice
+msgid "No notice yet"
+msgstr "Aucun avis pour l'instant"
+
+#. module: rm_donations
+#: model_terms:ir.actions.act_window,help:rm_donations.action_rm_donation_notice_todo
+msgid "Nothing waiting"
+msgstr "Rien en attente"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_form
+msgid "Notice"
+msgstr "Avis"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_list
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_search
+msgid "Notices"
+msgstr "Avis"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_channel__account_number
+msgid "Number"
+msgstr "Numéro"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.res_config_settings_view_form
+msgid ""
+"Number visitors call to give by phone or to ask about a gift. The call "
+"button is hidden while this is empty."
+msgstr "Numéro que les visiteurs appellent pour donner par téléphone ou poser une question sur un don. Le bouton d'appel est masqué tant qu'il est vide."
+
+#. module: rm_donations
+#: model:ir.model.fields,help:rm_donations.field_res_config_settings__rm_donations_contact_phone
+msgid ""
+"Number visitors call to give by phone or to ask about a gift. The giving "
+"page hides its call button while this is empty."
+msgstr "Numéro que les visiteurs appellent pour donner par téléphone ou poser une question sur un don. La page des dons masque son bouton d'appel tant qu'il est vide."
+
+#. module: rm_donations
+#: model:rm.donation.purpose,name:rm_donations.purpose_offering
+msgid "Offering"
+msgstr "Offrande"
+
+#. module: rm_donations
+#: model:res.groups,name:rm_donations.group_rm_donation_officer
+msgid "Officer"
+msgstr "Responsable"
+
+#. module: rm_donations
+#: model:ir.model.fields,help:rm_donations.field_rm_donation_purpose__description
+msgid "One line under the purpose on the giving page."
+msgstr "Une ligne sous la destination sur la page des dons."
+
+#. module: rm_donations
+#. odoo-python
+#: code:addons/rm_donations/models/rm_donation_notice.py:0
+msgid "Only a notice still to process can be confirmed."
+msgstr "Seul un avis encore à traiter peut être confirmé."
+
+#. module: rm_donations
+#: model:ir.model.fields,help:rm_donations.field_rm_donation_channel__name
+msgid ""
+"Operator or bank, as shown on the giving page: MVola, Orange Money, BNI..."
+msgstr "Opérateur ou banque, tel qu'affiché sur la page des dons : MVola, Orange Money, BNI..."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Our team reads every message and answers by phone."
+msgstr "Notre équipe lit chaque message et répond par téléphone."
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__phone
+msgid "Phone"
+msgstr "Téléphone"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Phone *"
+msgstr "Téléphone *"
+
+#. module: rm_donations
+#. odoo-python
+#: code:addons/rm_donations/controllers/main.py:0
+msgid "Please choose how you sent your gift."
+msgstr "Veuillez choisir comment vous avez envoyé votre don."
+
+#. module: rm_donations
+#. odoo-python
+#: code:addons/rm_donations/controllers/main.py:0
+msgid "Please enter the amount you sent."
+msgstr "Veuillez saisir le montant envoyé."
+
+#. module: rm_donations
+#. odoo-python
+#: code:addons/rm_donations/controllers/main.py:0
+msgid "Please fill in all the required fields."
+msgstr "Veuillez remplir tous les champs obligatoires."
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__processed_by
+msgid "Processed By"
+msgstr "Traité par"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__processed_on
+msgid "Processed On"
+msgstr "Traité le"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__purpose_id
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_search
+msgid "Purpose"
+msgstr "Destination"
+
+#. module: rm_donations
+#: model:ir.actions.act_window,name:rm_donations.action_rm_donation_purpose
+#: model:ir.ui.menu,name:rm_donations.menu_rm_donation_purpose
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_purpose_list
+msgid "Purposes"
+msgstr "Destinations"
+
+#. module: rm_donations
+#: model:rm.donation.purpose,name:rm_donations.purpose_radio
+msgid "Radio Support"
+msgstr "Soutien à la radio"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_form
+msgid "Rakoto Jean"
+msgstr "Rakoto Jean"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_list
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_search
+msgid "Received"
+msgstr "Reçu"
+
+#. module: rm_donations
+#: model_terms:ir.actions.act_window,help:rm_donations.action_rm_donation_notice
+msgid ""
+"Record a gift received in person, or wait for the ones sent from the giving "
+"page."
+msgstr "Enregistrez un don reçu en personne, ou attendez ceux envoyés depuis la page des dons."
+
+#. module: rm_donations
+#: model:ir.model.fields,help:rm_donations.field_rm_donation_notice__transaction_ref
+msgid ""
+"Reference the operator or the bank gave the donor, to find the payment on "
+"the statement."
+msgstr "Référence donnée au donateur par l'opérateur ou la banque, pour retrouver le paiement sur le relevé."
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__request_type
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_search
+msgid "Request"
+msgstr "Demande"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_form
+msgid "Reset"
+msgstr "Réinitialiser"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_form
+msgid "Rhema Ambositra"
+msgstr "Rhema Ambositra"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_channel__swift
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "SWIFT / BIC"
+msgstr "SWIFT / BIC"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Send"
+msgstr "Envoyer"
+
+#. module: rm_donations
+#. odoo-javascript
+#: code:addons/rm_donations/static/src/js/donation.js:0
+msgid "Sending…"
+msgstr "Envoi…"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__channel_id
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_search
+msgid "Sent Through"
+msgstr "Envoyé via"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Sent through *"
+msgstr "Envoyé via *"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_channel__sequence
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_purpose__sequence
+msgid "Sequence"
+msgstr "Séquence"
+
+#. module: rm_donations
+#: model:ir.actions.act_window,name:rm_donations.action_rm_donations_config_settings
+#: model:ir.ui.menu,name:rm_donations.menu_rm_donations_settings
+msgid "Settings"
+msgstr "Paramètres"
+
+#. module: rm_donations
+#: model:ir.model.fields,help:rm_donations.field_rm_donation_channel__instructions
+msgid "Short steps shown on the card, such as which menu to pick."
+msgstr "Étapes courtes affichées sur la carte, comme le menu à choisir."
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__source
+msgid "Source"
+msgstr "Origine"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__state
+msgid "Status"
+msgstr "Statut"
+
+#. module: rm_donations
+#: model:ir.ui.view,website_meta_description:rm_donations.donation_page_ir_ui_view
+msgid ""
+"Support Rhema Madagascar by mobile money or bank transfer, or call us to "
+"give by phone."
+msgstr "Soutenez Rhema Madagascar par mobile money ou virement bancaire, ou appelez-nous pour donner par téléphone."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.give_button
+msgid ""
+"Support the church and the radio by mobile money, bank transfer or by phone."
+msgstr "Soutenez l'église et la radio par mobile money, virement bancaire ou par téléphone."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Tell us about your gift"
+msgstr "Parlez-nous de votre don"
+
+#. module: rm_donations
+#. odoo-javascript
+#: code:addons/rm_donations/static/src/js/donation.js:0
+msgid ""
+"Thank you for your gift. Our team will check it and may call you to confirm."
+msgstr "Merci pour votre don. Notre équipe va le vérifier et pourra vous appeler pour confirmer."
+
+#. module: rm_donations
+#. odoo-javascript
+#: code:addons/rm_donations/static/src/js/donation.js:0
+msgid "Thank you. Our team will call you soon to arrange your gift."
+msgstr "Merci. Notre équipe vous appellera bientôt pour organiser votre don."
+
+#. module: rm_donations
+#: model:ir.model.constraint,message:rm_donations.constraint_rm_donation_notice_amount_positive
+msgid "The amount cannot be negative."
+msgstr "Le montant ne peut pas être négatif."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid ""
+"The reference in the confirmation message from your operator or bank. It "
+"helps us find your gift."
+msgstr "La référence indiquée dans le message de confirmation de votre opérateur ou de votre banque. Elle nous aide à retrouver votre don."
+
+#. module: rm_donations
+#. odoo-javascript
+#: code:addons/rm_donations/static/src/js/donation.js:0
+msgid "The ways to give could not be loaded. Please try again later."
+msgstr "Les moyens de don n'ont pas pu être chargés. Veuillez réessayer plus tard."
+
+#. module: rm_donations
+#. odoo-python
+#: code:addons/rm_donations/models/rm_donation_notice.py:0
+msgid "This notice is already cancelled."
+msgstr "Cet avis est déjà annulé."
+
+#. module: rm_donations
+#: model:rm.donation.purpose,name:rm_donations.purpose_tithe
+msgid "Tithe"
+msgstr "Dîme"
+
+#. module: rm_donations
+#: model:ir.actions.act_window,name:rm_donations.action_rm_donation_notice_todo
+#: model:ir.model.fields.selection,name:rm_donations.selection__rm_donation_notice__state__new
+#: model:ir.ui.menu,name:rm_donations.menu_rm_donation_notice_todo
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_search
+msgid "To Process"
+msgstr "À traiter"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_list
+msgid "Total"
+msgstr "Total"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__town
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Town / Region"
+msgstr "Ville / Région"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_notice__transaction_ref
+msgid "Transaction Reference"
+msgstr "Référence de transaction"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid "Transaction reference"
+msgstr "Référence de transaction"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_channel__kind
+msgid "Type"
+msgstr "Type"
+
+#. module: rm_donations
+#: model:ir.model.fields,field_description:rm_donations.field_rm_donation_channel__ussd_code
+msgid "USSD Code"
+msgstr "Code USSD"
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_form
+msgid "Way to Give"
+msgstr "Moyen de don"
+
+#. module: rm_donations
+#: model:ir.actions.act_window,name:rm_donations.action_rm_donation_channel
+#: model:ir.ui.menu,name:rm_donations.menu_rm_donation_channel
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_list
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_channel_search
+msgid "Ways to Give"
+msgstr "Moyens de don"
+
+#. module: rm_donations
+#: model:ir.model.fields.selection,name:rm_donations.selection__rm_donation_notice__source__website
+msgid "Website"
+msgstr "Site web"
+
+#. module: rm_donations
+#: model_terms:ir.actions.act_window,help:rm_donations.action_rm_donation_purpose
+msgid ""
+"What a gift can be for, such as tithe, offering or the radio. Donors pick\n"
+"           one when they tell the church about their gift."
+msgstr "Ce à quoi un don peut servir : dîme, offrande ou radio. Les donateurs en choisissent une lorsqu'ils signalent leur don à l'église."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_form
+msgid "What the team found on the statement or agreed with the donor."
+msgstr "Ce que l'équipe a trouvé sur le relevé ou convenu avec le donateur."
+
+#. module: rm_donations
+#: model:ir.model.fields,help:rm_donations.field_rm_donation_notice__internal_note
+msgid ""
+"What the team found or agreed with the donor. Never shown on the website."
+msgstr "Ce que l'équipe a trouvé ou convenu avec le donateur. Jamais affiché sur le site."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.view_rm_donation_notice_form
+msgid "What the visitor wrote with the notice."
+msgstr "Ce que le visiteur a écrit avec l'avis."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.s_rhema_donation
+msgid ""
+"Your gifts carry the Word through the radio and support the life of the "
+"church."
+msgstr "Vos dons portent la Parole à travers la radio et soutiennent la vie de l'église."
+
+#. module: rm_donations
+#. odoo-javascript
+#: code:addons/rm_donations/static/src/js/donation.js:0
+msgid "Your message could not be sent. Please try again later."
+msgstr "Votre message n'a pas pu être envoyé. Veuillez réessayer plus tard."
+
+#. module: rm_donations
+#. odoo-python
+#: code:addons/rm_donations/controllers/main.py:0
+msgid "Your message is too long. Please shorten it."
+msgstr "Votre message est trop long. Veuillez le raccourcir."
+
+#. module: rm_donations
+#: model_terms:ir.ui.view,arch_db:rm_donations.snippets
+msgid ""
+"donation, give, giving, tithe, offering, mobile money, mvola, bank, "
+"fanomezana, rakitra, church"
+msgstr "don, donner, dîme, offrande, mobile money, mvola, banque, fanomezana, rakitra, église, donation"

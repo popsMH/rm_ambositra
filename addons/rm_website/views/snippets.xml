@@ -7,7 +7,7 @@
             <keywords>hero, banner, welcome, home, header, intro, church, rhema</keywords>
         </t>
         <t t-snippet="rm_website.s_rhema_features" string="Rhema Feature Cards" group="columns">
-            <keywords>cards, features, columns, links, bible, testimonies, radio</keywords>
+            <keywords>cards, features, columns, links, bible, testimonies, radio, prayer, vavaka</keywords>
         </t>
         <t t-snippet="rm_website.s_rhema_verse" string="Verse of the Day" group="text">
             <keywords>verse, quote, scripture, bible, daily, citation, banner</keywords>

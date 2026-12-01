@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<!--
+    The banner, intro and form are plain markup the client can reword from the
+    builder. The wall is left empty on purpose: rm_prayer/static/src/js/prayer.js
+    fills it from /vavaka/wall, so the page arch the builder saves never holds
+    a frozen copy of the requests.
+-->
+<template id="s_rhema_prayer" name="Rhema Prayer Requests">
+    <section class="s_rhema_prayer pt32 pb32" data-snippet="s_rhema_prayer" data-name="Rhema Prayer Requests">
+        <div class="container">
+            <!-- Banner photo: Patrick Fore on Unsplash (Unsplash License),
+                 https://unsplash.com/photos/b_SHPU5M3nk -->
+            <div class="o_rhema_pry_banner position-relative overflow-hidden">
+                <img src="/rm_prayer/static/src/img/prayer_banner.jpg" alt=""
+                     class="o_rhema_pry_banner_bg position-absolute top-0 start-0 w-100 h-100"/>
+                <div class="o_rhema_pry_banner_overlay position-absolute top-0 start-0 w-100 h-100"/>
+                <div class="o_rhema_pry_banner_body position-relative d-flex align-items-center">
+                    <span class="o_rhema_pry_banner_icon">
+                        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                    </span>
+                    <div>
+                        <h2 class="o_rhema_pry_banner_title">Prayer Requests</h2>
+                        <p class="o_rhema_pry_banner_subtitle">Share what is on your heart. Our prayer team will pray for you.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Wordings for what the script builds, kept as view terms so each
+                 is translated on its own: see rm_testimonies for why. -->
+            <div class="o_rhema_pry_wording d-none" aria-hidden="true">
+                <div data-wording="pray">I prayed</div>
+                <div data-wording="prayed">Thank you for praying</div>
+            </div>
+
+            <div class="row g-4 o_rhema_pry_body">
+                <div class="col-lg-5">
+                    <div class="o_rhema_pry_card">
+                        <h3 class="o_rhema_pry_card_title">Send a prayer request</h3>
+                        <p class="o_rhema_pry_card_text">Only our prayer team reads your request, unless you choose to share it on the prayer wall.</p>
+                        <form class="o_rhema_pry_form o_not_editable">
+                            <div class="o_rhema_pry_field">
+                                <label class="o_rhema_pry_label" for="rhema_pry_name">Name *</label>
+                                <input type="text" id="rhema_pry_name" name="name" class="o_rhema_pry_input"
+                                       placeholder="Enter your name" maxlength="80" required="required"/>
+                            </div>
+                            <div class="o_rhema_pry_field">
+                                <label class="o_rhema_pry_label" for="rhema_pry_phone">Phone</label>
+                                <input type="tel" id="rhema_pry_phone" name="phone" class="o_rhema_pry_input"
+                                       placeholder="034 XX XXX XX" maxlength="32"/>
+                                <p class="o_rhema_pry_hint">Optional. Leave it if you would like someone to call you.</p>
+                            </div>
+                            <div class="o_rhema_pry_field">
+                                <label class="o_rhema_pry_label" for="rhema_pry_town">Town / Region</label>
+                                <input type="text" id="rhema_pry_town" name="town" class="o_rhema_pry_input"
+                                       placeholder="Ambositra" maxlength="80"/>
+                            </div>
+                            <div class="o_rhema_pry_field">
+                                <label class="o_rhema_pry_label" for="rhema_pry_request">Prayer request *</label>
+                                <textarea id="rhema_pry_request" name="prayer" class="o_rhema_pry_input o_rhema_pry_textarea"
+                                          placeholder="What would you like us to pray for?" maxlength="3000" required="required"/>
+                            </div>
+                            <label class="o_rhema_pry_check d-flex align-items-start">
+                                <input type="checkbox" name="share"/>
+                                <span>Share it on the prayer wall so others can pray too. Only your first name is shown, and our team reviews it first.</span>
+                            </label>
+                            <p class="o_rhema_pry_form_feedback" role="status"/>
+                            <button type="submit" class="o_rhema_pry_btn o_rhema_pry_btn_primary w-100 justify-content-center">Send</button>
+                        </form>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <h3 class="o_rhema_pry_wall_title">Prayer wall</h3>
+                    <p class="o_rhema_pry_wall_text">Pray with the members of our community.</p>
+                    <div class="o_rhema_pry_wall o_not_editable" data-oe-readonly="true" aria-live="polite">
+                        <p class="o_rhema_pry_placeholder">Loading…</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</template>
+
+<record id="prayer_page" model="website.page">
+    <field name="url">/vavaka</field>
+    <field name="is_published" eval="True"/>
+    <field name="name">Prayer Requests</field>
+    <field name="type">qweb</field>
+    <field name="key">rm_prayer.prayer_page</field>
+    <field name="website_meta_description">Send a prayer request to the Rhema Madagascar prayer team and pray with the community.</field>
+    <field name="arch" type="xml">
+        <t name="Prayer Requests" t-name="rm_prayer.prayer_page">
+            <t t-call="website.layout">
+                <div id="wrap" class="oe_structure o_rhema_pry_page">
+                    <t t-call="rm_prayer.s_rhema_prayer"/>
+                </div>
+            </t>
+        </t>
+    </field>
+</record>
+
+</odoo>

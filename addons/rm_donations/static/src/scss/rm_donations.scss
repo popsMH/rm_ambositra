@@ -1,0 +1,632 @@
+// Rhema Madagasikara - Giving page
+// Colors follow the palette documented in .claude/CLAUDE.md.
+
+// Photo under an orange overlay, built like the testimonies banner.
+.o_rhema_don_banner {
+    border-radius: 18px;
+    background-color: #F39C12;
+
+    // Frames the hands passing the offering basket, low in the photo.
+    .o_rhema_don_banner_bg {
+        object-fit: cover;
+        object-position: 50% 57%;
+    }
+
+    .o_rhema_don_banner_overlay {
+        // Strong behind the text, light over the basket so the photo reads.
+        background: linear-gradient(90deg, rgba(243, 156, 18, .92), rgba(243, 156, 18, .6) 45%, rgba(234, 88, 12, .2));
+    }
+
+    .o_rhema_don_banner_body {
+        gap: 16px;
+        padding: 32px;
+    }
+
+    .o_rhema_don_banner_icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-shrink: 0;
+        width: 64px;
+        height: 64px;
+        border-radius: 12px;
+        background-color: rgba(255, 255, 255, .2);
+        color: #fff;
+    }
+
+    .o_rhema_don_banner_title {
+        margin: 0;
+        color: #fff;
+        font-size: 30px;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+    }
+
+    .o_rhema_don_banner_subtitle {
+        margin: 4px 0 0;
+        color: rgba(255, 255, 255, .92);
+        font-size: 18px;
+    }
+}
+
+.o_rhema_don_verse {
+    margin: 28px 0 8px;
+    padding: 4px 0 4px 20px;
+    border-left: 4px solid #F39C12;
+
+    p {
+        margin: 0;
+        color: #1A1A2E;
+        font-size: 18px;
+        font-style: italic;
+        line-height: 1.6;
+    }
+
+    footer {
+        margin-top: 6px;
+        color: #6B6B7B;
+        font-size: 15px;
+        font-weight: 500;
+    }
+}
+
+.o_rhema_don_group {
+    margin-top: 32px;
+
+    .o_rhema_don_group_title {
+        margin: 0 0 16px;
+        color: #1A1A2E;
+        font-size: 22px;
+        font-weight: 600;
+    }
+}
+
+.o_rhema_don_placeholder {
+    margin: 0;
+    padding: 24px 0;
+    color: #6B6B7B;
+    font-size: 17px;
+}
+
+.o_rhema_don_card {
+    gap: 12px;
+    padding: 22px;
+    background-color: #fff;
+    border: 1px solid rgba(0, 0, 0, .08);
+    border-radius: 14px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, .05);
+
+    .o_rhema_don_card_head {
+        gap: 12px;
+    }
+
+    .o_rhema_don_logo {
+        width: 40px;
+        height: 40px;
+        border-radius: 10px;
+        object-fit: contain;
+    }
+
+    .o_rhema_don_logo_text {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background-color: rgba(243, 156, 18, .12);
+        color: #F39C12;
+        font-size: 18px;
+        font-weight: 600;
+    }
+
+    .o_rhema_don_card_name {
+        margin: 0;
+        color: #1A1A2E;
+        font-size: 19px;
+        font-weight: 600;
+    }
+
+    .o_rhema_don_number {
+        gap: 10px;
+        padding: 10px 12px;
+        border-radius: 10px;
+        background-color: #FFF5E6;
+    }
+
+    .o_rhema_don_number_value {
+        min-width: 0;
+        color: #1A1A2E;
+        font-size: 20px;
+        font-weight: 600;
+        letter-spacing: .02em;
+        overflow-wrap: anywhere;
+    }
+
+    .o_rhema_don_detail {
+        margin: 0;
+        color: #1A1A2E;
+        font-size: 16px;
+
+        .o_rhema_don_detail_label {
+            margin-right: 6px;
+            color: #6B6B7B;
+        }
+
+        .o_rhema_don_detail_label::after {
+            content: ":";
+        }
+    }
+
+    .o_rhema_don_instructions {
+        margin: 0;
+        color: #6B6B7B;
+        font-size: 16px;
+        line-height: 1.55;
+        white-space: pre-line;
+    }
+
+    .o_rhema_don_dial {
+        align-self: flex-start;
+    }
+}
+
+.o_rhema_don_copy {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    gap: 6px;
+    padding: 6px 10px;
+    border: 1px solid rgba(243, 156, 18, .35);
+    border-radius: 8px;
+    background-color: #fff;
+    color: #1A1A2E;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+
+    &:hover {
+        border-color: #F39C12;
+    }
+
+    &.o_rhema_don_copied {
+        border-color: #F39C12;
+        background-color: #F39C12;
+        color: #fff;
+    }
+
+    &:focus-visible {
+        outline: 3px solid rgba(243, 156, 18, .18);
+        outline-offset: 2px;
+    }
+}
+
+.o_rhema_don_callouts {
+    margin-top: 16px;
+}
+
+.o_rhema_don_callout {
+    padding: 24px;
+    background-color: #FFF5E6;
+    border: 1px solid rgba(243, 156, 18, .2);
+    border-radius: 14px;
+
+    .o_rhema_don_callout_title {
+        margin: 0;
+        color: #1A1A2E;
+        font-size: 21px;
+        font-weight: 600;
+    }
+
+    .o_rhema_don_callout_text {
+        margin: 10px 0 16px;
+        color: #6B6B7B;
+        font-size: 17px;
+        line-height: 1.6;
+    }
+
+    .o_rhema_don_callout_actions {
+        gap: 12px;
+    }
+}
+
+.o_rhema_don_feedback {
+    margin: 16px 0 0;
+    color: #1A1A2E;
+    font-size: 17px;
+    font-weight: 500;
+
+    &:empty {
+        display: none;
+    }
+}
+
+.o_rhema_don_btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.2;
+    white-space: nowrap;
+    text-decoration: none;
+    transition: background-color .2s ease, border-color .2s ease, color .2s ease;
+
+    &:focus-visible {
+        outline: 3px solid rgba(243, 156, 18, .18);
+        outline-offset: 2px;
+    }
+}
+
+.o_rhema_don_btn_outline {
+    border: 1px solid rgba(0, 0, 0, .15);
+    background-color: #fff;
+    color: #1A1A2E;
+
+    &:hover {
+        border-color: #F39C12;
+        background-color: rgba(243, 156, 18, .1);
+        color: #1A1A2E;
+    }
+}
+
+.o_rhema_don_btn_primary {
+    border: 1px solid #F39C12;
+    background-color: #F39C12;
+    color: #fff;
+
+    &:hover {
+        border-color: #ea580c;
+        background-color: #ea580c;
+        color: #fff;
+    }
+
+    &:disabled {
+        opacity: .6;
+    }
+}
+
+.o_rhema_don_modal {
+    .o_rhema_don_modal_content {
+        border: none;
+        border-radius: 14px;
+    }
+
+    .o_rhema_don_modal_header {
+        align-items: flex-start;
+        gap: 16px;
+        padding: 24px 24px 0;
+        border-bottom: none;
+    }
+
+    .o_rhema_don_modal_title {
+        margin: 0;
+        color: #1A1A2E;
+        font-size: 21px;
+        font-weight: 600;
+    }
+
+    .o_rhema_don_modal_subtitle {
+        margin: 8px 0 0;
+        color: #6B6B7B;
+        font-size: 16px;
+        line-height: 1.5;
+    }
+
+    .modal-body {
+        padding: 20px 24px 24px;
+    }
+}
+
+// Segmented control: the radios stay real inputs for keyboards and screen
+// readers, only drawn as two tabs.
+.o_rhema_don_switch {
+    gap: 4px;
+    margin-bottom: 20px;
+    padding: 4px;
+    border-radius: 10px;
+    background-color: #FFF5E6;
+
+    .o_rhema_don_switch_item {
+        flex: 1;
+        position: relative;
+        margin: 0;
+        cursor: pointer;
+
+        input {
+            position: absolute;
+            opacity: 0;
+        }
+
+        span {
+            display: block;
+            padding: 9px 12px;
+            border-radius: 8px;
+            color: #6B6B7B;
+            font-size: 16px;
+            font-weight: 500;
+            text-align: center;
+        }
+
+        input:checked + span {
+            background-color: #fff;
+            color: #1A1A2E;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, .1);
+        }
+
+        input:focus-visible + span {
+            outline: 3px solid rgba(243, 156, 18, .18);
+        }
+    }
+}
+
+.o_rhema_don_field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+    .o_rhema_don_label {
+        color: #1A1A2E;
+        font-size: 17px;
+        font-weight: 500;
+    }
+}
+
+.o_rhema_don_input {
+    width: 100%;
+    padding: 11px 14px;
+    border: 1px solid rgba(0, 0, 0, .12);
+    border-radius: 9px;
+    background-color: #F9F9F9;
+    font-family: inherit;
+    font-size: 17px;
+    color: #1A1A2E;
+    outline: none;
+    transition: border-color .2s ease, box-shadow .2s ease;
+
+    &::placeholder {
+        color: #a6a6b3;
+    }
+
+    &:focus, &:focus-visible {
+        border-color: #F39C12;
+        box-shadow: 0 0 0 3px rgba(243, 156, 18, .18);
+    }
+}
+
+.o_rhema_don_amount {
+    position: relative;
+
+    .o_rhema_don_input {
+        padding-right: 56px;
+    }
+
+    .o_rhema_don_currency {
+        position: absolute;
+        top: 50%;
+        right: 14px;
+        transform: translateY(-50%);
+        color: #6B6B7B;
+        font-size: 15px;
+        pointer-events: none;
+    }
+}
+
+.o_rhema_don_textarea {
+    min-height: 96px;
+    resize: vertical;
+}
+
+.o_rhema_don_hint {
+    margin: 0;
+    color: rgba(107, 107, 123, .85);
+    font-size: 14px;
+    line-height: 1.45;
+}
+
+.o_rhema_don_form_feedback {
+    margin: 16px 0 0;
+    color: #b02a1a;
+    font-size: 16px;
+
+    &:empty {
+        display: none;
+    }
+}
+
+.o_rhema_don_form_actions {
+    gap: 12px;
+    margin-top: 20px;
+}
+
+@media (max-width: 767.98px) {
+    .o_rhema_don_banner {
+        border-radius: 14px;
+
+        .o_rhema_don_banner_body {
+            padding: 22px;
+        }
+
+        .o_rhema_don_banner_title {
+            font-size: 24px;
+        }
+
+        .o_rhema_don_banner_subtitle {
+            font-size: 17px;
+        }
+    }
+
+    .o_rhema_don_callout .o_rhema_don_btn {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .o_rhema_don_btn,
+    .o_rhema_don_input {
+        transition: none;
+    }
+}
+
+// Floating "Give" button, on every page but those already showing the giving section.
+.o_rhema_give_fab {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 1029;
+    display: block;
+    color: #1A1A2E;
+    text-decoration: none;
+    transition: bottom .2s ease;
+
+    &:hover, &:focus-visible {
+        color: #1A1A2E;
+        text-decoration: none;
+    }
+
+    &:focus-visible {
+        outline: none;
+
+        .o_rhema_give_fab_btn {
+            outline: 3px solid rgba(243, 156, 18, .35);
+            outline-offset: 3px;
+        }
+    }
+}
+
+.o_rhema_give_fab_btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #F39C12, #f59e0b 45%, #ea580c);
+    color: #fff;
+    box-shadow: 0 10px 24px -8px rgba(234, 88, 12, .6);
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+// Same look as the home page feature cards, anchored above the button.
+.o_rhema_give_fab_card {
+    position: absolute;
+    right: 0;
+    bottom: calc(100% + 14px);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 290px;
+    padding: 22px;
+    background-color: #fff;
+    border: 2px solid rgba(243, 156, 18, .5);
+    border-radius: 14px;
+    box-shadow: 0 25px 40px -12px rgba(0, 0, 0, .22);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(8px);
+    transition: opacity .2s ease, transform .2s ease, visibility 0s linear .2s;
+
+    // Bridges the gap to the button so the pointer can travel into the card.
+    &::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 100%;
+        height: 16px;
+    }
+
+    .o_rhema_give_fab_card_icon {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        border-radius: 10px;
+        background-color: rgba(243, 156, 18, .1);
+        color: #F39C12;
+    }
+
+    .o_rhema_give_fab_card_title {
+        color: #1A1A2E;
+        font-size: 22px;
+        font-weight: 600;
+    }
+
+    .o_rhema_give_fab_card_desc {
+        color: #6B6B7B;
+        font-size: 16px;
+        line-height: 1.55;
+    }
+
+    .o_rhema_give_fab_card_cta {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        color: #F39C12;
+        font-size: 16px;
+        font-weight: 600;
+    }
+}
+
+.o_rhema_give_fab:focus-visible .o_rhema_give_fab_card {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    transition: opacity .2s ease, transform .2s ease;
+}
+
+@media (hover: hover) {
+    .o_rhema_give_fab:hover {
+        .o_rhema_give_fab_btn {
+            transform: translateY(-2px);
+            box-shadow: 0 14px 28px -8px rgba(234, 88, 12, .7);
+        }
+
+        .o_rhema_give_fab_card {
+            opacity: 1;
+            visibility: visible;
+            transform: none;
+            transition: opacity .2s ease, transform .2s ease;
+        }
+    }
+}
+
+// rm_radio's bar is 58px high; the button rises above it while it shows.
+#wrapwrap:has(> .o_rhema_radio_bar:not(.d-none)) .o_rhema_give_fab {
+    bottom: 76px;
+}
+
+#wrapwrap:has(.s_rhema_donation) .o_rhema_give_fab,
+body.editor_enable .o_rhema_give_fab {
+    display: none;
+}
+
+@media (max-width: 575.98px) {
+    .o_rhema_give_fab {
+        right: 14px;
+        bottom: 14px;
+    }
+
+    .o_rhema_give_fab_btn {
+        width: 52px;
+        height: 52px;
+    }
+
+    #wrapwrap:has(> .o_rhema_radio_bar:not(.d-none)) .o_rhema_give_fab {
+        bottom: 70px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .o_rhema_give_fab,
+    .o_rhema_give_fab_btn,
+    .o_rhema_give_fab_card {
+        transition: none !important;
+    }
+
+    .o_rhema_give_fab:hover .o_rhema_give_fab_btn {
+        transform: none;
+    }
+}

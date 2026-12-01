@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_rm_prayer_request_team,rm.prayer.request team,model_rm_prayer_request,group_rm_prayer_team,1,1,1,0
+access_rm_prayer_request_manager,rm.prayer.request manager,model_rm_prayer_request,group_rm_prayer_manager,1,1,1,1

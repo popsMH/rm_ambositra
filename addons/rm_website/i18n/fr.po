@@ -207,3 +207,23 @@ msgstr "\"Car Dieu a tant aimé le monde qu'il a donné son Fils unique, afin qu
 #: model_terms:ir.ui.view,arch_db:rm_website.s_rhema_verse
 msgid "John 3:16"
 msgstr "Jean 3:16"
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.rhema_nav_links
+msgid "Prayer"
+msgstr "Prière"
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.s_rhema_features
+msgid "<span>Pray with us</span>"
+msgstr "<span>Priez avec nous</span>"
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.s_rhema_features
+msgid "Prayer Requests"
+msgstr "Demandes de prière"
+
+#. module: rm_website
+#: model_terms:ir.ui.view,arch_db:rm_website.s_rhema_features
+msgid "Share your prayer requests with our prayer team and pray with the community."
+msgstr "Confiez vos demandes de prière à notre équipe et priez avec la communauté."

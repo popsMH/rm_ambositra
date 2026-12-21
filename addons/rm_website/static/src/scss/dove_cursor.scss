@@ -1,0 +1,119 @@
+// Dove cursor with a cloud trail (see js/dove_cursor.js). The native cursor is
+// only hidden once the script has the dove on screen.
+
+html.o_rhema_dove_cursor_on,
+html.o_rhema_dove_cursor_on body * {
+    cursor: none !important;
+}
+
+html.o_rhema_dove_cursor_on :is(input:not([type='checkbox']):not([type='radio']):not([type='submit']):not([type='button']):not([type='range']), textarea, [contenteditable]:not([contenteditable='false'])) {
+    cursor: auto !important;
+}
+
+.o_rhema_dove_cursor,
+.o_rhema_dove_trail {
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    z-index: 2147483000;
+}
+
+.o_rhema_dove_trail {
+    width: 0;
+    height: 0;
+}
+
+.o_rhema_dove_puff {
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 50%;
+    opacity: 0;
+    background: radial-gradient(circle at 35% 35%, #fff 55%, #FFF5E6 100%);
+    border: 1px solid rgba(243, 156, 18, .25);
+    box-shadow: 0 2px 6px rgba(26, 26, 46, .08);
+    will-change: transform, opacity;
+}
+
+.o_rhema_dove_cursor {
+    z-index: 2147483001;
+    will-change: transform;
+    transition: opacity .15s ease;
+
+    &.is-hidden {
+        opacity: 0;
+    }
+}
+
+.o_rhema_dove {
+    // Flip and tilt pivot on the beak tip so the click point never moves.
+    transform-origin: 0.5px 8.6px;
+}
+
+.o_rhema_dove_svg {
+    display: block;
+    overflow: visible;
+    transform-origin: 0.5px 8.6px;
+    transition: transform .18s ease;
+    filter: drop-shadow(0 2px 3px rgba(26, 26, 46, .18));
+
+    .o_rhema_dove_body,
+    .o_rhema_dove_wing_front {
+        fill: #fff;
+        stroke: #1A1A2E;
+        stroke-width: 1.2;
+        stroke-linejoin: round;
+    }
+
+    .o_rhema_dove_wing_back {
+        fill: #FFECD1;
+        stroke: #1A1A2E;
+        stroke-width: 1;
+        stroke-linejoin: round;
+    }
+
+    .o_rhema_dove_beak {
+        fill: #F39C12;
+    }
+
+    .o_rhema_dove_eye {
+        fill: #1A1A2E;
+    }
+
+    .o_rhema_dove_wing {
+        transform-box: view-box;
+        animation: o_rhema_dove_flap .32s ease-in-out infinite;
+    }
+
+    .o_rhema_dove_wing_front {
+        transform-origin: 15px 13.5px;
+    }
+
+    .o_rhema_dove_wing_back {
+        transform-origin: 18px 13px;
+        animation-delay: -.04s;
+    }
+}
+
+// At rest the dove hovers in place with slow, lazy wing beats.
+.o_rhema_dove_cursor.is-idle .o_rhema_dove_wing {
+    animation-duration: 1.4s;
+}
+
+.o_rhema_dove_cursor.is-hover .o_rhema_dove_svg {
+    transform: scale(1.25);
+
+    .o_rhema_dove_beak {
+        fill: #ea580c;
+    }
+}
+
+.o_rhema_dove_cursor.is-pressed .o_rhema_dove_svg {
+    transform: scale(.85);
+}
+
+@keyframes o_rhema_dove_flap {
+    0%, 100% { transform: scaleY(1); }
+    50% { transform: scaleY(-.55); }
+}

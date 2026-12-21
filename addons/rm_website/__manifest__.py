@@ -1,6 +1,6 @@
 {
     'name': 'Rhema Madagascar Website',
-    'version': '18.0.1.6.1',
+    'version': '18.0.1.7.0',
     'summary': 'Custom header, footer and home page for the Rhema Madagascar website',
     'description': """
 Adds a Rhema Madagascar branded header and footer, selectable from the website
@@ -32,6 +32,8 @@ website snippets, and uses them as the default home page content.
         'web.assets_frontend': [
             'rm_website/static/src/scss/rm_website.scss',
             'rm_website/static/src/js/verse_of_the_day.js',
+            'rm_website/static/src/scss/dove_cursor.scss',
+            'rm_website/static/src/js/dove_cursor.js',
         ],
     },
     'post_init_hook': 'post_init_hook',
